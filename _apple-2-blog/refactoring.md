@@ -17,7 +17,7 @@ Quick note on line numbers: refactoring BASIC almost _always_ consists of changi
 
 ## Refactoring the hyper-parameters
 
-To make that happen, I start by moving all of my generator hyper-parameters into a single array, `GE(..,..)`, where the first axis is the class. The second axis contains, respectively, \\(u_{x_0}, u_{x_1}, \sigma_{x_0}, \sigma_{x_1}, \rho\\) and \\(\sqrt{1 - \rho^2}\\). (See [Synthesizing data - Box-Muller](/apple-2-blog/synthesizing-data#box-muller-to-the-rescue) for details.) The last element is purely for performance since this quantity will be needed frequently. (Upon further refection, I could have used \\(\sqrt{1 - \rho^2} \sigma_{x_1}\\) but this is a small optimization for later.)
+To make that happen, I start by moving all of my generator hyper-parameters into a single array, `GE(..,..)`, where the first dimension is the class. The second dimension contains, respectively, \\(u_{x_0}, u_{x_1}, \sigma_{x_0}, \sigma_{x_1}, \rho\\) and \\(\sqrt{1 - \rho^2}\\). (See [Synthesizing data - Box-Muller](/apple-2-blog/synthesizing-data#box-muller-to-the-rescue) for details.) The last element is purely for performance since this quantity will be needed frequently. (Upon further refection, I could have used \\(\sqrt{1 - \rho^2} \sigma_{x_1}\\) but this is a small optimization for later.)
 
 ```bbcbasic
 100 REM == HYPERPARAMETERS ==
@@ -47,13 +47,13 @@ To make that happen, I start by moving all of my generator hyper-parameters into
 310 GE(1,5) = SQR(1 - GE(1,4) ^ 2)
 320 REM == END HYPERPARAMETERS ==
 ```
-Note: here is a funny thing with Applesoft BASIC arrays. I couldn't remember if there was 0- or 1-indexed. Turns out, they are both! `DIM A(3)` will create an array of length 4 which goes from index 0 to 3. I can't recall seeing anything like that anywhere else. So, I use `DIM GE(KN-1,4)` because I want the first axis to have `KN` elements and the second axis to have 5. Funny.
+Note: here is a funny thing with Applesoft BASIC arrays. I couldn't remember if they were 0- or 1-indexed. Turns out, they are both! `DIM A(3)` will create an array of length 4 which goes from index 0 to 3. I can't recall seeing anything like that anywhere else. So, I use `DIM GE(KN-1,4)` because I want the first dimension to have `KN` elements and the second dimension to have 5. Funny.
 
 Another note: Applesoft BASIC only uses the first two characters of a variable names, however, `KN` and `KN%(..)` are considered different.
 
 ## Generating the samples
 
-After counting up the total number of samples, I then create `DS%(..,..)` which replaces `AX%(..)` and `BX%(..)`. The first axis contains the samples, of which there are `NS` in total. The second axis is, respectively, \\(x_0, x_1, \hat{y}\\) and \\(y\\). \\(\hat{y}\\) is the label (i.e., the class) and \\(y\\) is the prediction, which we'll get to later. Having all the data in a single array will facilitate generating and training.
+After counting up the total number of samples, I then create `DS%(..,..)` which replaces `AX%(..)` and `BX%(..)`. The first dimension contains the samples, of which there are `NS` in total. The second dimension is, respectively, \\(x_0, x_1, \hat{y}\\) and \\(y\\). \\(\hat{y}\\) is the label (i.e., the class) and \\(y\\) is the prediction, which we'll get to later. Having all the data in a single array will facilitate generating and training.
 
 ```bbcbasic
 330 NS = 0: REM TOTAL # SAMPLES
