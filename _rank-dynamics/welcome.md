@@ -2,17 +2,38 @@
 title: "Welcome"
 excerpt: "A backup of the blog from the company I founded. Open this post to find our mission, links to top posts and published research."
 date: 2021-12-23
-last_modified_at: 2021-12-24
+last_modified_at: 2026-12-11
 tags: [top-posts, announcements]
 ---
-This is a copy of the original [Rank Dynamics blog](https://blog.rankdynamics.com/) for safe keeping.
+This is a copy of the original [Rank Dynamics blog](https://blog.rankdynamics.com/){:target="_blank"} for safe keeping.
 
 # Dynamic Search
 The mission of Rank Dynamics was to transform search into a dynamic experience where fluid result pages respond to user actions in real time. We developed Dynamic Search, a real-time contextual search technology. By transforming static lists of links into dynamic search pages that automatically and immediately re-ordered results in response to user behavior signals, searchers were able to more quickly and easily find pertinent information that might otherwise have remained buried as deep as page 100.
 
+# Videos
+
+## Dynamic Search Demo
+
+See Surf Canyon in action as it automatically reorders search results in real time in response to user actions.
+
+<video controls playsinline preload="none" aria-label="Dynamic Search demo" style="width: 100%; height: auto;">
+  <source src="{{ '/assets/images/rank-dynamics/Demo-Video.mp4' | relative_url }}" type="video/mp4">
+  Your browser does not support embedded video. <a href="{{ '/assets/images/rank-dynamics/Demo-Video.mp4' | relative_url }}">Download the demo video</a>.
+</video>
+
+## The Mossberg Solution
+
+The Wall Street Journal's [Katherine Boehret](https://en.wikipedia.org/wiki/Katherine_Boehret){:target="_blank"} compares Google's SearchWiki and Rank Dynamics (fka Surf Canyon), showing how each helps users find more relevant search results. See The Mossberg Column post below for more.
+
+<video controls controlslist="nodownload" playsinline preload="none" aria-label="The Mossberg Solution" style="width: 100%; height: auto;">
+  <source src="{{ '/assets/images/rank-dynamics/Mossberg-Solution-Video.mp4' | relative_url }}" type="video/mp4">
+  Your browser does not support embedded video.
+</video>
+
 # Top Posts
  - [Discoverying Discovery](/rank-dynamics/discovering-discovery/): an introduction to the product and how it works
  - [The Mossberg Column](/rank-dynamics/googles-searchwiki-surf-canyon-share-the-mossberg-solutions-column): Web Searches That Really Bear Fruit
+ - [The Four Quadrants of Personalization](/rank-dynamics/the-four-quadrants-of-personalization/): implicit and explicit personalization, in real time and over the long term
  - [Where is Search Going?](/rank-dynamics/where-is-search-going-search-engine-land-interview-with-gordon-hotchkiss/): an interview with Gordon Hotchkiss
  - [Best Search Engine](/rank-dynamics/best-search-engine-winner/): Abo<span>ut.co</span>m Reader's Choice Award
  - [Selected for Oral Presentation at SIGIR '09](/rank-dynamics/selected-for-oral-presentation-at-sigir-09/)

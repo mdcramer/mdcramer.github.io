@@ -21,6 +21,8 @@ bundle exec jekyll build
 
 Push changes to the `blog` branch; GitHub Actions builds the site and deploys it to `master`.
 
+The user manually commits and pushes changes with GitHub Desktop, which triggers the Jekyll rebuild on GitHub. Leave changes local for that workflow; a local site build is not required unless requested.
+
 ## Architecture
 
 This is a Jekyll site using the [Minimal Mistakes](https://mmistakes.github.io/minimal-mistakes/) theme (v4.6.0, "dirt" skin). The site acts as a hub hosting multiple independent blogs.
