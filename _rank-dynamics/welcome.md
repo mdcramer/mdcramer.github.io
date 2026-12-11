@@ -23,12 +23,18 @@ See Surf Canyon in action as it automatically reorders search results in real ti
 
 ## The Mossberg Solution
 
-The Wall Street Journal's [Katherine Boehret](https://en.wikipedia.org/wiki/Katherine_Boehret){:target="_blank"} compares Google's SearchWiki and Rank Dynamics (fka Surf Canyon), showing how each helps users find more relevant search results. See The Mossberg Column post below for more.
+The Wall Street Journal's [Katherine Boehret](https://en.wikipedia.org/wiki/Katherine_Boehret){:target="_blank"} compares Google's [SearchWiki](http://googleblog.blogspot.com/2008/11/searchwiki-make-search-your-own.html){:target="_blank"} and Rank Dynamics (fka Surf Canyon), showing how each helps users find more relevant search results.
 
 <video controls controlslist="nodownload" playsinline preload="none" aria-label="The Mossberg Solution" style="width: 100%; height: auto;">
   <source src="{{ '/assets/images/rank-dynamics/Mossberg-Solution-Video.mp4' | relative_url }}" type="video/mp4">
   Your browser does not support embedded video.
 </video>
+
+At the 3m20s mark, she says,
+
+> "At the end of the day, Google SearchWiki makes you do a lot of work. It might be beneficial for some people who want to save their searches, but Surf Canyon works with you as you go, on the fly. It works automatically and doesn’t make you do anything extra other than what you’re already doing."
+
+See [The Mossberg Column](/rank-dynamics/googles-searchwiki-surf-canyon-share-the-mossberg-solutions-column) post for more.
 
 # Top Posts
  - [Discoverying Discovery](/rank-dynamics/discovering-discovery/): an introduction to the product and how it works
