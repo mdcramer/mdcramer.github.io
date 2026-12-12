@@ -2,7 +2,7 @@
 title: "Welcome"
 excerpt: "A backup of the blog from the company I founded. Open this post to find our mission, links to top posts and published research."
 date: 2021-12-23
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 tags: [top-posts, announcements]
 ---
 This is a copy of the original <span class="dead-link" title="Website no longer available" tabindex="0">Rank Dynamics</span> for safe keeping.
@@ -57,3 +57,8 @@ See [The Mossberg Column](/rank-dynamics/googles-searchwiki-surf-canyon-share-th
 [Dynamic Ranked Retrieval](/assets/papers/wsdm11Brandt_etal_11a.pdf), WSDM ’11, February 9-12, 2011, Hong Kong, China.
 
 [Understanding How People Interact with Web Search Results that Change in Real-Time Using Implicit Feedback](/assets/papers/cikm13HowPeopleInteractWithSearch.pdf), CIKM ’13, October 27-November 1, 2013, San Francisco, USA.
+
+# Backed-up Pages
+ - [About Us](/rank-dynamics/about/): who we were, what Dynamic Search did and how the company began
+ - [Top Press Coverage](/rank-dynamics/press/): reviews, interviews and mentions from 2007 to 2014, plus our press releases
+ - [Product Releases](/rank-dynamics/product/): every version of the browser extension, from v1.0.0 in 2008 to v5.4.0 in 2014, with release notes
