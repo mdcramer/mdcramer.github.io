@@ -76,7 +76,7 @@
   color: #fff;
 }
 
-/* define the no-break class to prevent any line breaks within that element */
+/* No-break class to prevent any line breaks within that element */
 .no-break {
   white-space: nowrap;
 }
@@ -94,6 +94,13 @@
    box so <a> elements participate directly in the flex layout */
 .image-grid p {
   display: contents;
+}
+
+/* Custom CSS for dead links, title="..." will display with mouse-over */
+.dead-link {
+  text-decoration: underline dotted;
+  text-underline-offset: 0.15em;
+  cursor: help;
 }
 
 /* On desktop screens (wider than 600px), snap to a horizontal row */
