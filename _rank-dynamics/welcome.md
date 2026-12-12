@@ -5,7 +5,7 @@ date: 2021-12-23
 last_modified_at: 2026-12-11
 tags: [top-posts, announcements]
 ---
-This is a copy of the original <span class="dead-link" title="Website no longer available">Rank Dynamics</span> for safe keeping.
+This is a copy of the original <span class="dead-link" title="Website no longer available" tabindex="0">Rank Dynamics</span> for safe keeping.
 
 # Dynamic Search
 The mission of Rank Dynamics was to transform search into a [dynamic experience](/rank-dynamics/discovering-discovery/) where fluid result pages respond to user actions in real time. We developed Dynamic Search, a real-time [personalization](/rank-dynamics/the-four-quadrants-of-personalization/) search technology. By transforming static lists of links into dynamic search pages that automatically and _immediately_ re-ordered results in response to implicit user behavior signals, searchers were able to more quickly and easily find pertinent information that might otherwise have remained buried as deep as page 100!
