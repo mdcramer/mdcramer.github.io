@@ -30,7 +30,7 @@ The Wall Street Journal's [Katherine Boehret](https://en.wikipedia.org/wiki/Kath
   Your browser does not support embedded video.
 </video>
 
-At the 3m20s mark, she says,
+At the 3m20s mark, she concludes by saying,
 
 > "At the end of the day, Google SearchWiki makes you do a lot of work. It might be beneficial for some people who want to save their searches, but Surf Canyon works with you as you go, on the fly. It works automatically and doesn’t make you do anything extra other than what you’re already doing."
 
