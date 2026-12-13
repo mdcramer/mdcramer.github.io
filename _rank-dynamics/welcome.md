@@ -51,6 +51,16 @@ See [The Mossberg Column](/rank-dynamics/googles-searchwiki-surf-canyon-share-th
 [comment]: <> (https://github.com/TryGhost/Ghost/issues/9566#issuecomment-723738249 for discussion on auto-hyperlinking URLs)
 [comment]: <> (https://stackoverflow.com/a/25707855/852795 for solution to auto-hyperlinking URLs)
 
+# Patents
+Surf Canyon was awarded six U.S. patents in three families. Citation counts are approximate, taken from Google Patents in December 2026, and count every patent family that cites any member of the patent's family, continuations included. Families 1 and 3 both grow out of the same 2006 provisional application, so many of their citations overlap.
+
+1. [U.S. Patent 8,095,582](https://patents.google.com/patent/US8095582B2/): **Dynamic Search Engine Results Employing User Behavior** (granted January 10, 2012). Re-ranks search results in real time based on what the searcher does during the search, such as clicks, skipped results and dwell time, to infer intent and bring relevant results forward. Cited by about 170 patent families, including ones from Microsoft, Google, Alibaba, Capital One, Palantir and Qualcomm.
+2. [U.S. Patent 8,117,197](https://patents.google.com/patent/US8117197B1/): **Adaptive User Interface for Real-Time Search Relevance Feedback** (granted February 14, 2012). Covers the interface that shows the re-ranking to the user: the bull's-eye icons that add or remove recommended results, keyword clusters for refining the query, and sponsored links chosen with the real-time user model. Together with its three continuations, cited by about 75 patent families, led by Microsoft and Google, along with IBM, Yandex, Tencent, Amazon, LinkedIn, Apple, Facebook, Adobe, eBay and Airbnb.
+   - [U.S. Patent 8,543,570](https://patents.google.com/patent/US8543570B1/): continuation (granted September 24, 2013).
+   - [U.S. Patent 8,924,378](https://patents.google.com/patent/US8924378B2/): continuation (granted December 30, 2014).
+   - [U.S. Patent 9,418,122](https://patents.google.com/patent/US9418122B2/): continuation (granted August 16, 2016).
+3. [U.S. Patent 8,442,973](https://patents.google.com/patent/US8442973B2/): **Real Time Implicit User Modeling for Personalized Search** (granted May 14, 2013), co-invented with ChengXiang Zhai, Xuehua Shen and Bin Tan of the University of Illinois at Urbana-Champaign. Builds a model of the user from implicit feedback within the current search session and uses it to immediately re-rank results and expand the query. See the [announcement](/rank-dynamics/uspto-awards-third-patent-to-surf-canyon/). Cited by about 155 patent families, led by Yahoo!, along with Microsoft, Google, eBay, Salesforce and IBM.
+
 # Published Research
 [Demonstration of Improved Search Result Relevancy Using Real-Time Implicit Relevance Feedback](/assets/papers/SurfCanyonDemonstrationResearchPaper.pdf), SIGIR ’09, July 19-23, 2009, Boston, USA.
 
