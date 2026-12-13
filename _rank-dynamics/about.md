@@ -10,4 +10,6 @@ To address these problems, Surf Canyon has invented Dynamic Search, a real-time 
 
 The company was founded in 2006 and is headquartered in San Francisco, CA. In 2015, Surf Canyon was re-branded to [Rank Dynamics](/rank-dynamics/).
 
-This is a backup of the /about.jsp page. The last version archived by the Wayback Machine may be found on [archive.org](https://web.archive.org/web/20150829090556/http://www.surfcanyon.com/about.jsp){:target="_blank"}.
+---
+
+*This is a backup of the /about.jsp page. The last version archived by the Wayback Machine may be found on [archive.org](https://web.archive.org/web/20150829090556/http://www.surfcanyon.com/about.jsp){:target="_blank"}.*

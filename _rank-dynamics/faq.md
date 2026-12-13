@@ -96,4 +96,6 @@ A: Yes.
 A: You may contact us from our <span class="dead-link" title="Website no longer available" tabindex="0">Contact Us page</span>.
 {: #where-report-problem-make}
 
-This is a backup of the /faq.jsp page. The last version archived by the Wayback Machine may be found on [archive.org](https://web.archive.org/web/20121227114317/http://www.surfcanyon.com/faq.jsp){:target="_blank"}.
+---
+
+*This is a backup of the /faq.jsp page. The last version archived by the Wayback Machine may be found on [archive.org](https://web.archive.org/web/20121227114317/http://www.surfcanyon.com/faq.jsp){:target="_blank"}.*

@@ -11,4 +11,6 @@ Early algorithmic search engines such as Excite and Alta Vista relied solely on 
 
 Surf Canyon, however, changes the very nature of the search results page. Rather than being a static list of documents deemed by an algorithm to be the most relevant for a query, the search results page becomes an active participant in the process of resolving the user's information needs. Based on the user's actions, Surf Canyon infers intent in real time, dynamically updating the search engine results page.
 
-This is a backup of the /background.jsp page. The last version archived by the Wayback Machine may be found on [archive.org](https://web.archive.org/web/20090609083354/http://www.surfcanyon.com/background.jsp){:target="_blank"}.
+---
+
+*This is a backup of the /background.jsp page. The last version archived by the Wayback Machine may be found on [archive.org](https://web.archive.org/web/20090609083354/http://www.surfcanyon.com/background.jsp){:target="_blank"}.*

@@ -54,4 +54,6 @@ Click [here](/rank-dynamics/discovering-discovery/) for a quick tutorial on how 
 | <span id="v101"></span>[1.0.1](/rank-dynamics/v101-released/) | <span class="no-break">March 29, 2008</span> | •&nbsp;Relevancy Engine support for Spanish, French, Portuguese, Italian, Russian, Hungarian, Turkish, Finnish, Romanian, Dutch, Danish, Swedish and Norwegian<br>•&nbsp;User interface translated to Spanish and French |
 | <span id="v100"></span>[1.0.0](/rank-dynamics/surf-canyon-launches-discovery-engine-for-search/) | <span class="no-break">February 19, 2008</span> | •&nbsp;Initial product launch |
 
-This is a backup of the /product.jsp page. The last version archived by the Wayback Machine may be found on [archive.org](https://web.archive.org/web/20240305140653/http://www.surfcanyon.com/product.jsp){:target="_blank"}.
+---
+
+*This is a backup of the /product.jsp page. The last version archived by the Wayback Machine may be found on [archive.org](https://web.archive.org/web/20240305140653/http://www.surfcanyon.com/product.jsp){:target="_blank"}.*

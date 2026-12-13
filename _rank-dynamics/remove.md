@@ -14,4 +14,6 @@ Exit IE. Then open the Windows "Control Panel" and select "Programs and Features
 ## To delete the extension from Google Chrome
 Click the "Customize and control Google Chrome" wrench icon in the upper right-hand corner. Select "Tools" and then "Extensions." Then click the trash can icon to the right of Surf Canyon. If you are on Windows, go to the Control Panel and double-click "Programs and Features". If you see a program that has the value "Surf Canyon" in the Publisher field, right-click on that program and select "Uninstall" from the right-click menu.
 
-This is a backup of the /remove.jsp page. The last version archived by the Wayback Machine may be found on [archive.org](https://web.archive.org/web/20141230220812/http://www.surfcanyon.com/remove.jsp){:target="_blank"}.
+---
+
+*This is a backup of the /remove.jsp page. The last version archived by the Wayback Machine may be found on [archive.org](https://web.archive.org/web/20141230220812/http://www.surfcanyon.com/remove.jsp){:target="_blank"}.*

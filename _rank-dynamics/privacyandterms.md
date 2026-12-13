@@ -91,9 +91,9 @@ If we decide to change our privacy policy, we will post those changes to this pr
 12. [Other Terms](#terms-12)
 
 **Read This Terms of Use Agreement Before Accessing Services.**
-Effective Date: This Terms of Use Agreement was last updated on October 10th, 2014. You can review the most current version of this Agreement at any time at <span class="dead-link" title="Website no longer available" tabindex="0">surfcanyon.com/terms</span>.
+Effective Date: This Terms of Use Agreement was last updated on October 10th, 2014. You can review the most current version of this Agreement at any time at [surfcanyon.com/terms](#terms-of-use).
 
-This Terms of Use Agreement sets forth the standards of use of the Surf Canyon Incorporated ("Surf Canyon") Online Services. By using Surf Canyon's browser extension or website ("Services") you (the "Member") agree to these terms and conditions. If you do not agree to the terms and conditions of this agreement, you should immediately cease all usage of this Service. We reserve the right, at any time, to modify, alter, or update the terms and conditions of this agreement without prior notice. Modifications shall become effective immediately upon being posted at the SurfCanyon.com web site. Your continued use of the Services after amendments are posted constitutes an acknowledgement and acceptance of the Agreement and its modifications. Except as provided in this paragraph, this Agreement may not be amended.
+This Terms of Use Agreement sets forth the standards of use of the Surf Canyon Incorporated ("Surf Canyon") Online Services. By using Surf Canyon's browser extension or website ("Services") you (the "Member") agree to these terms and conditions. If you do not agree to the terms and conditions of this agreement, you should immediately cease all usage of this Service. We reserve the right, at any time, to modify, alter, or update the terms and conditions of this agreement without prior notice. Modifications shall become effective immediately upon being posted at the <span class="dead-link" title="Website no longer available" tabindex="0">SurfCanyon.com</span> web site. Your continued use of the Services after amendments are posted constitutes an acknowledgement and acceptance of the Agreement and its modifications. Except as provided in this paragraph, this Agreement may not be amended.
 
 ### 1. Description of Service {#terms-1}
 
@@ -139,13 +139,13 @@ Member assumes all knowledge of applicable law and is responsible for compliance
 
 All content included or available on this site, including site design, text, graphics, interfaces, and the selection and arrangements thereof is ©2006-2015 Surf Canyon, with all rights reserved, or is the property of Surf Canyon and/or third parties protected by intellectual property rights. Any use of materials from our Services, including reproduction for purposes other than those noted above, modification, distribution, or replication, any form of data extraction or data mining, or other commercial exploitation of any kind, without prior written permission of an authorized officer of Surf Canyon is strictly prohibited. Members agree that they will not use any robot, spider, or other automatic device, or manual process to connect to our Services without prior written permission of an authorized officer of Surf Canyon.
 
-Surf Canyon and SurfCanyon.com are proprietary marks of Surf Canyon. Surf Canyon's trademarks may not be used in connection with any product or service that is not provided by Surf Canyon, in any manner that is likely to cause confusion among customers, or in any manner that disparages or discredits Surf Canyon.
+Surf Canyon and <span class="dead-link" title="Website no longer available" tabindex="0">SurfCanyon.com</span> are proprietary marks of Surf Canyon. Surf Canyon's trademarks may not be used in connection with any product or service that is not provided by Surf Canyon, in any manner that is likely to cause confusion among customers, or in any manner that disparages or discredits Surf Canyon.
 
 All other trademarks displayed by Surf Canyon's service are the trademarks of their respective owners, and constitute neither an endorsement nor a recommendation of those Vendors. In addition, such use of trademarks or links to the web sites of Vendors is not intended to imply, directly or indirectly, that those Vendors endorse or have any affiliation with Surf Canyon.
 
 ### 11. Notification of Claimed Copyright Infringement {#terms-11}
 
-Pursuant to Section 512(c) of the Copyright Revision Act, as enacted through the Digital Millennium Copyright Act, notifications of claimed copyright infringement may be sent by email to: info@surfcanyon.com
+Pursuant to Section 512(c) of the Copyright Revision Act, as enacted through the Digital Millennium Copyright Act, notifications of claimed copyright infringement may be sent by email to: <span class="dead-link" title="Website no longer available" tabindex="0">info@surfcanyon.com</span>
 
 ### 12. Other Terms {#terms-12}
 
@@ -154,4 +154,6 @@ If any provision of this Terms of Use Agreement shall be unlawful, void or unenf
 U.S. Patents No. 8095582, 8117197, 8442973, 8543570 and 8924378.
 © 2006 to 2015 Surf Canyon Incorporated
 
-This is a backup of the /privacyandterms.jsp page. The last version archived by the Wayback Machine may be found on [archive.org](https://web.archive.org/web/20150907174706/http://www.surfcanyon.com/privacyandterms.jsp){:target="_blank"}.
+---
+
+*This is a backup of the /privacyandterms.jsp page. The last version archived by the Wayback Machine may be found on [archive.org](https://web.archive.org/web/20150907174706/http://www.surfcanyon.com/privacyandterms.jsp){:target="_blank"}.*

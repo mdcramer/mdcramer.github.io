@@ -265,4 +265,6 @@ According to Gene Munster, a Managing Director and Senior Research Analyst at Pi
 *Surf Canyon's browser extension significantly accelerates the search process, enables searchers to find relevant information buried among results*<br>
 "Surf Canyon significantly improves my search experience and the deeper results it delivers are spot on virtually every time," said Carla Thompson, senior analyst with The Guidewire Group. "I also really like that it functions within my existing search; once installed, I'm able to enjoy the advantages without having to adjust my habits."
 
-This is a backup of the /press.jsp page. The last version archived by the Wayback Machine may be found on [archive.org](https://web.archive.org/web/20150217005038/http://www.surfcanyon.com/press.jsp){:target="_blank"}.
+---
+
+*This is a backup of the /press.jsp page. The last version archived by the Wayback Machine may be found on [archive.org](https://web.archive.org/web/20150217005038/http://www.surfcanyon.com/press.jsp){:target="_blank"}.*

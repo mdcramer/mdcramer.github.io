@@ -9,14 +9,20 @@ It is becoming increasingly difficult for users to find the information they nee
 
 It is for this reason that we see statistics like these:
 
-"People search for 11 minutes on average before finding what they're looking for, and half abandon searches without getting that far." - Microsoft
+> "People search for 11 minutes on average before finding what they're looking for, and half abandon searches without getting that far."<br>
+> — Microsoft
 
-"Half of potential Web sales are lost because visitors simply can't find what they want." - Gartner
+> "Half of potential Web sales are lost because visitors simply can't find what they want."<br>
+> — Gartner
 
-"According to Outsell, in a study indicating rising frustration with internet search, 'in many instances the culprit is search failure due to irrelevant results.'" - MediaPost, "Irrelevant Results Threaten Search"
+> "According to Outsell, in a study indicating rising frustration with internet search, 'in many instances the culprit is search failure due to irrelevant results.'"<br>
+> — MediaPost, "Irrelevant Results Threaten Search"
 
-"79% of professionals feel that their queries are not always understood and only 10% find what they are looking for on the first attempt." - Convera
+> "79% of professionals feel that their queries are not always understood and only 10% find what they are looking for on the first attempt."<br>
+> — Convera
 
 Something more is needed.
 
-This is a backup of the /background.jsp page. The last version archived by the Wayback Machine may be found on [archive.org](https://web.archive.org/web/20090609021157/http://www.surfcanyon.com/problem.jsp){:target="_blank"}.
+---
+
+*This is a backup of the /problem.jsp page. The last version archived by the Wayback Machine may be found on [archive.org](https://web.archive.org/web/20090609021157/http://www.surfcanyon.com/problem.jsp){:target="_blank"}.*

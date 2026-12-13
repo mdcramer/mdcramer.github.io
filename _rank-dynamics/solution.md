@@ -17,4 +17,6 @@ Searchers who use Surf Canyon's Discovery Engine for Search while searching on G
 
 Surf Canyon wrote a research paper that contains quantitative evaluations of our technology. Compared to a control sample without Surf Canyon's technology, we demonstrate 30% to 100% improvements in the ability of search engine users to find the information they want. [Here](/assets/papers/SurfCanyonDemonstrationResearchPaper.pdf) is the full paper (pdf).
 
-This is a backup of the /solution.jsp page. The last version archived by the Wayback Machine may be found on [archive.org](https://web.archive.org/web/20090530014727/http://www.surfcanyon.com/solution.jsp){:target="_blank"}.
+---
+
+*This is a backup of the /solution.jsp page. The last version archived by the Wayback Machine may be found on [archive.org](https://web.archive.org/web/20090530014727/http://www.surfcanyon.com/solution.jsp){:target="_blank"}.*
