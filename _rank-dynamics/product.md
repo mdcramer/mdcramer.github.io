@@ -2,7 +2,7 @@
 title: "Product releases"
 excerpt: "A backup of /product.jsp which listed version releases with dates and notes."
 date: 2014-12-12
-tags: [product, releases, announcements]
+tags: [product, releases, announcements, backed-up-page]
 ---
 Surf Canyon's product is a browser extension that is installed in the user's browser (Firefox, Internet Explorer or Chrome). The client-side application communicates with a centralized server where the relevancy algorithms are hosted and maintained.
 

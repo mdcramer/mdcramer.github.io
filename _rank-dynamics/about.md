@@ -2,7 +2,7 @@
 title: "About Us"
 excerpt: "A backup of /about.jsp."
 date: 2015-08-29
-tags: [about]
+tags: [about, backed-up-page]
 ---
 As the quantity of information on the internet expands exponentially, it has become increasingly difficult, if not impossible, for search engines to provide all the relevant results on page one, while simultaneously eliminating those that are irrelevant. It is furthermore of little use providing millions of matched documents when few people bother expending the effort to dig past the first page of results.
 

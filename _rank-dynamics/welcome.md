@@ -60,5 +60,12 @@ See [The Mossberg Column](/rank-dynamics/googles-searchwiki-surf-canyon-share-th
 
 # Backed-up Pages
  - [About Us](/rank-dynamics/about/): who we were, what Dynamic Search did and how the company began
+ - [Background](/rank-dynamics/background/): how search engines work and where they fall short
+ - [Problem](/rank-dynamics/problem/): why short queries struggle against billions of documents
+ - [Solution](/rank-dynamics/solution/): how Dynamic Search reorders results in real time
  - [Top Press Coverage](/rank-dynamics/press/): reviews, interviews and mentions from 2007 to 2014, plus our press releases
+ - [Team](/rank-dynamics/team/): the executive team and advisors
  - [Product Releases](/rank-dynamics/product/): every version of the browser extension, from v1.0.0 in 2008 to v5.4.0 in 2014, with release notes
+ - [FAQ](/rank-dynamics/faq/): questions and answers about the browser extension
+ - [Removing the Extension](/rank-dynamics/remove/): uninstall instructions for Firefox, Internet Explorer and Chrome
+ - [Privacy Policy and Terms of Service](/rank-dynamics/privacyandterms/): what the extension collected and the terms for using it

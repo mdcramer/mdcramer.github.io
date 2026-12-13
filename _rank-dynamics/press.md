@@ -2,7 +2,7 @@
 title: "Top Press Coverage"
 excerpt: "A backup of /press.jsp."
 date: 2015-02-17
-tags: [press]
+tags: [press, backed-up-page]
 ---
 **[Scobleized!](/rank-dynamics/scobleized/)**<br>
 CEO Mark Cramer is interviewed by blogger, technical evangelist and author, Robert Scoble.<br>
