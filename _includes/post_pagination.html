@@ -1,14 +1,35 @@
-{% if page.previous or page.next %}
+{% comment %}
+  Custom post pagination.
+  - Skips documents marked `hidden: true` (e.g. the Rank Dynamics backed-up pages),
+    and shows no pagination on a hidden page itself.
+  - Matches the reverse-chronological listing on the blog index pages:
+    "Previous" goes to the newer post, "Next" goes to the older post.
+{% endcomment %}
+{% if page.collection and page.hidden != true %}
+  {% assign visible_docs = site[page.collection] | where_exp: "doc", "doc.hidden != true" | sort: "date" %}
+  {% assign newer_post = nil %}
+  {% assign older_post = nil %}
+  {% for doc in visible_docs %}
+    {% if doc.url == page.url %}
+      {% assign newer_index = forloop.index0 | plus: 1 %}
+      {% assign older_index = forloop.index0 | minus: 1 %}
+      {% assign newer_post = visible_docs[newer_index] %}
+      {% if older_index >= 0 %}{% assign older_post = visible_docs[older_index] %}{% endif %}
+      {% break %}
+    {% endif %}
+  {% endfor %}
+  {% if newer_post or older_post %}
   <nav class="pagination">
-    {% if page.previous %}
-      <a href="{{ page.previous.url | absolute_url }}" class="pagination--pager" title="{{ page.previous.title | markdownify | strip_html }}">{{ site.data.ui-text[site.locale].pagination_previous | default: "Previous" }}</a>
+    {% if newer_post %}
+      <a href="{{ newer_post.url | absolute_url }}" class="pagination--pager" title="{{ newer_post.title | markdownify | strip_html }}">{{ site.data.ui-text[site.locale].pagination_previous | default: "Previous" }}</a>
     {% else %}
       <a href="#" class="pagination--pager disabled">{{ site.data.ui-text[site.locale].pagination_previous | default: "Previous" }}</a>
     {% endif %}
-    {% if page.next %}
-      <a href="{{ page.next.url | absolute_url }}" class="pagination--pager" title="{{ page.next.title | markdownify | strip_html }}">{{ site.data.ui-text[site.locale].pagination_next | default: "Next" }}</a>
+    {% if older_post %}
+      <a href="{{ older_post.url | absolute_url }}" class="pagination--pager" title="{{ older_post.title | markdownify | strip_html }}">{{ site.data.ui-text[site.locale].pagination_next | default: "Next" }}</a>
     {% else %}
       <a href="#" class="pagination--pager disabled">{{ site.data.ui-text[site.locale].pagination_next | default: "Next" }}</a>
     {% endif %}
   </nav>
+  {% endif %}
 {% endif %}
