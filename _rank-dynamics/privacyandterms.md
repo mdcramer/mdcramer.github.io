@@ -6,7 +6,7 @@ tags: [privacy, privacy policy, terms, terms of service, backed-up-page]
 hidden: true
 ---
 
-*This is a backup of the /privacyandterms.jsp page from the original Surf Canyon website. The last version archived by the Wayback Machine may be found on [archive.org](https://web.archive.org/web/20150907174706/http://www.surfcanyon.com/privacyandterms.jsp){:target="_blank"}. See all [backed-up pages](/rank-dynamics/welcome/#backed-up-pages).*
+*This is a backup of the /privacyandterms.jsp page from the original Rank Dynamics (fka Surf Canyon) website. The last version archived by the Wayback Machine may be found on [archive.org](https://web.archive.org/web/20150907174706/http://www.surfcanyon.com/privacyandterms.jsp){:target="_blank"}. See all [backed-up pages](/rank-dynamics/welcome/#backed-up-pages).*
 
 ---
 

@@ -6,7 +6,7 @@ tags: [solution, backed-up-page]
 hidden: true
 ---
 
-*This is a backup of the /solution.jsp page from the original Surf Canyon website. The last version archived by the Wayback Machine may be found on [archive.org](https://web.archive.org/web/20090530014727/http://www.surfcanyon.com/solution.jsp){:target="_blank"}. See all [backed-up pages](/rank-dynamics/welcome/#backed-up-pages).*
+*This is a backup of the /solution.jsp page from the original Rank Dynamics (fka Surf Canyon) website. The last version archived by the Wayback Machine may be found on [archive.org](https://web.archive.org/web/20090530014727/http://www.surfcanyon.com/solution.jsp){:target="_blank"}. See all [backed-up pages](/rank-dynamics/welcome/#backed-up-pages).*
 
 ---
 
