@@ -3,6 +3,11 @@ title: "Surf Canyon Privacy Policy and Terms of Service"
 excerpt: "A backup of /privacyandterms.jsp."
 date: 2015-09-07
 tags: [privacy, privacy policy, terms, terms of service, backed-up-page]
+hidden: true
+---
+
+*This is a backup of the /privacyandterms.jsp page from the original Surf Canyon website. The last version archived by the Wayback Machine may be found on [archive.org](https://web.archive.org/web/20150907174706/http://www.surfcanyon.com/privacyandterms.jsp){:target="_blank"}. See all [backed-up pages](/rank-dynamics/welcome/#backed-up-pages).*
+
 ---
 
 ## Surf Canyon Incorporated Privacy Policy {#privacy-policy}
@@ -151,9 +156,5 @@ Pursuant to Section 512(c) of the Copyright Revision Act, as enacted through the
 
 If any provision of this Terms of Use Agreement shall be unlawful, void or unenforceable for any reason, the other provisions (and any partially-enforceable provision) shall not be affected thereby and shall remain valid and enforceable to the maximum possible extent. You agree that this Terms of Use Agreement and any other agreements referenced herein may be assigned by Surf Canyon, in our sole discretion, to a third party in the event of a merger or acquisition. This Terms of Use Agreement shall apply in addition to, and shall not be superseded by, any other written agreement between us in relation to your participation as a Member. Information regarding the use and disclosure of personally identifiable information and other practices are described in our Privacy Policy, which is located [above](#privacy-policy). Member agrees that by accepting this Terms of Use Agreement, Member is consenting to the practices described in our Privacy Policy.
 
-U.S. Patents No. [8095582](https://patents.google.com/patent/US8095582B2/), [8117197](https://patents.google.com/patent/US8117197B1/), [8442973](https://patents.google.com/patent/US8442973B2/), [8543570](https://patents.google.com/patent/US8543570B1/) and [8924378](https://patents.google.com/patent/US8924378B2/).
+U.S. Patents No. [8095582](/rank-dynamics/welcome/#patents), [8117197](/rank-dynamics/welcome/#patents), [8442973](/rank-dynamics/welcome/#patents), [8543570](/rank-dynamics/welcome/#patents) and [8924378](/rank-dynamics/welcome/#patents).
 © 2006 to 2015 Surf Canyon Incorporated
-
----
-
-*This is a backup of the /privacyandterms.jsp page. The last version archived by the Wayback Machine may be found on [archive.org](https://web.archive.org/web/20150907174706/http://www.surfcanyon.com/privacyandterms.jsp){:target="_blank"}.*

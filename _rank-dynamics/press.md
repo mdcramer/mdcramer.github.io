@@ -3,7 +3,13 @@ title: "Top Press Coverage"
 excerpt: "A backup of /press.jsp."
 date: 2015-02-17
 tags: [press, backed-up-page]
+hidden: true
 ---
+
+*This is a backup of the /press.jsp page from the original Surf Canyon website. The last version archived by the Wayback Machine may be found on [archive.org](https://web.archive.org/web/20150217005038/http://www.surfcanyon.com/press.jsp){:target="_blank"}. See all [backed-up pages](/rank-dynamics/welcome/#backed-up-pages).*
+
+---
+
 **[Scobleized!](/rank-dynamics/scobleized/)**<br>
 CEO Mark Cramer is interviewed by blogger, technical evangelist and author, Robert Scoble.<br>
 May 27, 2014
@@ -264,7 +270,3 @@ According to Gene Munster, a Managing Director and Senior Research Analyst at Pi
 **February 19, 2008: [Surf Canyon Launches Discovery Engine for Search](/rank-dynamics/surf-canyon-launches-discovery-engine-for-search/)**<br>
 *Surf Canyon's browser extension significantly accelerates the search process, enables searchers to find relevant information buried among results*<br>
 "Surf Canyon significantly improves my search experience and the deeper results it delivers are spot on virtually every time," said Carla Thompson, senior analyst with The Guidewire Group. "I also really like that it functions within my existing search; once installed, I'm able to enjoy the advantages without having to adjust my habits."
-
----
-
-*This is a backup of the /press.jsp page. The last version archived by the Wayback Machine may be found on [archive.org](https://web.archive.org/web/20150217005038/http://www.surfcanyon.com/press.jsp){:target="_blank"}.*

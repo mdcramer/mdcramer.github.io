@@ -3,6 +3,11 @@ title: "FAQ"
 excerpt: "A backup of /faq.jsp."
 date: 2012-12-27
 tags: [faq, backed-up-page]
+hidden: true
+---
+
+*This is a backup of the /faq.jsp page from the original Surf Canyon website. The last version archived by the Wayback Machine may be found on [archive.org](https://web.archive.org/web/20121227114317/http://www.surfcanyon.com/faq.jsp){:target="_blank"}. See all [backed-up pages](/rank-dynamics/welcome/#backed-up-pages).*
+
 ---
 
 - [What does Surf Canyon do?](#what-it-does)
@@ -95,7 +100,3 @@ A: Yes.
 **Q: Where do I report a problem or make a suggestion?**<br>
 A: You may contact us from our <span class="dead-link" title="Website no longer available" tabindex="0">Contact Us page</span>.
 {: #where-report-problem-make}
-
----
-
-*This is a backup of the /faq.jsp page. The last version archived by the Wayback Machine may be found on [archive.org](https://web.archive.org/web/20121227114317/http://www.surfcanyon.com/faq.jsp){:target="_blank"}.*

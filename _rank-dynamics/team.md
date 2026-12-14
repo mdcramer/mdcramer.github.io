@@ -3,6 +3,11 @@ title: "Team"
 excerpt: "A backup of /team.jsp."
 date: 2015-09-06
 tags: [team, backed-up-page]
+hidden: true
+---
+
+*This is a backup of the /team.jsp page from the original Surf Canyon website. The last version archived by the Wayback Machine may be found on [archive.org](https://web.archive.org/web/20150906024236/http://www.surfcanyon.com/team.jsp){:target="_blank"}. See all [backed-up pages](/rank-dynamics/welcome/#backed-up-pages).*
+
 ---
 
 ## Executive Team
@@ -48,7 +53,3 @@ tags: [team, backed-up-page]
 **ChengXiang Zhai** is an Associate Professor of Computer Science at the University of Illinois at Urbana-Champaign. He received his Ph.D. in Computer Science from Nanjing University in 1990 and another Ph.D. in Language and Information Technologies from Carnegie Mellon in 2002. His research interests include information retrieval, text mining, natural language processing, machine learning and bioinformatics, and he has published over 100 papers in major conferences and journals in these areas, including five award papers. He is an Associate Editor of ACM Transactions on Information Systems and Information Processing and Management, and serves on the editorial board of the Information Retrieval Journal. He is a program co-chair of ACM CIKM 2004, NAACL HLT 2007, and ACM SIGIR 2009. He is an ACM Distinguished Scientist and has received many awards, including the 2004 Presidential Early Career Award for Scientists and Engineers (PECASE), the 2008 Alfred P. Sloan Research Fellowship, the 2007 Microsoft Beyond Search - Semantic Computing and Internet Economics Award, the 2009 IBM Faculty Award, the 2010 UIUC Rose Award for Teaching Excellence and the 2011 HP Innovation Research Award.
 
 <div style="clear: both;"></div>
-
----
-
-*This is a backup of the /team.jsp page. The last version archived by the Wayback Machine may be found on [archive.org](https://web.archive.org/web/20150906024236/http://www.surfcanyon.com/team.jsp){:target="_blank"}.*

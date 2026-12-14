@@ -3,6 +3,11 @@ title: "Solution"
 excerpt: "A backup of /solution.jsp."
 date: 2009-05-30
 tags: [solution, backed-up-page]
+hidden: true
+---
+
+*This is a backup of the /solution.jsp page from the original Surf Canyon website. The last version archived by the Wayback Machine may be found on [archive.org](https://web.archive.org/web/20090530014727/http://www.surfcanyon.com/solution.jsp){:target="_blank"}. See all [backed-up pages](/rank-dynamics/welcome/#backed-up-pages).*
+
 ---
 
 Many new search technologies are working to solve this problem, including clustering, personalization, tagging, voting, social networking, natural language processing as well as meta-search, new visualization techniques and others. All of these techniques deliver value to the user; however, they look at the results page as the final, static product. Once produced and delivered, the onus is still upon the user to dig, potentially find something useful and, if unsuccessful, reformulate the query.
@@ -16,7 +21,3 @@ Surf Canyon transforms search from a lecture to a conversation.
 Searchers who use Surf Canyon's Discovery Engine for Search while searching on Google, Yahoo!, MSN or Craigslist will be able to more quickly and easily find relevant information buried in the search results, significantly accelerating the search process.
 
 Surf Canyon wrote a research paper that contains quantitative evaluations of our technology. Compared to a control sample without Surf Canyon's technology, we demonstrate 30% to 100% improvements in the ability of search engine users to find the information they want. [Here](/assets/papers/SurfCanyonDemonstrationResearchPaper.pdf) is the full paper (pdf).
-
----
-
-*This is a backup of the /solution.jsp page. The last version archived by the Wayback Machine may be found on [archive.org](https://web.archive.org/web/20090530014727/http://www.surfcanyon.com/solution.jsp){:target="_blank"}.*

@@ -3,7 +3,13 @@ title: "Product releases"
 excerpt: "A backup of /product.jsp which listed version releases with dates and notes."
 date: 2014-12-12
 tags: [product, releases, announcements, backed-up-page]
+hidden: true
 ---
+
+*This is a backup of the /product.jsp page from the original Surf Canyon website. The last version archived by the Wayback Machine may be found on [archive.org](https://web.archive.org/web/20240305140653/http://www.surfcanyon.com/product.jsp){:target="_blank"}. See all [backed-up pages](/rank-dynamics/welcome/#backed-up-pages).*
+
+---
+
 Surf Canyon's product is a browser extension that is installed in the user's browser (Firefox, Internet Explorer or Chrome). The client-side application communicates with a centralized server where the relevancy algorithms are hosted and maintained.
 
 Once installed, when users go to Google, Yahoo!, Bing or Craigslist and enter a search, they'll see Surf Canyon's bull's eyes next to the search results. Clicking on a bull's eye or on a result triggers the technology to make "instantaneous relevancy" calculations in order to present recommended search results, which are dug out from subsequent pages of the result set.
@@ -53,7 +59,3 @@ Click [here](/rank-dynamics/discovering-discovery/) for a quick tutorial on how 
 | <span id="v103"></span>1.0.3 | <span class="no-break">May 15, 2008</span> | •&nbsp;Support for Google Custom Search |
 | <span id="v101"></span>[1.0.1](/rank-dynamics/v101-released/) | <span class="no-break">March 29, 2008</span> | •&nbsp;Relevancy Engine support for Spanish, French, Portuguese, Italian, Russian, Hungarian, Turkish, Finnish, Romanian, Dutch, Danish, Swedish and Norwegian<br>•&nbsp;User interface translated to Spanish and French |
 | <span id="v100"></span>[1.0.0](/rank-dynamics/surf-canyon-launches-discovery-engine-for-search/) | <span class="no-break">February 19, 2008</span> | •&nbsp;Initial product launch |
-
----
-
-*This is a backup of the /product.jsp page. The last version archived by the Wayback Machine may be found on [archive.org](https://web.archive.org/web/20240305140653/http://www.surfcanyon.com/product.jsp){:target="_blank"}.*
