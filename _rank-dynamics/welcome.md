@@ -1,11 +1,11 @@
 ---
-title: "Welcome"
-excerpt: "A backup of the blog from the company I founded. Open this post to find our mission, links to top posts and published research."
+title: "Rank Dynamics (fka Surf Canyon): The Archive"
+excerpt: "An archive of Rank Dynamics (fka Surf Canyon), the company I founded. Its browser extension re-ranked search results in real time."
 date: 2021-12-23
-last_modified_at: 2026-12-12
-tags: [top-posts, announcements]
+last_modified_at: 2026-12-15
+tags: [top-posts, announcements, blog, web-pages, patent, research]
 ---
-This is a copy of the original <span class="dead-link" title="Website no longer available" tabindex="0">Rank Dynamics</span> for safe keeping.
+This is an archive of the <span class="dead-link" title="Website no longer available" tabindex="0">Rank Dynamics</span> (fka Surf Canyon) blog and primary website pages. I founded the company in 2006. The company and its browser extensions are no longer active.
 
 # Dynamic Search
 The mission of Rank Dynamics was to transform search into a [dynamic experience](/rank-dynamics/discovering-discovery/) where fluid result pages respond to user actions in real time. We developed Dynamic Search, a real-time [personalization](/rank-dynamics/the-four-quadrants-of-personalization/) search technology. By transforming static lists of links into dynamic search pages that automatically and _immediately_ re-ordered results in response to implicit user behavior signals, searchers were able to more quickly and easily find pertinent information that might otherwise have remained buried as deep as page 100!
