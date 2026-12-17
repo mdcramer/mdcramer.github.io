@@ -14,6 +14,6 @@ People struggle to find the "magic" set of keywords to describe their informatio
 
 Simply put, it can be difficult for the user to accurately express what he or she is looking for with just a few words. Even with many words, depending on the type of query, it can be difficult to express what is ultimately desired from the results, regardless of whether the user is an expert in the domain or not. How many times in real life, speaking with real people, do people need to employ many words, over many sentences, to express a thought or need?
 
-As a result, people will often ultimately end up [fumbling and guessing](/rank-dynamics/maybe-if-i-just-add-some-quotes… "Maybe If I Just Add Some Quotes") with their search engine, which is humorously displayed in the video below.
+As a result, people will often ultimately end up [fumbling and guessing](/rank-dynamics/maybe-if-i-just-add-some-quotes/ "Maybe If I Just Add Some Quotes") with their search engine, which is humorously displayed in the video below.
 
 <iframe width="500" height="281" src="https://www.youtube.com/embed/YuOBzWF0Aws" frameborder="0" allowfullscreen></iframe>

@@ -19,7 +19,7 @@ _Browser Add-Ons Customize Google with Results from Realtime Web_
 
 WebMynd and Surf Canyon are browser extensions that allow users to personalize traditional search pages.  WebMynd and Surf Canyon are among a growing list of companies to recently join the OneRiot Realtime Search Partner Program which offers developers access to the company’s search API.
 
-[WebMynd](http://www.WebMynd.com) for Firefox helps users visualize their browsing history while also enhancing Google searches with customized results from sources like Wikipedia, YouTube and now OneRiot.  [Surf Canyon](http://www.SurfCanyon.com) for Firefox and Internet Explorer finds relevant information that's buried within pages of search results in Google Yahoo!, MSN Live Search, Lexis Web and Craigslist.
+[WebMynd](http://www.WebMynd.com) for Firefox helps users visualize their browsing history while also enhancing Google searches with customized results from sources like Wikipedia, YouTube and now OneRiot.  [Surf Canyon](/rank-dynamics/welcome/) for Firefox and Internet Explorer finds relevant information that's buried within pages of search results in Google Yahoo!, MSN Live Search, Lexis Web and Craigslist.
 
 “We are laser focused on improving traditional web search by delivering the most relevant results possible and our partnership with OneRiot is key to that strategy,” said Mark Cramer, CEO of Surf Canyon. “We develop realtime personalization by re-ranking search results ‘on the fly’ and OneRiot’s realtime web results naturally enhance our ability to transform static search pages into dynamic portals of information.”
 

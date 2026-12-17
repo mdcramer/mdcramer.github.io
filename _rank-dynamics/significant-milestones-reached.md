@@ -13,7 +13,7 @@ Surf Canyon recently reached some significant milestones which we shared in this
 
  _Smart Real-time Personalization Technology Accelerates Web Search_
 
-**OAKLAND, CALIF.** October 21, 2008 – Since its release in February, over 400,000 people seeking more precise search results have downloaded Surf Canyon’s free application at [www.SurfCanyon.com](http://www.surfcanyon.com). Using technology to determine the searcher’s “at the moment” intent, the technology continually refines relevancies and rankings in response to user actions. It’s similar to a virtual assistant that instantly sorts through slews of generalized results to find the proverbial needle in a haystack. As such, more than 20 million queries were handled in the last quarter.
+**OAKLAND, CALIF.** October 21, 2008 – Since its release in February, over 400,000 people seeking more precise search results have downloaded Surf Canyon’s free application at [www.SurfCanyon.com](/rank-dynamics/welcome/). Using technology to determine the searcher’s “at the moment” intent, the technology continually refines relevancies and rankings in response to user actions. It’s similar to a virtual assistant that instantly sorts through slews of generalized results to find the proverbial needle in a haystack. As such, more than 20 million queries were handled in the last quarter.
 
 “400,000 downloads is only just the beginning, but we’re very pleased with the early rate of adoption as well as the efficacy of the application and user retention,” said Mark Cramer, CEO of Surf Canyon. “This was by no means an easy technology to develop, so after 2½ years of hard work it’s incredibly gratifying to see how well it is doing.”
 
@@ -27,4 +27,4 @@ Surf Canyon has been a Featured Download at popular technology review site Lifeh
 
 For further information, contact: Steven Blinn BlinnPR 212-675-4777
 
-**About Surf Canyon** Surf Canyon develops real-time implicit personalization technology for internet search. Its patent-pending Discovery Engine for Search™ transforms result pages from lists of static links into dynamic knowledge resources, enabling users to more quickly and easily find pertinent information buried among all the irrelevant results, significantly accelerating the search process. The company is headquartered in Oakland, CA and was founded in 2006. For more information please visit [www.surfcanyon.com](http://www.surfcanyon.com).
+**About Surf Canyon** Surf Canyon develops real-time implicit personalization technology for internet search. Its patent-pending Discovery Engine for Search™ transforms result pages from lists of static links into dynamic knowledge resources, enabling users to more quickly and easily find pertinent information buried among all the irrelevant results, significantly accelerating the search process. The company is headquartered in Oakland, CA and was founded in 2006. For more information please visit [www.surfcanyon.com](/rank-dynamics/welcome/).

@@ -7,11 +7,11 @@ tags:
   - "recommendations"
 ---
 
-Anyone familiar with [Etsy](http://www.etsy.com "Etsy") knows that it is a fantastic website for finding handmade and vintage items, and a wonderful resource for gift-giving. Now, thanks to their search API and Rank Dynamics's dynamic ranking technology, there is an improved, [more conversational](http://blog.rankdynamics.com/2010/10/01/search-as-a-conversation-second-part-of-search-engine-land-interview-with-gordon-hotchkiss/), way to search through the millions of items for sale on Etsy. Click over to the **[Rank Dynamics - Etsy Demo](http://etsy.rankdynamics.com "Rank Dynamics - Etsy Demo")** to try for yourself.
+Anyone familiar with [Etsy](http://www.etsy.com "Etsy") knows that it is a fantastic website for finding handmade and vintage items, and a wonderful resource for gift-giving. Now, thanks to their search API and Rank Dynamics's dynamic ranking technology, there is an improved, [more conversational](/rank-dynamics/search-as-a-conversation-second-part-of-search-engine-land-interview-with-gordon-hotchkiss/), way to search through the millions of items for sale on Etsy. Click over to the **<span class="dead-link" title="Website no longer available" tabindex="0">Rank Dynamics - Etsy Demo</span>** to try for yourself.
 
 If you run a search for "[gloves](http://www.etsy.com/search?q=gloves "Search Etsy for "gloves"")" on Etsy you'll be presented with almost 70,000 results. There are facets on the left for drilling down, and of course users have the option of reformulating their queries to something more precise, but Rank Dynamics has always been about alleviating the cognitive load by automatically and immediately assisting users with finding what they need.
 
-As such, a query for "gloves" on the **[Rank Dynamics - Etsy Demo](http://etsy.rankdynamics.com/search?q=gloves "Search Rank Dynamics - Etsy Demo for "gloves"")** will produce a page that looks like this:
+As such, a query for "gloves" on the **<span class="dead-link" title="Website no longer available" tabindex="0">Rank Dynamics - Etsy Demo</span>** will produce a page that looks like this:
 
 [![Etsy search](/assets/images/rank-dynamics/Etsy-search.png)](/assets/images/rank-dynamics/Etsy-search.png)
 

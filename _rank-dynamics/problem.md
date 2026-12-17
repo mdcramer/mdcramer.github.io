@@ -2,7 +2,6 @@
 title: "Problem"
 excerpt: "A backup of /problem.jsp."
 date: 2009-06-09
-tags: [problem, backed-up-page]
 hidden: true
 ---
 

@@ -2,7 +2,6 @@
 title: "Background"
 excerpt: "A backup of /background.jsp."
 date: 2009-06-09
-tags: [background, backed-up-page]
 hidden: true
 ---
 

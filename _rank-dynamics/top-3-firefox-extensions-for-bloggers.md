@@ -14,4 +14,4 @@ Don Reisinger, CNET Blog Network author, [returns](/rank-dynamics/one-of-20-reco
 > 
 > 1. [Zemanta](http://www.zemanta.com)
 > 2. [WebMynd](http://www.webmynd.com)
-> 3. [Surf Canyon](http://www.surfcanyon.com)"
+> 3. [Surf Canyon](/rank-dynamics/welcome/)"

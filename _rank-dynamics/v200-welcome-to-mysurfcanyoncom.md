@@ -8,9 +8,9 @@ tags:
   - "testimonials"
 ---
 
-Today [Surf Canyon](http://www.SurfCanyon.com) released it's most important update since originally launching in February - version 2.0.0.
+Today [Surf Canyon](/rank-dynamics/welcome/) released it's most important update since originally launching in February - version 2.0.0.
 
-The introduction of [my.SurfCanyon.com](http://my.SurfCanyon.com) enables users to _explicitly_ customize results on Google, Yahoo! and MSN Live Search by indicating domains that they prefer as well as those that they dislike. As a result, "preferred" domains will receive preferential treatment during re-ranking, while "disliked" domains will be removed entirely from the result set. User may either check boxes available on my.SurfCanyon.com or enter their own domains.
+The introduction of <span class="dead-link" title="Website no longer available" tabindex="0">my.SurfCanyon.com</span> enables users to _explicitly_ customize results on Google, Yahoo! and MSN Live Search by indicating domains that they prefer as well as those that they dislike. As a result, "preferred" domains will receive preferential treatment during re-ranking, while "disliked" domains will be removed entirely from the result set. User may either check boxes available on <span class="dead-link" title="Website no longer available" tabindex="0">my.SurfCanyon.com</span> or enter their own domains.
 
 ![v2 Domains Page](/assets/images/rank-dynamics/v2-domains-page.jpg)
 
@@ -18,13 +18,13 @@ Furthermore, as show below, selecting a domain that provides news may add a cust
 
 ![v2.0.0 Search Results Page](/assets/images/rank-dynamics/v2-search-page.jpg)
 
-All of these settings can be changed by simply returning to my.SurfCanyon.com and saving new preferences.
+All of these settings can be changed by simply returning to <span class="dead-link" title="Website no longer available" tabindex="0">my.SurfCanyon.com</span> and saving new preferences.
 
 Lastly, v2.0.0 introduces an "Odometer" designed to give users an idea of the "mileage" they're getting from Surf Canyon. The "Search Boost" is simply an approximate measure of the rate at which Surf Canyon "recommended" results are selected when they are available. Values will naturally vary by individual, but 25 to 35% is a normal range. Buttons to disable and reset the Odometer are provided.
 
 ![v2.0.0 Odometer](/assets/images/rank-dynamics/odometer.jpg)
 
-As for compatibility, Surf Canyon is now able to detect if [SiteAdvisor](http://www.SiteAdvisor.com) is installed and active and, if so, will reposition the bull's eyes. The application continues to be compatible with [WOT](http://www.mywot.com/) and [Google Preview](http://ackroyd.de/googlepreview/). Finally, the "Settings" dialog box has been move to my.SurfCanyon.com.
+As for compatibility, Surf Canyon is now able to detect if [SiteAdvisor](http://www.SiteAdvisor.com) is installed and active and, if so, will reposition the bull's eyes. The application continues to be compatible with [WOT](http://www.mywot.com/) and [Google Preview](http://ackroyd.de/googlepreview/). Finally, the "Settings" dialog box has been moved to <span class="dead-link" title="Website no longer available" tabindex="0">my.SurfCanyon.com</span>.
 
 Anthony Ha at [VentureBeat](http://venturebeat.com/2008/12/09/search-startup-surf-canyon-gets-personal/) covered the release:
 

@@ -15,4 +15,4 @@ Brian Deagon at [Investor's Business Daily](http://www.contentagenda.com/article
 > 
 > "We could have launched a search engine, but the challenge is enormous," he said. "You can't do it on the cheap."
 
-Update ( 10/10/2008) - Front and center, smack dab in the middle, here's the [front page](http://blog.surfcanyon.com/wp-content/uploads/2008/10/ibd-2008-08-07-front-page.jpg "front page") of the August 7th edition of Investor's Business Daily.
+Update ( 10/10/2008) - Front and center, smack dab in the middle, here's the <span class="dead-link" title="Website no longer available" tabindex="0">front page</span> of the August 7th edition of Investor's Business Daily.

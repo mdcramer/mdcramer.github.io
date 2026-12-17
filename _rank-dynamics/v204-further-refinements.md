@@ -9,15 +9,15 @@ tags:
   - "testimonials"
 ---
 
-[v2.0.4](http://www.surfcanyon.com/product.jsp) introduces top of page Refinements. Additionally, the [Categories](/rank-dynamics/v114-categorically-speaking) introduced with v1.1.4 have also been relabeled Refinements.
+[v2.0.4](/rank-dynamics/product/#v204) introduces top of page Refinements. Additionally, the [Categories](/rank-dynamics/v114-categorically-speaking) introduced with v1.1.4 have also been relabeled Refinements.
 
-Refinements are suggested query reformulations based on your query and Surf Canyon's real-time model of your inferred intent. In a sense, Refinements are personalized reformulations targeted to your "at the moment" information need. Furthermore, these links will send you to a search page where the results are already re-ranked, facilitating once again the process of finding what you need. The display of Refinements can be controlled under the Settings tab on [my.SurfCanyon.com](http://my.SurfCanyon.com).
+Refinements are suggested query reformulations based on your query and Surf Canyon's real-time model of your inferred intent. In a sense, Refinements are personalized reformulations targeted to your "at the moment" information need. Furthermore, these links will send you to a search page where the results are already re-ranked, facilitating once again the process of finding what you need. The display of Refinements can be controlled under the Settings tab on <span class="dead-link" title="Website no longer available" tabindex="0">my.SurfCanyon.com</span>.
 
 ![Top of Page Refinements](/assets/images/rank-dynamics/top-of-page-refinements-2.jpg)
 
 For users of our Firefox add-on, we have also introduced an on/off button in the right-hand corner of the Status Bar at the bottom of the browser. Clicking the button will quickly disable and re-enable Surf Canyon's re-ranking
 
-Lastly, we'd like to recommend that our users check out [samfind Bookmarks Bar](https://addons.mozilla.org/en-US/firefox/addon/9866). This fully loaded Bar has a bit of social, search and RSS in it, is unobtrusive when not being used and has received excellent reviews from PC Magazine and PC World. Surf Canyon is also one of the default [search engines](http://search.SurfCanyon.com). You might want to give it a try. Enjoy!
+Lastly, we'd like to recommend that our users check out [samfind Bookmarks Bar](https://addons.mozilla.org/en-US/firefox/addon/9866). This fully loaded Bar has a bit of social, search and RSS in it, is unobtrusive when not being used and has received excellent reviews from PC Magazine and PC World. Surf Canyon is also one of the default <span class="dead-link" title="Website no longer available" tabindex="0">search engines</span>. You might want to give it a try. Enjoy!
 
 Update (5/3/2009) - Ashraf at [dotTech.org](http://dottech.org/headline/6804) posted a complimentary piece entitled "Surf Canyon: Using search engines just got easier."
 

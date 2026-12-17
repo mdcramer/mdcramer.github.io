@@ -29,7 +29,7 @@ This is a Jekyll site using the [Minimal Mistakes](https://mmistakes.github.io/m
 
 Three files must be updated together:
 
-1. **`_config.yml`** — register the collection under `collections:` and add a `defaults:` scope for it with a permalink pattern
+1. **`_config.yml`** — register the collection under `collections:`, add a `defaults:` scope for it with a permalink pattern, and add it to the `feed: collections:` list and the `pagination: collection:` list (otherwise its posts won't appear on the `/tags/` pages)
 2. **`_data/blogs.yml`** — add an entry under `internal_blogs` with `name` (lowercase), `description`, and optionally `background`
 3. **Create `_<blog-name>/`** — directory to hold the blog's markdown post files
 

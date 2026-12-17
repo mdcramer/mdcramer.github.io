@@ -2,7 +2,6 @@
 title: "Team"
 excerpt: "A backup of /team.jsp."
 date: 2015-09-06
-tags: [team, backed-up-page]
 hidden: true
 ---
 

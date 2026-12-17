@@ -2,7 +2,6 @@
 title: "FAQ"
 excerpt: "Answers to common questions about the Surf Canyon browser extension, including what it did and how to uninstall it."
 date: 2012-12-27
-tags: [faq, backed-up-page]
 hidden: true
 ---
 

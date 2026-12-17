@@ -19,7 +19,7 @@ Below we do the hard work for you and take a look at the top 100 results returne
 
 With millions of search results, what's the best way to get at what you need?
 
-If you'd like to quickly and easily access the buried treasure in _your_ search results, download [Surf Canyon](http://www.SurfCanyon.com) and give it a try! You could manually go page by page, or have [Surf Canyon](http://www.SurfCanyon.com) do the work for you. We've automated the process of digging into the search results to make searching faster and more enjoyable
+If you'd like to quickly and easily access the buried treasure in _your_ search results, download [Surf Canyon](/rank-dynamics/welcome/) and give it a try! You could manually go page by page, or have [Surf Canyon](/rank-dynamics/welcome/) do the work for you. We've automated the process of digging into the search results to make searching faster and more enjoyable
 
 Here's an example of the "Recommendations" Surf Canyon will retrieve, for the same query above, based on the user's interest in result #2:
 

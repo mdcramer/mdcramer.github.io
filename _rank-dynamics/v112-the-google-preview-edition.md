@@ -8,7 +8,7 @@ tags:
   - "testimonials"
 ---
 
-Today the [latest release](http://www.surfcanyon.com/search/versions.jsp) of [Surf Canyon](http://www.SurfCanyon.com) was unleashed upon the world. The most important development is the enhanced compatibility with the Firefox version of [Google Preview](http://ackroyd.de/googlepreview/), which is available on [addons.Mozilla.org](https://addons.mozilla.org/en-US/firefox/addon/189). Google Preview "inserts preview images (thumbnails) of web sites into the Google and Yahoo search results pages" and these previews are now available with Surf Canyon's recommend results as well.
+Today the [latest release](/rank-dynamics/product/) of [Surf Canyon](/rank-dynamics/welcome/) was unleashed upon the world. The most important development is the enhanced compatibility with the Firefox version of [Google Preview](http://ackroyd.de/googlepreview/), which is available on [addons.Mozilla.org](https://addons.mozilla.org/en-US/firefox/addon/189). Google Preview "inserts preview images (thumbnails) of web sites into the Google and Yahoo search results pages" and these previews are now available with Surf Canyon's recommend results as well.
 
 ![Darth Vader with Google Preview](/assets/images/rank-dynamics/darth-vader-with-google-preview-2.jpg)
 

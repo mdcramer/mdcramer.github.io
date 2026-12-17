@@ -6,7 +6,7 @@ tags:
   - "collaboration"
 ---
 
-Compatibility with [Web of Trust](http://www.mywot.com) (WOT), an extremely popular, free Internet security add-on for your browser, has been in demand for some time. It is thus with pleasure that we can announce that [v2.0.3](http://www.surfcanyon.com/product.jsp) (currently available on [Mozilla](https://addons.mozilla.org/en-US/firefox/addon/6549)) is fully compatible with the WOT security icons in Firefox.
+Compatibility with [Web of Trust](http://www.mywot.com) (WOT), an extremely popular, free Internet security add-on for your browser, has been in demand for some time. It is thus with pleasure that we can announce that [v2.0.3](/rank-dynamics/product/#v203) (currently available on [Mozilla](https://addons.mozilla.org/en-US/firefox/addon/6549)) is fully compatible with the WOT security icons in Firefox.
 
 ![WOT Screen Shot](/assets/images/rank-dynamics/wot-screen-shot-2.jpg)
 

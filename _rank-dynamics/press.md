@@ -2,7 +2,6 @@
 title: "Top Press Coverage"
 excerpt: "A backup of /press.jsp."
 date: 2015-02-17
-tags: [press, backed-up-page]
 hidden: true
 ---
 

@@ -1,0 +1,99 @@
+RANK DYNAMICS BLOG - DEAD LINK CLEANUP NOTES
+=============================================
+Scan date: December 16, 2026
+Scope: every .md file in _rank-dynamics/ (85 files changed)
+This file is excluded from the Jekyll build (see `exclude:` in _config.yml),
+so it is not published on the site.
+
+The dead-link style used below is:
+  <span class="dead-link" title="Website no longer available" tabindex="0">TEXT</span>
+
+
+1. LINKS REPOINTED TO LOCAL PAGES (about 110)
+---------------------------------------------
+- www.surfcanyon.com and www.rankdynamics.com home page (64 links)
+    -> /rank-dynamics/welcome/  (same target as the planned domain redirect)
+- Old site pages (29 links) -> backed-up pages:
+    about.jsp, background.jsp, problem.jsp, solution.jsp -> matching page
+    team.jsp, search/team.jsp                            -> /rank-dynamics/team/
+    product.jsp, versions.jsp, search/versions.jsp       -> /rank-dynamics/product/
+        (with #vNNN anchor when the link text names a version, e.g. v1.1.6 -> #v116)
+    press.jsp, faq.jsp, remove.jsp                       -> matching page
+    privacyandterms.jsp, search/privacy.jsp              -> /rank-dynamics/privacyandterms/
+- blog.rankdynamics.com / blog.surfcanyon.com posts (4) -> local copies of the posts
+- blog.surfcanyon.com home (2)                          -> /rank-dynamics/
+- blog .../category/media|research|testimonials (6)    -> /tags/media|research|testimonials/
+- www.surfcanyon.com/SurfCanyonDemonstrationResearchPaper.pdf (6)
+    -> /assets/papers/SurfCanyonDemonstrationResearchPaper.pdf
+
+
+2. LINKS CONVERTED TO THE DEAD-LINK STYLE (44 links)
+----------------------------------------------------
+Subdomains with no replacement:
+  my.surfcanyon.com, search.surfcanyon.com, cloudlet.surfcanyon.com,
+  instant.surfcanyon.com, etsyi.surfcanyon.com, etsy.rankdynamics.com,
+  ebay.rankdynamics.com
+Pages with no backup:
+  contact.jsp, search/contact.jsp, extension.jsp, content_farm.jsp,
+  EtsyListingFetcher.jsp, rankdynamics.com/contact_us.php
+Email:
+  mailto:contest@surfcanyon.com (enter-your-friends-to-win.md)
+Missing media (see section 4).
+
+Plain-text mentions also wrapped in the dead-link style (not links):
+  enter-your-friends-to-win.md   - www.SurfCanyon.com, contest@surfcanyon.com (5)
+  product.md                     - search.SurfCanyon.com, my.SurfCanyon.com (2)
+  v200-welcome-to-mysurfcanyoncom.md - my.SurfCanyon.com (3)
+Earlier, by hand: faq.md, privacyandterms.md
+
+Plain-text mentions deliberately left alone:
+  faq.md                - "surfcanyon.com" as a domain to whitelist in an ad blocker
+  fast-easy-wordnet-java.md - Java package name com.surfcanyon.common
+  surf-canyon-offers-insight-to-investors-business-daily.md
+                        - "chief executive of SurfCanyon.com" (company name in a quote)
+  v200-welcome-to-mysurfcanyoncom.md - post title in front matter
+  Backed-up pages       - archive.org source links (intentional)
+
+
+3. OTHER FIXES
+--------------
+- Relative image paths "images/..." -> /assets/images/rank-dynamics/...
+    mckinsey-co-looks-at-the-future-of-search.md (McKinsey-Search-Logo.png)
+    launch-silicon-valley-2009-selection.md      (lsv-logo.jpg)
+    panel-participatation-at-add-on-con.md       (add-on-con-mw-panel.jpg)
+- Links to "Maybe if I Just Add Some Quotes..." contained the ellipsis character,
+  which is not in the published URL. Now /rank-dynamics/maybe-if-i-just-add-some-quotes/
+    hidden-treasures.md, the-problem-too-many-results.md, if-google-was-a-guy.md
+- one-million-downloads-on-amo.md: 5stars.png (missing) -> stars.png (8 images)
+- taking-to-the-radio-waves.md: "Mark spoke was interviewed" -> "Mark was interviewed";
+  "Radio Suiss Romand" -> "Radio Suisse Romande"
+- v200-welcome-to-mysurfcanyoncom.md: "has been move to" -> "has been moved to"
+
+
+4. MISSING FILES - FOLLOW UP
+----------------------------
+If found, copy into assets/images/rank-dynamics/ and restore the link.
+
+  File                                  Used in                                   Now
+  ------------------------------------  ----------------------------------------  -------------
+  wicc.mp3                              taking-to-the-radio-waves.md               dead-link
+  kcmn.mp3                              taking-to-the-radio-waves.md               dead-link
+  whip.mp3                              taking-to-the-radio-waves.md               dead-link
+  wcsm.mp3                              taking-to-the-radio-waves.md               dead-link
+  wcsr.mp3                              taking-to-the-radio-waves.md               dead-link
+  journal-du-matin-compressed.mp3       taking-to-the-radio-waves.md               dead-link
+  ibd-2008-08-07-front-page.jpg         surf-canyon-offers-insight-to-             dead-link
+                                        investors-business-daily.md
+  search-engine-journal-logo.jpg        featured-firefox-extension-for-search.md   broken image
+  mccrain-recs-ff.jpg (maybe "mccain")  john-mccain-has-an-seo-problem.md          broken image
+
+Original URLs of the missing media (try archive.org):
+  http://blog.surfcanyon.com/wp-content/uploads/2008/09/<name>.mp3
+  http://blog.surfcanyon.com/wp-content/uploads/2008/10/ibd-2008-08-07-front-page.jpg
+
+
+5. NOT YET DONE
+---------------
+- Links to third-party sites (TechCrunch, VentureBeat, etc.) were not checked.
+  Plan: list them with post dates, check archive.org, then link the snapshot with
+  {:title="Archived copy: original no longer available"} or use the dead-link style.

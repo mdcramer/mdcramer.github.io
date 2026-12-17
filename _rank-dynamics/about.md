@@ -2,7 +2,6 @@
 title: "About Us"
 excerpt: "A backup of /about.jsp."
 date: 2015-08-29
-tags: [about, backed-up-page]
 hidden: true
 ---
 

@@ -2,7 +2,6 @@
 title: "Removing the Surf Canyon extension"
 excerpt: "How to remove the Surf Canyon browser extension from Firefox, Internet Explorer and Chrome."
 date: 2014-12-30
-tags: [remove, uninstall, backed-up-page]
 hidden: true
 ---
 

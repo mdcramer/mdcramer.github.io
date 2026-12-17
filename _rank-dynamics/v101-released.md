@@ -6,4 +6,4 @@ tags:
   - "media"
 ---
 
-We recently pushed out the latest version of our Discovery Engine for Search.™ Our [version page](http://www.surfcanyon.com/search/versions.jsp) has the details of the additional features, however, Kristen Nicole at [Mashable](http://mashable.com/2008/04/02/surfcanyon-updates/) does a great job of explaining what's new.
+We recently pushed out the latest version of our Discovery Engine for Search.™ Our [version page](/rank-dynamics/product/) has the details of the additional features, however, Kristen Nicole at [Mashable](http://mashable.com/2008/04/02/surfcanyon-updates/) does a great job of explaining what's new.

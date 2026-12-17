@@ -17,7 +17,7 @@ Below we take a light-hearted look at the top 100 results for "John McCain" on G
 
 Now you'll be asked to forgive us for demonstrating how our application makes all of this searching stuff better.
 
-With almost 40 million results for John McCain, most of which are probably not relevant to your specific needs, how could you hope to dig through them all? Certainly you could page, page, page, or reformulate your query, but all of this is hard work. Fortunately, [Surf Canyon](http://www.SurfCanyon.com) has developed a search application to do the heavy lifting for you.
+With almost 40 million results for John McCain, most of which are probably not relevant to your specific needs, how could you hope to dig through them all? Certainly you could page, page, page, or reformulate your query, but all of this is hard work. Fortunately, [Surf Canyon](/rank-dynamics/welcome/) has developed a search application to do the heavy lifting for you.
 
 After you install the software, when you enter a search on one of your favorite search engines (currently Google, Yahoo!, MSN Live and Craigslist) small bull's eyes will appear next to each result. Click a bull's eye next to the result you like, or the result itself for that matter, and Surf Canyon will figure out what you're looking for and then dig deep into the result set (up to page 100!) and find what you need.
 
@@ -25,6 +25,6 @@ Here's a quick example of what might happen if, using the search above, you clic
 
 ![Surf Canyon Recommendations for “John McCain”](/assets/images/rank-dynamics/mccrain-recs-ff.jpg)
 
-Once again, with virtually no effort at all, relevant results, based on your actions as you search, are pulled out of the result set. If you would like this to happen for you, [download and enjoy](http://www.SurfCanyon.com) our search application.
+Once again, with virtually no effort at all, relevant results, based on your actions as you search, are pulled out of the result set. If you would like this to happen for you, [download and enjoy](/rank-dynamics/welcome/) our search application.
 
 Please let us know how did! Stay tuned for more...

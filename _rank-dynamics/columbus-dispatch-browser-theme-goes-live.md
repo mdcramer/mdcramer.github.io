@@ -12,7 +12,7 @@ Vanessa Voltolina at [FOLIO: Magazine](http://www.foliomag.com/2009/booms-offer-
 
 ![Dispatch Boom Screen Shot](/assets/images/rank-dynamics/dispatch.jpg)
 
-While [Surf Canyon](http://www.SurfCanyon.com) personalizes the search results so that content from The Columbus Dispatch is given priority, Brand Thunder customizes the entire browser experience. In addition to visually enhancing the browser with shots of the Columbus skyline or [The 'Shoe](http://en.wikipedia.org/wiki/The_Shoe), users will now be able to effortlessly access Dispatch news and content through links in the top of the browser as well as a side bar that may be opened and closed.
+While [Surf Canyon](/rank-dynamics/welcome/) personalizes the search results so that content from The Columbus Dispatch is given priority, Brand Thunder customizes the entire browser experience. In addition to visually enhancing the browser with shots of the Columbus skyline or [The 'Shoe](http://en.wikipedia.org/wiki/The_Shoe), users will now be able to effortlessly access Dispatch news and content through links in the top of the browser as well as a side bar that may be opened and closed.
 
 Together the two applications offer readers of The Columbus Dispatch unprecedented control over the information coming through the browser as well as being delivered by the major search engines.
 

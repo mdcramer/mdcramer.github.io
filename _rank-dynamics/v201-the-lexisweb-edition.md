@@ -6,7 +6,7 @@ tags:
   - "collaboration"
 ---
 
-It's been over ten weeks since our last release of [Surf Canyon](http://www.surfcanyon.com), but the latest version ([v2.0.1](http://www.surfcanyon.com/search/versions.jsp)) was pushed out today. The most notable enhancement is support for [Lexis Web](http://www.lexisweb.com), a new freely-available legal search engine where you can search legal-oriented web sites that are determined by [LexisNexis](http://www.lexis.com/) to be trustworthy and authoritative.
+It's been over ten weeks since our last release of [Surf Canyon](/rank-dynamics/welcome/), but the latest version ([v2.0.1](/rank-dynamics/product/#v201)) was pushed out today. The most notable enhancement is support for [Lexis Web](http://www.lexisweb.com), a new freely-available legal search engine where you can search legal-oriented web sites that are determined by [LexisNexis](http://www.lexis.com/) to be trustworthy and authoritative.
 
 ![LexisWeb Screen Shot](/assets/images/rank-dynamics/lexisweb-screen-shot.jpg)
 

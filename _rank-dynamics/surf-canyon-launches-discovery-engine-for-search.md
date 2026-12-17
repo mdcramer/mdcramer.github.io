@@ -11,7 +11,7 @@ tags:
 
 _Surf Canyon’s browser extension significantly accelerates the search process, enables searchers to find relevant information buried among results_
 
-**OAKLAND, CALIF.** February 19, 2008 – Surf Canyon today announced the official release of its **Discovery Engine for Search™** at [www.SurfCanyon.com](http://www.SurfCanyon.com). The browser extension for Internet Explorer and Firefox, designed to disambiguate user queries in real time, significantly accelerates the search process.
+**OAKLAND, CALIF.** February 19, 2008 – Surf Canyon today announced the official release of its **Discovery Engine for Search™** at [www.SurfCanyon.com](/rank-dynamics/welcome/). The browser extension for Internet Explorer and Firefox, designed to disambiguate user queries in real time, significantly accelerates the search process.
 
 As the volume of content on the internet expands exponentially, so has the challenge of sifting through mountains of search results in order to pinpoint the most relevant. By using Surf Canyon’s semantic real-time implicit personalization technology while searching on Google, Yahoo! or MSN, searchers are able to more quickly and easily find relevant information buried within the usually overwhelming quantity of results. Rather than leaving users to manually filter through static sets of links, this innovative application uses real-time behavior signals to calculate “instantaneous relevancies” within a result set in order to dynamically pull forward the most pertinent results while pushing back those less germane. The technology is similarly suited for targeting sponsored links, benefiting both users and advertisers.
 

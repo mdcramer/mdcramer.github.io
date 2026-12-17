@@ -13,7 +13,7 @@ In §4.6.1, entitled "Beyond Predicting Static Ranking," Yisong writes (emphasis
 
 > "It is common for information retrieval research to focus either on relevance estimation or user interface design, but rarely both simultaneously. However, for many tasks, it can be useful to model both jointly... One major limitation of result diversification over static rankings is that it sacrifices recall in favor of some minimal amount of utility for all usage intents - **such a limitation could be dealt with by moving towards more dynamic interfaces**.
 > 
-> Consider the example interface shown in Figure 4.8, which is **inspired by and adapted from the [SurfCanyon.com](http://www.surfcanyon.com) search engine** \[48\]... by clicking or mousing over a result that matches the user's intent, additional indented results are inserted into the original ranking... This interaction is quite natural, since the process resembles navigating a dropdown menu and since users are already familiar with result indentation. And yet even **this one additional degree of freedom in content display can offer tremendous benefits**..."
+> Consider the example interface shown in Figure 4.8, which is **inspired by and adapted from the [SurfCanyon.com](/rank-dynamics/welcome/) search engine** \[48\]... by clicking or mousing over a result that matches the user's intent, additional indented results are inserted into the original ranking... This interaction is quite natural, since the process resembles navigating a dropdown menu and since users are already familiar with result indentation. And yet even **this one additional degree of freedom in content display can offer tremendous benefits**..."
 
 After the University College Dublin paper “[A Recommender System Approach to Enhance Web Search and Query Formulation](/rank-dynamics/ucd-paper-on-recommender-system-approach-to-enhance-web-search)” and the Universidade Estadual de Maringá paper “[An Approach to the Customization of Web Search Results](/rank-dynamics/citation-numero-um),” this is the third academic reference to Surf Canyon. We're delighted by the attention we're receiving from the academic community.
 
@@ -23,7 +23,7 @@ Lastly, the team at [Cornell](http://www.cs.cornell.edu/) recently drafted a bri
 > 
 > **The key idea is to make the ranking "dynamic"** - namely, allowing it to change in response to user interactions after the query was issued.
 > 
-> From the user's perspective, this may look as illustrated in Figure 1. This interface is **inspired by and adapted from the [SurfCanyon.com](http://www.surfcanyon.com) search engine**..."
+> From the user's perspective, this may look as illustrated in Figure 1. This interface is **inspired by and adapted from the [SurfCanyon.com](/rank-dynamics/welcome/) search engine**..."
 
 \[Update 11/28/2010\] The final version of "[Dynamic Ranked Retrieval](http://www.cs.cornell.edu/people/tj/publications/brandt_etal_11a.pdf)" is now available.
 

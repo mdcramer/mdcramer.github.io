@@ -14,7 +14,7 @@ tags:
 
 _Surf Canyon’s innovative technology accelerates the search process, enables searchers to find relevant information buried among results_
 
-**OAKLAND, CALIF.** May 28, 2008 – Surf Canyon today announced the close of its initial seed round of financing. $600,000 in funding was received from prominent investors and business executives in San Francisco, New England, Paris and London. The proceeds will be used for continued development of the company’s **Discovery Engine for Search™**, an application (available for Internet Explorer and Firefox at [www.SurfCanyon.com](http://www.SurfCanyon.com)) that accelerates the search process on Google, Yahoo! and MSN Live.
+**OAKLAND, CALIF.** May 28, 2008 – Surf Canyon today announced the close of its initial seed round of financing. $600,000 in funding was received from prominent investors and business executives in San Francisco, New England, Paris and London. The proceeds will be used for continued development of the company’s **Discovery Engine for Search™**, an application (available for Internet Explorer and Firefox at [www.SurfCanyon.com](/rank-dynamics/welcome/)) that accelerates the search process on Google, Yahoo! and MSN Live.
 
 “I met the founders of Surf Canyon in March and am extremely impressed with both the team and their vision for transforming search,” said Tom Brackett, a seed round participant and angel investor from Connecticut. “After using the product for an extended period of time, I am also astounded by the extent to which it improves the search experience.”
 

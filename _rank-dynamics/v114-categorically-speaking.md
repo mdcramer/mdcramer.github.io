@@ -6,7 +6,7 @@ tags:
   - "testimonials"
 ---
 
-Today we released the [latest version](http://www.surfcanyon.com/search/versions.jsp) of our [application](http://www.surfcanyon.com/).
+Today we released the [latest version](/rank-dynamics/product/) of our [application](/rank-dynamics/welcome/).
 
 The big, new feature, which some of you might already have seen recently, is "Categories". While similar to [clustering](http://en.wikipedia.org/wiki/Data_clustering), these Categories are based on real-time actions and will help you to "drill down" on your search through a better understanding of your "at the moment" intent.
 

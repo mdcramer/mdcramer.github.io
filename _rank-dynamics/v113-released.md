@@ -5,7 +5,7 @@ tags:
   - "announcements"
 ---
 
-Late last night we released the [latest version](http://www.surfcanyon.com/search/versions.jsp) of our [application](http://www.SurfCanyon.com).
+Late last night we released the [latest version](/rank-dynamics/product/) of our [application](/rank-dynamics/welcome/).
 
 The first important change is that we altered the frequency with which we deliver "recommendations." With previous versions we would always deliver at least one recommended search result in response to a user action. With v1.1.3, however, all recommended search results must satisfy a minimum relevancy threshold. If none do, then none will be displayed. The exception is that clicking the bull's eye will always generate at least one recommended search result, as before.
 
@@ -17,4 +17,4 @@ For Firefox, we also changed the navigation to subsequent pages of results at th
 
 ![Microsoft Live Bottom Navigation](/assets/images/rank-dynamics/msn-gotopage.jpg)
 
-Lastly, this version of the application is compatible with recent changes made to the Google search results page. Earlier version are, therefore, no longer supported. If you don't have the latest version, please [upgrade](http://www.SurfCanyon.com)!
+Lastly, this version of the application is compatible with recent changes made to the Google search results page. Earlier version are, therefore, no longer supported. If you don't have the latest version, please [upgrade](/rank-dynamics/welcome/)!

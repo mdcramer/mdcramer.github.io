@@ -7,7 +7,7 @@ tags:
   - "research"
 ---
 
-![](/assets/images/rank-dynamics/ChengXiang.jpg "ChengXiang Zhai")Having conducted early [research](http://blog.surfcanyon.com/category/research/) into the strategies and benefits of [Implicit User Modeling for Personalized Search](http://sifaka.cs.uiuc.edu/czhai/pub/cikm05-ucair.pdf), we are pleased to announce that [ChengXiang Zhai](http://www.cs.uiuc.edu/homes/czhai/ "ChengXiang Zhai"), Associate Professor of Computer Science at the [University of Illinois at Urbana-Champaign](http://cs.illinois.edu/), has joined Surf Canyon's [Board of Advisers](http://www.surfcanyon.com/team.jsp).
+![](/assets/images/rank-dynamics/ChengXiang.jpg "ChengXiang Zhai")Having conducted early [research](/tags/research/) into the strategies and benefits of [Implicit User Modeling for Personalized Search](http://sifaka.cs.uiuc.edu/czhai/pub/cikm05-ucair.pdf), we are pleased to announce that [ChengXiang Zhai](http://www.cs.uiuc.edu/homes/czhai/ "ChengXiang Zhai"), Associate Professor of Computer Science at the [University of Illinois at Urbana-Champaign](http://cs.illinois.edu/), has joined Surf Canyon's [Board of Advisers](/rank-dynamics/team/).
 
 ChengXiang received his Ph.D. in Computer Science from [Nanjing University](http://www.nju.edu.cn/) in 1990 and another Ph.D. in Language and Information Technologies from [Carnegie Mellon](http://www.cs.cmu.edu/) in 2002. His research interests include information retrieval, text mining, natural language processing, machine learning and bioinformatics, and he has published over 100 papers in major conferences and journals in these areas, including five award papers.
 

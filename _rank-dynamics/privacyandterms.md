@@ -2,7 +2,6 @@
 title: "Surf Canyon Privacy Policy and Terms of Service"
 excerpt: "A backup of /privacyandterms.jsp."
 date: 2015-09-07
-tags: [privacy, privacy policy, terms, terms of service, backed-up-page]
 hidden: true
 ---
 

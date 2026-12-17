@@ -71,6 +71,13 @@ include:
   - .htaccess
   - _pages
 exclude:
+  # Notes and instructions for AI coding assistants; not part of the site
+  - CLAUDE.md
+  - AGENTS.md
+  - _rank-dynamics/CLAUDE.md
+  - _rank-dynamics/link-cleanup-notes.txt
+  # Theme build script (used by npm run add-banner), not a site file
+  - banner.js
   - vendor
   - .asset-cache
   - .bundle
@@ -141,6 +148,9 @@ pagination:
   limit: 0
   sort_field: "date"
   sort_reverse: true
+  # Tag pages (autopages) use this list; collection index pages set their own collection.
+  # ADD EVERY NEW BLOG COLLECTION HERE, or its posts will be missing from the /tags/ pages.
+  collection: "apple-2-blog, deep-speeling-blog, perceptron-magic-blog, rank-dynamics, llm-personalization"
 
 autopages:
   enabled: true
@@ -172,6 +182,12 @@ compress_html:
   ignore:
     envs: development
 
+# ADDING A NEW BLOG? In this file, add the new collection in four places:
+#   1. collections:            (below)
+#   2. defaults:               (a scope with layout and permalink)
+#   3. feed: collections:      (so it appears in the RSS feed)
+#   4. pagination: collection: (so its posts appear on the /tags/ pages)
+# Then add it to _data/blogs.yml and create the _<blog-name>/ folder.
 collections:
   apple-2-blog:
     output: true
