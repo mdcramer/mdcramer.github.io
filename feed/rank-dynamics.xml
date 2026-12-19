@@ -1,0 +1,623 @@
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.2.1">Jekyll</generator><link href="https://mdcramer.github.io/feed/rank-dynamics.xml" rel="self" type="application/atom+xml" /><link href="https://mdcramer.github.io/" rel="alternate" type="text/html" /><updated>2026-12-19T12:06:24-08:00</updated><id>https://mdcramer.github.io/feed/rank-dynamics.xml</id><title type="html">Hackin’ and Tinkerin’ | Rank-dynamics</title><subtitle>A collection of blogs related to some of my work on GitHub and elsewhere</subtitle><author><name>Mark Cramer</name></author><entry><title type="html">Rank Dynamics (fka Surf Canyon): The Archive</title><link href="https://mdcramer.github.io/rank-dynamics/welcome/" rel="alternate" type="text/html" title="Rank Dynamics (fka Surf Canyon): The Archive" /><published>2021-12-23T00:00:00-08:00</published><updated>2026-12-15T00:00:00-08:00</updated><id>https://mdcramer.github.io/rank-dynamics/welcome</id><content type="html" xml:base="https://mdcramer.github.io/rank-dynamics/welcome/"><![CDATA[<p>This is an archive of the <span class="dead-link" title="Website no longer available" tabindex="0">Rank Dynamics</span> (fka Surf Canyon) blog and primary website pages. I founded the company in 2006. The company and its browser extensions are no longer active.</p>
+
+<h1 id="dynamic-search">Dynamic Search</h1>
+<p>The mission of Rank Dynamics was to transform search into a <a href="/rank-dynamics/discovering-discovery/">dynamic experience</a> where fluid result pages respond to user actions in real time. We developed Dynamic Search, a real-time <a href="/rank-dynamics/the-four-quadrants-of-personalization/">personalization</a> search technology. By transforming static lists of links into dynamic search pages that automatically and <em>immediately</em> re-ordered results in response to implicit user behavior signals, searchers were able to more quickly and easily find pertinent information that might otherwise have remained buried as deep as page 100!</p>
+
+<h1 id="videos">Videos</h1>
+
+<h2 id="dynamic-search-demo">Dynamic Search Demo</h2>
+
+<p>See Surf Canyon in action as it automatically reorders search results in real time in response to user actions.</p>
+
+<video controls="" playsinline="" preload="none" aria-label="Dynamic Search demo" style="width: 100%; height: auto;">
+  <source src="/assets/images/rank-dynamics/Demo-Video.mp4" type="video/mp4" />
+  Your browser does not support embedded video. <a href="/assets/images/rank-dynamics/Demo-Video.mp4">Download the demo video</a>.
+</video>
+
+<h2 id="the-mossberg-solution">The Mossberg Solution</h2>
+
+<p>The Wall Street Journal’s <a href="https://en.wikipedia.org/wiki/Katherine_Boehret" target="_blank">Katherine Boehret</a> compares Google’s <a href="http://googleblog.blogspot.com/2008/11/searchwiki-make-search-your-own.html" target="_blank">SearchWiki</a> and Rank Dynamics (fka Surf Canyon), showing how each helps users find more relevant search results.</p>
+
+<video controls="" controlslist="nodownload" playsinline="" preload="none" aria-label="The Mossberg Solution" style="width: 100%; height: auto;">
+  <source src="/assets/images/rank-dynamics/Mossberg-Solution-Video.mp4" type="video/mp4" />
+  Your browser does not support embedded video.
+</video>
+
+<p>At the 3m20s mark, she concludes by saying,</p>
+
+<blockquote>
+  <p>“At the end of the day, Google SearchWiki makes you do a lot of work. It might be beneficial for some people who want to save their searches, but Surf Canyon works with you as you go, on the fly. It works automatically and doesn’t make you do anything extra other than what you’re already doing.”</p>
+</blockquote>
+
+<p>See <a href="/rank-dynamics/googles-searchwiki-surf-canyon-share-the-mossberg-solutions-column">The Mossberg Column</a> post for more.</p>
+
+<h1 id="top-posts">Top Posts</h1>
+<ul>
+  <li><a href="/rank-dynamics/discovering-discovery/">Discoverying Discovery</a>: an introduction to the product and how it works</li>
+  <li><a href="/rank-dynamics/googles-searchwiki-surf-canyon-share-the-mossberg-solutions-column">The Mossberg Column</a>: Web Searches That Really Bear Fruit</li>
+  <li><a href="/rank-dynamics/the-four-quadrants-of-personalization/">The Four Quadrants of Personalization</a>: implicit and explicit personalization, in real time and over the long term</li>
+  <li><a href="/rank-dynamics/where-is-search-going-search-engine-land-interview-with-gordon-hotchkiss/">Where is Search Going?</a>: an interview with Gordon Hotchkiss</li>
+  <li><a href="/rank-dynamics/best-search-engine-winner/">Best Search Engine</a>: About.com Reader’s Choice Award</li>
+  <li><a href="/rank-dynamics/selected-for-oral-presentation-at-sigir-09/">Selected for Oral Presentation at SIGIR ‘09</a></li>
+  <li><a href="/rank-dynamics/joint-paper-with-bing-and-microsoft-research-accepted-for-publication-by-cikm-2013/">Joint paper with Bing and Microsoft Research Accepted for Publication by CIKM 2013</a></li>
+  <li><a href="/rank-dynamics/evaluating-surf-canyons-technology-part-2/">Evaluating Dynamic Ranking Technology</a>: up to 40% Improvement in Relevance</li>
+  <li><a href="/rank-dynamics/uspto-awards-third-patent-to-surf-canyon/">USPTO Awards Third Patent</a></li>
+</ul>
+
+<h1 id="patents">Patents</h1>
+<p>Surf Canyon was awarded six U.S. patents in three families. Citation counts are approximate, taken from Google Patents in December 2026, and count every patent family that cites any member of the patent’s family, continuations included. Families 1 and 3 both grow out of the same 2006 provisional application, so many of their citations overlap.</p>
+
+<ol>
+  <li><a href="https://patents.google.com/patent/US8095582B2/">U.S. Patent 8,095,582</a>: <strong>Dynamic Search Engine Results Employing User Behavior</strong> (granted January 10, 2012). Re-ranks search results in real time based on what the searcher does during the search, such as clicks, skipped results and dwell time, to infer intent and bring relevant results forward. Cited by about 170 patent families, including ones from Microsoft, Google, Alibaba, Capital One, Palantir and Qualcomm.</li>
+  <li><a href="https://patents.google.com/patent/US8117197B1/">U.S. Patent 8,117,197</a>: <strong>Adaptive User Interface for Real-Time Search Relevance Feedback</strong> (granted February 14, 2012). Covers the interface that shows the re-ranking to the user: the bull’s-eye icons that add or remove recommended results, keyword clusters for refining the query, and sponsored links chosen with the real-time user model. Together with its three continuations, cited by about 75 patent families, led by Microsoft and Google, along with IBM, Yandex, Tencent, Amazon, LinkedIn, Apple, Facebook, Adobe, eBay and Airbnb.
+    <ul>
+      <li><a href="https://patents.google.com/patent/US8543570B1/">U.S. Patent 8,543,570</a>: continuation (granted September 24, 2013).</li>
+      <li><a href="https://patents.google.com/patent/US8924378B2/">U.S. Patent 8,924,378</a>: continuation (granted December 30, 2014).</li>
+      <li><a href="https://patents.google.com/patent/US9418122B2/">U.S. Patent 9,418,122</a>: continuation (granted August 16, 2016).</li>
+    </ul>
+  </li>
+  <li><a href="https://patents.google.com/patent/US8442973B2/">U.S. Patent 8,442,973</a>: <strong>Real Time Implicit User Modeling for Personalized Search</strong> (granted May 14, 2013), co-invented with ChengXiang Zhai, Xuehua Shen and Bin Tan of the University of Illinois at Urbana-Champaign. Builds a model of the user from implicit feedback within the current search session and uses it to immediately re-rank results and expand the query. See the <a href="/rank-dynamics/uspto-awards-third-patent-to-surf-canyon/">announcement</a>. Cited by about 155 patent families, led by Yahoo!, along with Microsoft, Google, eBay, Salesforce and IBM.</li>
+</ol>
+
+<h1 id="published-research">Published Research</h1>
+<p><a href="/assets/papers/SurfCanyonDemonstrationResearchPaper.pdf">Demonstration of Improved Search Result Relevancy Using Real-Time Implicit Relevance Feedback</a>, SIGIR ’09, July 19-23, 2009, Boston, USA.</p>
+
+<p><a href="/assets/papers/wsdm11Brandt_etal_11a.pdf">Dynamic Ranked Retrieval</a>, WSDM ’11, February 9-12, 2011, Hong Kong, China.</p>
+
+<p><a href="/assets/papers/cikm13HowPeopleInteractWithSearch.pdf">Understanding How People Interact with Web Search Results that Change in Real-Time Using Implicit Feedback</a>, CIKM ’13, October 27-November 1, 2013, San Francisco, USA.</p>
+
+<h1 id="backed-up-pages">Backed-up Pages</h1>
+<ul>
+  <li><a href="/rank-dynamics/about/">About Us</a>: who we were, what Dynamic Search did and how the company began</li>
+  <li><a href="/rank-dynamics/background/">Background</a>: how search engines work and where they fall short</li>
+  <li><a href="/rank-dynamics/problem/">Problem</a>: why short queries struggle against billions of documents</li>
+  <li><a href="/rank-dynamics/solution/">Solution</a>: how Dynamic Search reorders results in real time</li>
+  <li><a href="/rank-dynamics/press/">Top Press Coverage</a>: reviews, interviews and mentions from 2007 to 2014, plus our press releases</li>
+  <li><a href="/rank-dynamics/team/">Team</a>: the executive team and advisors</li>
+  <li><a href="/rank-dynamics/product/">Product Releases</a>: every version of the browser extension, from v1.0.0 in 2008 to v5.4.0 in 2014, with release notes</li>
+  <li><a href="/rank-dynamics/faq/">FAQ</a>: questions and answers about the browser extension</li>
+  <li><a href="/rank-dynamics/remove/">Removing the Extension</a>: uninstall instructions for Firefox, Internet Explorer and Chrome</li>
+  <li><a href="/rank-dynamics/privacyandterms/">Privacy Policy and Terms of Service</a>: what the extension collected and the terms for using it</li>
+</ul>]]></content><author><name>Mark Cramer</name></author><category term="announcement" /><category term="research" /><category term="machine-learning" /><summary type="html"><![CDATA[An archive of Rank Dynamics (fka Surf Canyon), the company I founded. Its browser extension re-ranked search results in real time.]]></summary></entry><entry><title type="html">More Pudding</title><link href="https://mdcramer.github.io/rank-dynamics/more-pudding/" rel="alternate" type="text/html" title="More Pudding" /><published>2015-10-30T00:00:00-07:00</published><updated>2015-10-30T00:00:00-07:00</updated><id>https://mdcramer.github.io/rank-dynamics/more-pudding</id><content type="html" xml:base="https://mdcramer.github.io/rank-dynamics/more-pudding/"><![CDATA[<p>You may be forgiven for thinking that this post is the same as the <a href="/rank-dynamics/the-proof-is-in-the-pudding/">previous</a>, but as scientists are wont to do, we are conducting a 2nd experiment with eBay’s API in an attempt to replicate and confirm the impressive results from the 1st experiment.</p>
+
+<p>This time, however, rather than randomly and evenly splitting users between control (i.e. traditional static ranking) and treatment (i.e. dynamic ranking) groups, we employed the result interleaving invented by <a href="http://www.cs.cornell.edu/People/tj/">Thorsten Joachims</a> of Cornell University. This technique is now widely accepted in the search industry as a sound method for determining user preference between two competing ranking functions without explicit feedback. We used this same result interleaving in our <a href="/rank-dynamics/evaluating-surf-canyons-technology-part-2/">2009 SIGIR research paper</a> which demonstrated dynamically ranked results delivering significant adaptivity gains over Google’s native static results.</p>
+
+<p>One of the main advantages of result interleaving is that it eliminates <a href="https://en.wikipedia.org/wiki/Sampling_bias">bias when sampling</a>. While 40,000 users went through the previous experiment, the fraction of those who actually bid on or purchased an item was very small (roughly 4.9 per thousand users in the control and 6.3 per thousand in the treatment). While a large enough sample size will diminish bias, a ‘prolific’ shopper randomly appearing in one group or the other could skew the results. The number of results clicked after the top 10 (roughly 100 per thousand users in the control and 108 per thousand users in the treatment) was thus less susceptible to bias because of the much higher incidences of ‘success’.</p>
+
+<p>Nevertheless, the result interleaving in the 2nd experiment has the virtue of not splitting users which means that each group has an equal opportunity to receive clicks across all users and all queries in the experiment. Again, we did not dynamically generate <a href="/rank-dynamics/discovering-discovery/">indented recommendations</a>, but we implemented infinite scroll and then interleaved static and dynamic results after the first 10. Also, while we believe dynamic ranking will work with smaller result sets, for the purpose of this experiment we restricted our data set to queries that returned at least 200 results, which represented about half of the total queries.</p>
+
+<p>As before, the data were impressive.</p>
+
+<p><a href="/assets/images/rank-dynamics/eBay-test-2-interleaving-clicks-2.png"><img src="/assets/images/rank-dynamics/eBay-test-2-interleaving-clicks-2.png" alt="eBay Interleaving Clicks" /></a></p>
+
+<p>The x-axis is no longer users, but simply the cumulative number of results clicked beyond the top 10 in both the control (i.e. static) and treatment (i.e. dynamic) groups. The y-axis represents the cumulative number of results clicked in each of the respective groups, control and treatment. If our null hypothesis (that there is no difference in user preference between static or dynamic results) is true, then we would expect each group to receive half of the clicks and the two lines would be on top of each other. One can plainly see that this is not the case, but is the difference statistically significant?</p>
+
+<p>In the previous experiment we used the Meeker test for comparing the equality of two binomial proportions. For this experiment our task is simpler since we don’t have two binomial proportions but rather one (the success rate in the control is the inverse of that in the treatment, much like a coin flip.) Therefore we employ the standard Wald <a href="https://en.wikipedia.org/wiki/Sequential_probability_ratio_test">Sequential Probability Ratio Test</a> using standard Type I and II errors with streaming data and a stopping rule, with upper and lower critical limits, similar to the Meeker test.</p>
+
+<p><a href="/assets/images/rank-dynamics/SPRT.png"><img src="/assets/images/rank-dynamics/SPRT.png" alt="" /></a></p>
+
+<p>Even though we are continuing the test, after 3 months and almost 2800 clicks, the SPRT determined that we had a statistically significant outcome and we were once again able to eliminate the null hypothesis. In other words, after moving past the first 10 results, users demonstrated a clear and significant preference for dynamic ranking. After 4 months the improvement in the CTR of dynamically ranked results over statically ranked results was +8.9%, which is consistent with the +8.2% from the <a href="/rank-dynamics/the-proof-is-in-the-pudding/">first experiment</a>. (The increase in sales is currently at +32%, identical to the first eBay experiment, but it is not yet statistically significant, so we’ll update on that later.)</p>
+
+<p>We will continue, as always, to push and test our technology as far as we can, but the evidence that users prefer dynamically ranked search results as opposed to traditional static results, by a wide margin, is considerable and mounting. If you would like to use dynamic ranking to boost your search performance, don’t hesitate to <a href="https://mdcramer.github.io/">get in touch</a>.</p>]]></content><author><name>Mark Cramer</name></author><category term="research" /><category term="partnership" /><category term="machine-learning" /><summary type="html"><![CDATA[You may be forgiven for thinking that this post is the same as the previous, but as scientists are wont to do, we are conducting a 2nd experiment with eBay’s API in an attempt to replicate and confirm the impressive results from the 1st experiment.]]></summary></entry><entry><title type="html">The Proof is in the Pudding</title><link href="https://mdcramer.github.io/rank-dynamics/the-proof-is-in-the-pudding/" rel="alternate" type="text/html" title="The Proof is in the Pudding" /><published>2015-10-27T00:00:00-07:00</published><updated>2015-10-27T00:00:00-07:00</updated><id>https://mdcramer.github.io/rank-dynamics/the-proof-is-in-the-pudding</id><content type="html" xml:base="https://mdcramer.github.io/rank-dynamics/the-proof-is-in-the-pudding/"><![CDATA[<p>Over the years at <a href="/rank-dynamics/welcome/">Rank Dynamics</a> we have made considerable effort to “road test” our technology with real users whenever possible. The first opportunity came in 2008 when we studied how users with our browser extension selected results on Google. By using a result interleaving technique designed by Professor Thorsten Joachims to determine user preference between two competing ranking functions (i.e. our dynamically ranked results and Google’s native static results), we were able to demonstrate <a href="/rank-dynamics/evaluating-surf-canyons-technology-part-2/">improvements in relevance of 30-40%</a>. We packaged these results in a <a href="/assets/papers/SurfCanyonDemonstrationResearchPaper.pdf">research paper</a> which was eventually published by SIGIR.</p>
+
+<p>Early this year, we had an opportunity to run a blind A/B test using eBay’s API. We drove people to an <span class="dead-link" title="Website no longer available" tabindex="0">eBay search engine</span> we created and populated with eBay’s products. Users were randomly and evenly split between control (with traditional static ranking as provided by the API) and treatment (with dynamic ranking as provided by our technology) groups. We did not dynamically generate <a href="/rank-dynamics/discovering-discovery/">indented recommendations</a>, but we implemented infinite scroll and dynamically ranked all of the results after the first 10. While we believe dynamic ranking will work with smaller result sets, for the purpose of this test we restricted our data set to queries that returned at least 200 results, which represented about half of the total queries.</p>
+
+<p>The data were impressive.</p>
+
+<p><a href="/assets/images/rank-dynamics/eBay-test-1-search-to-action-conversion-by-user-2.png"><img src="/assets/images/rank-dynamics/eBay-test-1-search-to-action-conversion-by-user-2.png" alt="" /></a></p>
+
+<p>Each user on the x-axis above was a trial and the y-axis represents cumulative bids on auctions (a strong indication of intent to buy, even if the auction isn’t won) or purchases of products, collectively referring to as “actions.” The red and blue lines are, respectively, the dynamic and static groups while the purple line is simply the difference between the two.</p>
+
+<p>Determining statistical significance with two binomial streams of data (each trial was considered a ‘success’ if the user completed one or more actions) was tricky. We employed Meeker’s <a href="http://www.jstor.org/stable/2346379?seq=1#page_scan_tab_contents">Conditional Sequential Test for the Equality of Two Binomial Proportions</a>. The null hypothesis was that there was no difference between the two proportions, or more simply that users in the dynamic and static groups would bid on auctions and purchase items at the same rate. After each trial (i.e. user) the test offers three possibilities:</p>
+
+<ol>
+  <li>If the log probability ratio reaches the upper critical limit (i.e. “significant difference”) then reject the null hypothesis (i.e. conclude that the two groups are not equal) and terminate the test.</li>
+  <li>If the log probability ratio reaches the lower critical limit (i.e. “no difference”) then accept the null hypothesis (i.e. conclude that there is no difference between the two groups) and terminate the test.</li>
+  <li>If neither critical limit is reached, conduct another trial and continue the test.</li>
+</ol>
+
+<p><a href="/assets/images/rank-dynamics/SBRT.png"><img src="/assets/images/rank-dynamics/SBRT.png" alt="" /></a></p>
+
+<p>After 3 months and over 40,000 users (20,000 in each group), the SBPT (Sequential Binomial Proportion Test) produced a statistically significant result and we were able to reject the null hypothesis. In other words, using eBay’s product search, dynamically ranking results produced a statistically significant increase in the rate at which users bid on auctions or purchase items. Specifically, on a per user basis, we measured the following:</p>
+
+<ul>
+  <li>+32% increase in sales</li>
+  <li>+30% increase in bids plus sales</li>
+  <li>+3.4% increase in clicks</li>
+  <li>+8.2% increase in clicks after the top 10 results</li>
+</ul>
+
+<p>Our work with Google’s results through our browser extension indicated that shopping was one category of search particularly amendable to dynamic ranking, which is confirmed by this eBay test. We will continue to put our technology through the ringer, but if queries on your shopping search produce hundreds of results, there is every reason to believe that dynamic ranking will work for you, too.</p>]]></content><author><name>Mark Cramer</name></author><category term="research" /><category term="partnership" /><category term="machine-learning" /><summary type="html"><![CDATA[Over the years at Rank Dynamics we have made considerable effort to “road test” our technology with real users whenever possible. The first opportunity came in 2008 when we studied how users with our browser extension selected results on Google. By using a result interleaving technique designed by Professor Thorsten Joachims to determine user preference between two competing ranking functions (i.e. our dynamically ranked results and Google’s native static results), we were able to demonstrate improvements in relevance of 30-40%. We packaged these results in a research paper which was eventually published by SIGIR.]]></summary></entry><entry><title type="html">Surf Canyon Privacy Policy and Terms of Service</title><link href="https://mdcramer.github.io/rank-dynamics/privacyandterms/" rel="alternate" type="text/html" title="Surf Canyon Privacy Policy and Terms of Service" /><published>2015-09-07T00:00:00-07:00</published><updated>2015-09-07T00:00:00-07:00</updated><id>https://mdcramer.github.io/rank-dynamics/privacyandterms</id><content type="html" xml:base="https://mdcramer.github.io/rank-dynamics/privacyandterms/"><![CDATA[<p><em>This is a backup of the /privacyandterms.jsp page from the original Rank Dynamics (fka Surf Canyon) website. The last version archived by the Wayback Machine may be found on <a href="https://web.archive.org/web/20150907174706/http://www.surfcanyon.com/privacyandterms.jsp" target="_blank">archive.org</a>. See all <a href="/rank-dynamics/welcome/#backed-up-pages">backed-up pages</a>.</em></p>
+
+<hr />
+
+<h2 id="privacy-policy">Surf Canyon Incorporated Privacy Policy</h2>
+<h3 id="1-information-collection--use">1. Information Collection &amp; Use</h3>
+
+<p>We are committed to protecting online user privacy. In order to ensure your privacy, information we collect is used only in the manner and for the purposes described below.</p>
+
+<h4 id="11-registration">1.1 Registration</h4>
+
+<p>Surf Canyon Incorporated (“Surf Canyon”) collects personal information when you use the Surf Canyon browser extension. Surf Canyon is the sole owner of the information collected by the Surf Canyon browser extension.</p>
+
+<h4 id="12-childrens-privacy-policy">1.2 Children’s Privacy Policy</h4>
+
+<p>Surf Canyon is not directed towards children 13 years of age or under and we do not knowingly collect any information from children 13 years of age or under through our web site.</p>
+
+<h4 id="13-uses-of-information">1.3 Uses of Information</h4>
+
+<p>Surf Canyon uses information for the following general purposes: to customize the search results on selected search engines (currently Surf Canyon, Google and Yahoo!), to customize sponsored results (which are always clearly labeled as such) on Surf Canyon’s search engine, to improve our services, and to provide anonymous, aggregate reporting for internal and external clients.</p>
+
+<h4 id="14-profile">1.4 Profile</h4>
+
+<p>We store information that we collect through client-side cookies and server-side log files to create a “profile” of your preferences. We tie your personally identifiable information to information in the profile in order to provide tailored search results and sponsored results for you. We share your profile with other third parties in aggregate form only. We do NOT share your profile with any third parties.</p>
+
+<h4 id="15-refinement-links">1.5 Refinement Links</h4>
+
+<p>Specifically with respect to the display of Refinement Links, as described in <a href="/rank-dynamics/v204-further-refinements/">v2.0.4 - Further Refinements</a>, and as delivered by either Surf Canyon’s browser extension or any of our partner browser extensions, the functionality requires that the user’s query and IP address be sent to Surf Canyon’s server. Neither the query nor the IP address are ever sent to any third party. Furthermore, this data is never stored and is immediately discarded once the server responds with the Refinement information.</p>
+
+<h3 id="2-information-sharing-and-disclosure">2. Information Sharing and Disclosure</h3>
+
+<h4 id="21-aggregate-information-non-personally-identifiable">2.1 Aggregate Information (non-personally identifiable)</h4>
+
+<p>We share aggregated demographic information about our user base with our partners. This information does not identify individual users. We do not link aggregate user data with personally identifiable information. No registration, login or cookies are required to use any of our services.</p>
+
+<h4 id="22-personally-identifiable-information">2.2 Personally Identifiable Information</h4>
+
+<p>We DO NOT Share Personally Identifiable Information with Third Parties.</p>
+
+<h3 id="3-legal-disclaimer">3. Legal Disclaimer</h3>
+
+<p>We reserve the right to disclose your personally identifiable information as required by law and when we believe that disclosure is necessary to protect our rights and/or to comply with a judicial proceeding, court order, or legal process served on our Web site.</p>
+
+<h4 id="31-log-files">3.1 Log Files</h4>
+
+<p>As is true of most Web sites, we gather certain information automatically and store it in log files. This information includes internet protocol (IP) addresses, browser type, operating system, date/time stamp, and clickstream data.</p>
+
+<p>We use this information, which does not identify individual users, to analyze trends, to administer the site, to track users’ movements around the site and to gather demographic information about our user base as a whole. We do not link this automatically-collected data to personally identifiable information.</p>
+
+<p>With respect specifically to the display of Refinement Links, as discussed in section 1.5 above, all information is immediately discarded and no information is stored in any log files.</p>
+
+<h4 id="32-cookies">3.2 Cookies</h4>
+
+<p>A cookie is a small text file that is stored on a user’s computer for record-keeping purposes. We use cookies on this site. Cookies enable us to target the interests of our users to enhance the experience on our site. If you reject cookies, you may still use our site, but the ability for our service to provide accurate personalization for you may be limited.</p>
+
+<h4 id="33-third-party-search-engines">3.3 Third Party Search Engines</h4>
+
+<p>When you execute a query on selected search engines (currently Google and Yahoo), the Surf Canyon browser extension may make additional network connections to the search engine and execute additional queries. The additional network connections may cause you to exceed a search engine’s bandwidth limit more quickly. The additional search engine queries may affect the search engine’s own personalization algorithms.</p>
+
+<h4 id="34-third-party-advertisers">3.4 Third Party Advertisers</h4>
+
+<p>The ads that we deliver to users may be provided by our advertising partners. We share Web site usage information about users with reputable third parties for the purpose of targeting our advertisements on this site. The information that our advertising partners collect is not personally identifiable.</p>
+
+<h3 id="4-security">4. Security</h3>
+
+<p>The security of your personal information is important to us. We follow generally accepted industry standards to protect the personal information submitted to us, both during transmission and once we receive it. No method of transmission over the Internet, or method of electronic storage, is 100% secure, however. Therefore, while we strive to use commercially acceptable means to protect your personal information, we cannot guarantee its absolute security. If you have any questions about security on our Web site, you can contact us using our <span class="dead-link" title="Website no longer available" tabindex="0">contact page</span>.</p>
+
+<h4 id="41-business-transitions">4.1 Business Transitions</h4>
+
+<p>In the event Surf Canyon goes through a business transition, such as a merger, acquisition by another company, or sale of all or a portion of its assets, we will ensure the confidentiality of any personal information involved in such transactions and provide notice before personal information is transferred and becomes subject to a different privacy policy.</p>
+
+<h4 id="42-changes-in-this-privacy-statement">4.2 Changes in this Privacy Statement</h4>
+
+<p>If we decide to change our privacy policy, we will post those changes to this privacy statement, the homepage, and other places we deem appropriate so that you are aware of what information we collect, how we use it, and under what circumstances, if any, we disclose it. We reserve the right to modify this privacy statement at any time, so please review it frequently. If we make material changes to this policy, we will notify you here, or by means of a notice on our home page.</p>
+
+<h2 id="terms-of-use">Surf Canyon Incorporated Terms of Use Agreement</h2>
+<ol>
+  <li><a href="#terms-1">Description of Service</a></li>
+  <li><a href="#terms-2">Disclaimer of Warranties</a></li>
+  <li><a href="#terms-3">Limitation of Liability</a></li>
+  <li><a href="#terms-4">Indemnification</a></li>
+  <li><a href="#terms-5">Modifications and Interruption to Service</a></li>
+  <li><a href="#terms-6">Third-Party Sites</a></li>
+  <li><a href="#terms-7">Disclaimer Regarding Accuracy of Vendor Information</a></li>
+  <li><a href="#terms-8">Governing Jurisdiction of the Courts of California</a></li>
+  <li><a href="#terms-9">Compliance with Laws</a></li>
+  <li><a href="#terms-10">Copyright and Trademark Information</a></li>
+  <li><a href="#terms-11">Notification of Claimed Copyright Infringement</a></li>
+  <li><a href="#terms-12">Other Terms</a></li>
+</ol>
+
+<p><strong>Read This Terms of Use Agreement Before Accessing Services.</strong>
+Effective Date: This Terms of Use Agreement was last updated on October 10th, 2014. You can review the most current version of this Agreement at any time at <a href="#terms-of-use">surfcanyon.com/terms</a>.</p>
+
+<p>This Terms of Use Agreement sets forth the standards of use of the Surf Canyon Incorporated (“Surf Canyon”) Online Services. By using Surf Canyon’s browser extension or website (“Services”) you (the “Member”) agree to these terms and conditions. If you do not agree to the terms and conditions of this agreement, you should immediately cease all usage of this Service. We reserve the right, at any time, to modify, alter, or update the terms and conditions of this agreement without prior notice. Modifications shall become effective immediately upon being posted at the <span class="dead-link" title="Website no longer available" tabindex="0">SurfCanyon.com</span> web site. Your continued use of the Services after amendments are posted constitutes an acknowledgement and acceptance of the Agreement and its modifications. Except as provided in this paragraph, this Agreement may not be amended.</p>
+
+<h3 id="terms-1">1. Description of Service</h3>
+
+<p>Surf Canyon is providing Member with use of Surf Canyon’s browser extension and website. Member must provide (1) all equipment necessary for their own Internet connection, including computer and modem and (2) provide for Member’s access to the Internet and (3) pay any fees related to such connection.</p>
+
+<h3 id="terms-2">2. Disclaimer of Warranties</h3>
+
+<p>The Services are provided by Surf Canyon on an “as is” and on an “as available” basis. To the fullest extent permitted by applicable law, Surf Canyon makes no representations or warranties of any kind, express or implied, regarding the use or the results of these Services in terms of their correctness, accuracy, reliability, or otherwise. Surf Canyon shall have no liability for any interruptions in the use of these Services. Surf Canyon disclaims all warranties with regard to the information provided, including the implied warranties of merchantability and fitness for a particular purpose, and non-infringement. Some jurisdictions do not allow the exclusion of implied warranties, therefore the above-referenced exclusion is inapplicable.</p>
+
+<h3 id="terms-3">3. Limitation of Liability</h3>
+
+<p>SURF CANYON SHALL NOT be liable for any damages whatsoever, and in particular SURF CANYON shall not be liable for any special, indirect, consequential, or incidental damages, or damages for lost profits, loss of revenue, or loss of use, arising out of or related to this service or the information provided by it, whether such damages arise in contract, negligence, tort, under statute, in equity, at law, or otherwise, even if SURF CANYON has been advised of the possibility of such damages. SOME JURISDICTIONS DO NOT ALLOW FOR THE LIMITATION OR EXCLUSION OF LIABILITY FOR INCIDENTAL OR CONSEQUENTIAL DAMAGES, THEREFORE SOME OF THE ABOVE LIMITATIONS ARE INAPPLICABLE.</p>
+
+<h3 id="terms-4">4. Indemnification</h3>
+
+<p>Member agrees to indemnify and hold Surf Canyon, its parents, subsidiaries, affiliates, officers and employees, harmless from any claim or demand, including reasonable attorneys’ fees and costs, made by any third party due to or arising out of Member’s use of the Service, the violation of this Agreement, or infringement by Member, or other user of the Service using Member’s computer, of any intellectual property or any other right of any person or entity.</p>
+
+<h3 id="terms-5">5. Modifications and Interruption to Service</h3>
+
+<p>Surf Canyon reserves the right to modify or discontinue the Service with or without notice to the Member. Surf Canyon shall not be liable to Member or any third party should Surf Canyon exercise its right to modify or discontinue the Service. Member acknowledges and accepts that Surf Canyon does not guarantee continuous, uninterrupted or secure access to our service and operation of our service may be interfered with or adversely affected by numerous factors or circumstances outside of our control.</p>
+
+<p>The Surf Canyon browser extension may automatically download and install updates from Surf Canyon from time to time. These updates are designed to improve, enhance and further develop the Services and may take the form of bug fixes, enhanced functions, new software modules and completely new versions. You agree to receive such updates (and permit Surf Canyon to deliver these to you) as part of your use of the Services.</p>
+
+<h3 id="terms-6">6. Third-Party Sites</h3>
+
+<p>Our Services make use of links to other sites on the Internet that are owned and operated by online merchants and other third parties. You acknowledge that we are not responsible for the availability of, or the content located on or through, any third-party site. You should contact the site administrator or webmaster for those third-party sites if you have any concerns regarding such links or the content located on such sites. Your use of those third-party sites is subject to the terms of use and privacy policies of each site, and we are not responsible therein. We encourage all Members to review said privacy policies of third-parties’ sites.</p>
+
+<h3 id="terms-7">7. Disclaimer Regarding Accuracy of Vendor Information</h3>
+
+<p>Product specifications and other information have either been provided by the Vendors or collected from publicly available sources. While Surf Canyon makes every effort to ensure that the information provided by the Services is accurate, we can make no representations or warranties as to the accuracy or reliability of any information provided by the Services.</p>
+
+<p>Surf Canyon makes no warranties or representations whatsoever with regard to any product provided or offered by any Vendor, and you acknowledge that any reliance on representations and warranties provided by any Vendor shall be at your own risk.</p>
+
+<h3 id="terms-8">8. Governing Jurisdiction of the Courts of California</h3>
+
+<p>Our service is operated and provided in the State of California. As such, we are subject to the laws of the State of California, and such laws will govern this Terms of Use Agreement, without giving effect to any choice of law rules. We make no representation that our service or other services are appropriate, legal or available for use in other locations. Accordingly, if you choose to access our site you agree to do so subject to the internal laws of the State of California.</p>
+
+<h3 id="terms-9">9. Compliance with Laws</h3>
+
+<p>Member assumes all knowledge of applicable law and is responsible for compliance with any such laws. Member may not use the Service in any way that violates applicable state, federal, or international laws, regulations or other government requirements. Member further agrees not to transmit any material that encourages conduct that could constitute a criminal offense, give rise to civil liability or otherwise violate any applicable local, state, national, or international law or regulation.</p>
+
+<h3 id="terms-10">10. Copyright and Trademark Information</h3>
+
+<p>All content included or available on this site, including site design, text, graphics, interfaces, and the selection and arrangements thereof is ©2006-2015 Surf Canyon, with all rights reserved, or is the property of Surf Canyon and/or third parties protected by intellectual property rights. Any use of materials from our Services, including reproduction for purposes other than those noted above, modification, distribution, or replication, any form of data extraction or data mining, or other commercial exploitation of any kind, without prior written permission of an authorized officer of Surf Canyon is strictly prohibited. Members agree that they will not use any robot, spider, or other automatic device, or manual process to connect to our Services without prior written permission of an authorized officer of Surf Canyon.</p>
+
+<p>Surf Canyon and <span class="dead-link" title="Website no longer available" tabindex="0">SurfCanyon.com</span> are proprietary marks of Surf Canyon. Surf Canyon’s trademarks may not be used in connection with any product or service that is not provided by Surf Canyon, in any manner that is likely to cause confusion among customers, or in any manner that disparages or discredits Surf Canyon.</p>
+
+<p>All other trademarks displayed by Surf Canyon’s service are the trademarks of their respective owners, and constitute neither an endorsement nor a recommendation of those Vendors. In addition, such use of trademarks or links to the web sites of Vendors is not intended to imply, directly or indirectly, that those Vendors endorse or have any affiliation with Surf Canyon.</p>
+
+<h3 id="terms-11">11. Notification of Claimed Copyright Infringement</h3>
+
+<p>Pursuant to Section 512(c) of the Copyright Revision Act, as enacted through the Digital Millennium Copyright Act, notifications of claimed copyright infringement may be sent by email to: <span class="dead-link" title="Website no longer available" tabindex="0">info@surfcanyon.com</span></p>
+
+<h3 id="terms-12">12. Other Terms</h3>
+
+<p>If any provision of this Terms of Use Agreement shall be unlawful, void or unenforceable for any reason, the other provisions (and any partially-enforceable provision) shall not be affected thereby and shall remain valid and enforceable to the maximum possible extent. You agree that this Terms of Use Agreement and any other agreements referenced herein may be assigned by Surf Canyon, in our sole discretion, to a third party in the event of a merger or acquisition. This Terms of Use Agreement shall apply in addition to, and shall not be superseded by, any other written agreement between us in relation to your participation as a Member. Information regarding the use and disclosure of personally identifiable information and other practices are described in our Privacy Policy, which is located <a href="#privacy-policy">above</a>. Member agrees that by accepting this Terms of Use Agreement, Member is consenting to the practices described in our Privacy Policy.</p>
+
+<p>U.S. Patents No. <a href="/rank-dynamics/welcome/#patents">8095582</a>, <a href="/rank-dynamics/welcome/#patents">8117197</a>, <a href="/rank-dynamics/welcome/#patents">8442973</a>, <a href="/rank-dynamics/welcome/#patents">8543570</a> and <a href="/rank-dynamics/welcome/#patents">8924378</a>.
+© 2006 to 2015 Surf Canyon Incorporated</p>]]></content><author><name>Mark Cramer</name></author><summary type="html"><![CDATA[A backup of /privacyandterms.jsp.]]></summary></entry><entry><title type="html">Team</title><link href="https://mdcramer.github.io/rank-dynamics/team/" rel="alternate" type="text/html" title="Team" /><published>2015-09-06T00:00:00-07:00</published><updated>2015-09-06T00:00:00-07:00</updated><id>https://mdcramer.github.io/rank-dynamics/team</id><content type="html" xml:base="https://mdcramer.github.io/rank-dynamics/team/"><![CDATA[<p><em>This is a backup of the /team.jsp page from the original Rank Dynamics (fka Surf Canyon) website. The last version archived by the Wayback Machine may be found on <a href="https://web.archive.org/web/20150906024236/http://www.surfcanyon.com/team.jsp" target="_blank">archive.org</a>. See all <a href="/rank-dynamics/welcome/#backed-up-pages">backed-up pages</a>.</em></p>
+
+<hr />
+
+<h2 id="executive-team">Executive Team</h2>
+
+<p><img src="/assets/images/rank-dynamics/mark_cramer_team.jpg" alt="Mark Cramer" class="align-left" width="150" />
+<strong>Mark Cramer</strong>, CEO, founded Surf Canyon with the goal of transforming search from static lists of links into dynamic conversations in which the results move in response to real-time user signals. He has more than 20 years of technology industry experience, from engineer to executive, at companies including Hewlett-Packard in Grenoble, France and several start-ups in the Bay Area, such as Keynote Systems, NexTag and NetGeo, where he was CEO. Mark earned his BS in Electrical Engineering from MIT, where one of his projects included developing a search engine from scratch, and his MBA from Harvard Business School.</p>
+
+<div style="clear: both;"></div>
+
+<p><img src="/assets/images/rank-dynamics/mike_wertheim_team.jpg" alt="Mike Wertheim" class="align-left" width="150" />
+<strong>Mike Wertheim</strong>, Chief Architect, has over 20 years of experience in software development in both large corporate environments and small startups. Prior to building Surf Canyon’s technology from the ground up, he gained expertise in software development by working with relational databases for nine years as an engineer at Sybase. Mike also spent three years working at Linkify as Chief Architect of an innovative, high-performance content management and project collaboration system. He contributed as a content reviewer on the book “Bitter EJB,” published by Manning Publications in 2003. Mike has a BS in Computer Engineering from Carnegie Mellon.</p>
+
+<div style="clear: both;"></div>
+
+<h2 id="advisors">Advisors</h2>
+
+<p><img src="/assets/images/rank-dynamics/bryan_finkel_team.jpg" alt="Bryan Finkel" class="align-left" width="150" />
+<strong>Bryan Finkel</strong>, Managing Director of Greenwich Venture Management, has over 25 years of investment banking and operational consulting experience in the information technology and financial services sectors. Recent client engagements include the development of lead generation and call center analytics for a major student loan consolidator and the design of a multi-retailer loyalty incentive program for a $20 billion oil company. Prior to GVM, Bryan ran two venture funds for Advanta (Nasdaq: ADVNB), where he reported to the Office of the Chairman. Earlier in his career he was a Senior Associate at Broadview Associates where he participated in the valuation and sale of Iris Associates (creator of Lotus Notes!) and the venture round for Checkpoint Technologies (Nasdaq: CKPT). Prior to Broadview he founded a manufacturer of scientific computing products for movie special effects and communications. Bryan earned his MS and BS in Electrical Engineering from MIT, and his MBA from Stanford. He recently stepped down after ten years as Chairman of the MIT Enterprise Forum of NYC and continues to advise a wide variety of private companies.</p>
+
+<div style="clear: both;"></div>
+
+<p><img src="/assets/images/rank-dynamics/erik_freed_team.jpg" alt="Erik Freed" class="align-left" width="150" />
+<strong>Erik Freed</strong> has been active in the computer industry for over two decades, comfortably switching between multitudes of demanding roles. He has at various times been a hardware/software engineer, architect, consultant, writer, manager, executive, board member, spokesman, and founder. He is currently the principal at CoDecision, specializing in CTO level consulting to startups. Erik studied Math, Physics and Music at Yale University.</p>
+
+<div style="clear: both;"></div>
+
+<p><img src="/assets/images/rank-dynamics/dan_martin_team.jpg" alt="Dan Martin" class="align-left" width="150" />
+<strong>Dan Martin</strong> works with The Trust for Public Land as a project manager on the Sierra Team, where he purchases land from ranchers and timber companies to create or expand parks in the region. He is on the Campaign Committee for the Northern Sierra Partnership and is a Board Member of Sempervirens Fund. Prior to his work in land conservation, Dan served as Vice President of Business Development at HomeGain, Inc., where he led online marketing efforts that brought approximately 5 million unique visitors per month to the company’s website. Today Dan advises start-up companies in the software, internet, energy efficiency, and real estate space on all phases of raising capital, marketing, and business development.</p>
+
+<div style="clear: both;"></div>
+
+<p><img src="/assets/images/rank-dynamics/sam_shank_team.jpg" alt="Sam Shank" class="align-left" width="150" />
+<strong>Sam Shank</strong> is the Co-founder and CEO of HotelTonight, the on-demand mobile hotel booking app. A travel-obsessed serial entrepreneur, Sam previously founded and was CEO of DealBase.com, a travel deals search engine, and was CEO of TravelPost.com, a hotel reviews site. SideStep acquired TravelPost.com and Sam stayed on as VP of business development until its fortunate acquisition by Kayak. Sam also worked in comparison shopping at Excite, CNET and NexTag. Sam attended the University of Virginia and received an MBA from the Kellogg School of Management at Northwestern University.</p>
+
+<div style="clear: both;"></div>
+
+<p><img src="/assets/images/rank-dynamics/jonathan_abrams_team.jpg" alt="Jonathan Abrams" class="align-left" width="150" />
+<strong>Jonathan Abrams</strong> is the founder and CEO of Socializr, an online service for sharing event and party information with friends. He was also the creator of the pioneering social network Friendster in 2002. Previously, he founded bookmarking community HotLinks, and worked as a software engineer at companies such as Netscape and Nortel. He is the co-owner of San Francisco’s new modern speakeasy Slide, and an investor in Vintage 415’s restaurant Mamacita. Jonathan has also co-hosted parties in San Francisco with organizations such as GenArt, Hands on Bay Area, Delicious Karma, Mixed Elements, Donovan, and Martel &amp; Nabiel. He is a member of the advisory board of the Silicon Valley Association of Startup Entrepreneurs and has been extensively involved in the Silicon Valley entrepreneurial community, including past roles such as co-chair of the SDForum Venture Finance SIG. He’s been a judge for the Stanford Entrepreneur’s Challenge business plan contest, the UC Berkeley Business Plan Competition, and the Stanford-Berkeley Innovators’ Challenge. Jonathan holds an Honors BS in Computer Science from McMaster University, which he received after flunking out of engineering school.</p>
+
+<div style="clear: both;"></div>
+
+<p><img src="/assets/images/rank-dynamics/chengxiang_zhai_team.jpg" alt="ChengXiang Zhai" class="align-left" width="150" />
+<strong>ChengXiang Zhai</strong> is an Associate Professor of Computer Science at the University of Illinois at Urbana-Champaign. He received his Ph.D. in Computer Science from Nanjing University in 1990 and another Ph.D. in Language and Information Technologies from Carnegie Mellon in 2002. His research interests include information retrieval, text mining, natural language processing, machine learning and bioinformatics, and he has published over 100 papers in major conferences and journals in these areas, including five award papers. He is an Associate Editor of ACM Transactions on Information Systems and Information Processing and Management, and serves on the editorial board of the Information Retrieval Journal. He is a program co-chair of ACM CIKM 2004, NAACL HLT 2007, and ACM SIGIR 2009. He is an ACM Distinguished Scientist and has received many awards, including the 2004 Presidential Early Career Award for Scientists and Engineers (PECASE), the 2008 Alfred P. Sloan Research Fellowship, the 2007 Microsoft Beyond Search - Semantic Computing and Internet Economics Award, the 2009 IBM Faculty Award, the 2010 UIUC Rose Award for Teaching Excellence and the 2011 HP Innovation Research Award.</p>
+
+<div style="clear: both;"></div>]]></content><author><name>Mark Cramer</name></author><summary type="html"><![CDATA[A backup of /team.jsp.]]></summary></entry><entry><title type="html">About Us</title><link href="https://mdcramer.github.io/rank-dynamics/about/" rel="alternate" type="text/html" title="About Us" /><published>2015-08-29T00:00:00-07:00</published><updated>2015-08-29T00:00:00-07:00</updated><id>https://mdcramer.github.io/rank-dynamics/about</id><content type="html" xml:base="https://mdcramer.github.io/rank-dynamics/about/"><![CDATA[<p><em>This is a backup of the /about.jsp page from the original Rank Dynamics (fka Surf Canyon) website. The last version archived by the Wayback Machine may be found on <a href="https://web.archive.org/web/20150829090556/http://www.surfcanyon.com/about.jsp" target="_blank">archive.org</a>. See all <a href="/rank-dynamics/welcome/#backed-up-pages">backed-up pages</a>.</em></p>
+
+<hr />
+
+<p>As the quantity of information on the internet expands exponentially, it has become increasingly difficult, if not impossible, for search engines to provide all the relevant results on page one, while simultaneously eliminating those that are irrelevant. It is furthermore of little use providing millions of matched documents when few people bother expending the effort to dig past the first page of results.</p>
+
+<p>To address these problems, Surf Canyon has invented Dynamic Search, a real-time contextual search technology that observes user behavior in order to disambiguate intent “on the fly,” and then automatically bring forward to page one relevant results that might otherwise have remained buried. By transforming traditional static lists of links into dynamic search pages where results are immediately re-ordered, users are able to more quickly and easily find pertinent information buried among the irrelevant results, <a href="/rank-dynamics/evaluating-surf-canyons-technology-part-2/">significantly accelerating the search process</a>. This <a href="/rank-dynamics/uspto-awards-third-patent-to-surf-canyon/">patented technology</a> is available at our <span class="dead-link" title="Website no longer available" tabindex="0">search site</span> or as a <a href="/rank-dynamics/product/">browser add-on</a> for portability to the major search engines.</p>
+
+<p>The company was founded in 2006 and is headquartered in San Francisco, CA. In 2015, Surf Canyon was re-branded to <a href="/rank-dynamics/">Rank Dynamics</a>.</p>]]></content><author><name>Mark Cramer</name></author><summary type="html"><![CDATA[A backup of /about.jsp.]]></summary></entry><entry><title type="html">Welcome to Rank Dynamics</title><link href="https://mdcramer.github.io/rank-dynamics/welcome-to-rank-dynamics/" rel="alternate" type="text/html" title="Welcome to Rank Dynamics" /><published>2015-07-02T00:00:00-07:00</published><updated>2026-12-14T00:00:00-08:00</updated><id>https://mdcramer.github.io/rank-dynamics/welcome-to-rank-dynamics</id><content type="html" xml:base="https://mdcramer.github.io/rank-dynamics/welcome-to-rank-dynamics/"><![CDATA[<p><img src="/assets/images/rank-dynamics/orange-grey-icon.jpg" alt="Rank Dynamics icon" class="align-left" width="135" />
+After nine years operating under the name <a href="/rank-dynamics/welcome/">Surf Canyon</a>, we are pleased to announce our new branding. The <a href="/rank-dynamics/real-time-contextualized-search/">real-time contextualization</a> at the heart of our Dynamic Ranking technology, which has received rave reviews from <a href="/tags/testimonials/">users</a>, the <a href="/rank-dynamics/googles-searchwiki-surf-canyon-share-the-mossberg-solutions-column/">media</a> and the <a href="/rank-dynamics/surf-canyon-surpasses-one-million-queries-a-day/">search community</a>, and has produced <a href="/rank-dynamics/evaluating-surf-canyons-technology-part-2/">dramatic improvements in relevance over Google</a>, will still be at the core of our vision, but the company will now be doing business as <a href="/rank-dynamics/welcome/">Rank Dynamics</a>.</p>
+
+<p>The switch coincides with a shift in focus from consumer applications, specifically browser extensions, to enterprise software sales. The old brand <span class="dead-link" title="Website no longer available" tabindex="0">will continue to exist</span> for those individuals interested in adding a significant boost in relevance to their searches on Google, but our attention is now focused on providing an easy way for businesses to enhance their native search. Particularly, we are going to be looking at e-commerce search as here we have <span class="dead-link" title="Website no longer available" tabindex="0">first order evidence</span> of our ability to enhance revenue.</p>
+
+<p>To all the users and business partners who have enabled us to create, develop and optimize our technology while delivering Dynamic Ranking for almost 7 billion queries, we say, “Thank you.” We are excited about this next chapter in our growth.</p>
+
+<hr />
+
+<p><em>The original <a href="/rank-dynamics/">Rank Dynamics</a> (fka Surf Canyon) website is no longer online but its main pages, from About Us and the product release history to the press coverage and FAQ, are backed up <a href="/rank-dynamics/welcome/#backed-up-pages">here</a>.</em></p>]]></content><author><name>Mark Cramer</name></author><category term="announcement" /><summary type="html"><![CDATA[After nine years operating under the name Surf Canyon, we are pleased to announce our new branding. The real-time contextualization at the heart of our Dynamic Ranking technology, which has received rave reviews from users, the media and the search community, and has produced dramatic improvements in relevance over Google, will still be at the core of our vision, but the company will now be doing business as Rank Dynamics.]]></summary></entry><entry><title type="html">Back in Action on AMO!</title><link href="https://mdcramer.github.io/rank-dynamics/back-in-action-on-amo/" rel="alternate" type="text/html" title="Back in Action on AMO!" /><published>2015-02-20T00:00:00-08:00</published><updated>2015-02-20T00:00:00-08:00</updated><id>https://mdcramer.github.io/rank-dynamics/back-in-action-on-amo</id><content type="html" xml:base="https://mdcramer.github.io/rank-dynamics/back-in-action-on-amo/"><![CDATA[<p>July 17th, 2012 was the last time we were able to successfully update <a href="https://addons.mozilla.org/en-US/firefox/addon/google-assistant-by-surf-canyo/" title="Fast Search by Surf Canyon on AMO">our browser extension on AMO</a>, Mozilla’s extension directory. That was version 3.4.3. Many things have obviously happened since then, including new features, bug fixes and optimizations. We’re therefore now happy to announce that Surf Canyon version 5.4.0, fully compatible with Firefox 35.0 and capable of being installed without having to restart the browser, was approved on January 14th.</p>
+
+<p>What took so long?</p>
+
+<p>Recently, Firefox has been undergoing a massive architectural change that would result in better security and performance for Firefox. “Electrolysis” (e10s) is a new, multi-process architecture coming in a future release of Firefox. This new architecture separates Firefox’s core from open websites. An unfortunate trade-off was that older add-ons weren’t guaranteed to be supported. Surf Canyon would no longer run on the newly envisioned Firefox; nor would some of our favorite add-ons, such as “Greasemonkey.”</p>
+
+<p>While older add-ons weren’t supported, anything written using the Firefox AddOn SDK (formerly known as “Jetpack”) were to remain unaffected. In order to stay on Firefox, we rewrote the add-on using the Firefox AddOn SDK. Moving to a new add-on framework, however, meant learning new tricks.  For example, Firefox’s AddOn SDK makes Ajax calls somewhat tricky, since only restricted parts of the add-on are able to access the Ajax APIs.  We implemented a “Callback registry” to solve this problem.  If you would like to see the code, we’ve posted it on <a href="http://pastebin.com/5bKJ2f5P" title="Firefox SDK Callback Registry">Pastebin</a>.</p>]]></content><author><name>Mark Cramer</name></author><category term="release" /><summary type="html"><![CDATA[July 17th, 2012 was the last time we were able to successfully update our browser extension on AMO, Mozilla’s extension directory. That was version 3.4.3. Many things have obviously happened since then, including new features, bug fixes and optimizations. We’re therefore now happy to announce that Surf Canyon version 5.4.0, fully compatible with Firefox 35.0 and capable of being installed without having to restart the browser, was approved on January 14th.]]></summary></entry><entry><title type="html">Top Press Coverage</title><link href="https://mdcramer.github.io/rank-dynamics/press/" rel="alternate" type="text/html" title="Top Press Coverage" /><published>2015-02-17T00:00:00-08:00</published><updated>2015-02-17T00:00:00-08:00</updated><id>https://mdcramer.github.io/rank-dynamics/press</id><content type="html" xml:base="https://mdcramer.github.io/rank-dynamics/press/"><![CDATA[<p><em>This is a backup of the /press.jsp page from the original Rank Dynamics (fka Surf Canyon) website. The last version archived by the Wayback Machine may be found on <a href="https://web.archive.org/web/20150217005038/http://www.surfcanyon.com/press.jsp" target="_blank">archive.org</a>. See all <a href="/rank-dynamics/welcome/#backed-up-pages">backed-up pages</a>.</em></p>
+
+<hr />
+
+<p><strong><a href="/rank-dynamics/scobleized/">Scobleized!</a></strong><br />
+CEO Mark Cramer is interviewed by blogger, technical evangelist and author, Robert Scoble.<br />
+May 27, 2014</p>
+
+<p><strong><a href="/rank-dynamics/googles-searchwiki-surf-canyon-share-the-mossberg-solutions-column/">The Mossberg Solution: Web Searches That Really Bear Fruit, New Free Tools Aim to Make Online Results More Relevant by Tracking Your Reactions</a></strong><br />
+“[Google SearchWiki and Surf Canyon] don’t necessarily compete against each other; in fact, they can be used in tandem. But after initially entering a search query, SearchWiki requires additional work on the part of the user that many people may not want to do. Surf Canyon works automatically as you go, sorting results according to real-time user behavior.”</p>
+
+<p><strong><a href="/rank-dynamics/googles-searchwiki-surf-canyon-share-the-mossberg-solutions-column/">The Mossberg Solution: Web Searches That Really Bear Fruit, New Free Tools Aim to Make Online Results More Relevant by Tracking Your Reactions (video newscast)</a></strong><br />
+“At the end of the day, Google SearchWiki makes you do a lot of work. It might be beneficial for some people who want to save their searches, but Surf Canyon works with you as you go, on the fly. It works automatically and doesn’t make you do anything extra other than what you’re already doing.”<br />
+<em>The Wall Street Journal – January 14, 2009</em></p>
+
+<p><strong><a href="/rank-dynamics/where-is-search-going-search-engine-land-interview-with-gordon-hotchkiss/">Where Is Search Going?</a></strong><br />
+CEO Mark Cramer is interviewed by Gordon Hotchkiss, CEO of Enquiro and one of the most respected voices in understanding search user behavior. “I installed Surf Canyon and was fairly impressed. It was more helpful than I expected (though there may be few more skeptical critics of search user experiences than me)… If you’re not a search marketer [who often needs to see the “vanilla” version of the SERP], I’d definitely recommend taking it for a spin.”<br />
+<em>Search Engine Land – August 6, 2010</em></p>
+
+<p><strong><a href="/rank-dynamics/best-search-engine-winner/">About Web Search 2010 Reader’s Choice Awards Winners - Best Search Engine: Surf Canyon</a></strong><br />
+<em>About.com – March 3, 2010</em></p>
+
+<p><strong><a href="/rank-dynamics/additional-funding-and-new-advisors/">Surf Canyon gets another $250K for its improved search results</a></strong><br />
+<em>VentureBeat – October 8, 2009</em></p>
+
+<p><strong><a href="/rank-dynamics/search-user-interfaces-mention/">Ch. 9: Personalization in Search</a></strong><br />
+“Search User Interfaces,” by Marti Hearst, Professor at the University of California, Berkeley – July 2009</p>
+
+<p><strong><a href="/rank-dynamics/indispensable-remarkable-says-network-world/">Search tools: hardware, an add-on and a service</a></strong><br />
+“What’s surprising about Surf Canyon is just how good it is!… I now consider Surf Canyon indispensable… Surf Canyon is one of the best search tools I’ve seen for some time.”<br />
+<em>Network World – March 3, 2009</em></p>
+
+<p><strong><a href="/rank-dynamics/mits-technology-review-weighs-in/">Digging Deeper in Web Search, a personalization search tool reveals links buried deep within page results</a></strong><br />
+“Marti Hearst, a professor at the School of Information at the University of California, Berkeley, says that Surf Canyon succeeds in presenting the reordered links in a clear, useful, and unobtrusive way. It doesn’t require people to do any extra work, as does Google’s” SearchWiki.<br />
+<em>Technology Review – January 29, 2009</em></p>
+
+<p><strong><a href="/rank-dynamics/top-10-ases-for-2008/">Top 10 Alternative Search Engines of 2008, Top 100 Products of 2008</a></strong><br />
+<em>ReadWriteWeb – December 19, 2008</em></p>
+
+<p><strong><a href="/rank-dynamics/the-big-report-on-internet-search/">The Right Search Tool, It’s mostly a one-search-fits all world today. Startup activity suggests that could be ready to change.</a></strong><br />
+“… there are new tools that aren’t really search engines at all. Often these come embedded in other types of applications. Launched in February, Surf Canyon is a browser extension that uses “semantic real-time implicit personalization” to sort results from the large search engines and pull the most relevant to the fore.”<br />
+<em>InformationWeek – September 29, 2008 print edition</em></p>
+
+<p><strong><a href="/rank-dynamics/seed-funding-secured/">Search Startup Surf Canyon Raises a Seed Round</a></strong><br />
+<em>TechCrunch – May 9, 2008</em></p>
+
+<p><strong><a href="/rank-dynamics/the-reviews-are-rave/">Hijacking Search: Surf Canyon and ManagedQ Rethink The Search Experience</a></strong><br />
+“… what I like best about Surf Canyon is the interface. It doesn’t take you to another Web page. The recommended results just appear underneath the appropriate link. It feels more like an application than a cumbersome Website where you have to click through multiple pages to find what you want. Google could take a lesson in interface design from Surf Canyon here with all of its Ajax goodness.”<br />
+<em>TechCrunch – February 19, 2008</em></p>
+
+<h2 id="other-press-coverage">Other Press Coverage</h2>
+
+<p><strong><a href="/rank-dynamics/ceo-interview-by-technorati/">CEO Interview with Surf Canyon’s Mark Cramer</a></strong><br />
+<em>Technorati Technology – March 8, 2010</em></p>
+
+<p><strong><a href="/rank-dynamics/sizzling-says-the-aba-journal/">70 Sizzling Apps</a></strong><br />
+<em>American Bar Association (ABA) Journal – October 1, 2009</em></p>
+
+<p><strong><a href="/rank-dynamics/firefox-add-on-of-the-week/">Firefox Add-on of the Week: Surf Canyon</a></strong><br />
+<em>Maximum PC – September 22, 2009</em></p>
+
+<p><strong><a href="/rank-dynamics/columbus-dispatch-browser-theme-goes-live/">‘Booms!’ Offer SERP and Browser Customization</a></strong><br />
+<em>FOLIO: Magazine – August 19, 2009</em></p>
+
+<p><strong><a href="/rank-dynamics/all-corners-of-globe/">Un buscador que analiza su comportamiento</a></strong><br />
+<em>La Nación – August 8, 2009</em></p>
+
+<p><strong><a href="/rank-dynamics/v300-not-only-the-journey-but-the-destination/">Search startup Surf Canyon adds more ways to find relevant results</a></strong><br />
+“… [Surf Canyon] comes closer to giving you search results that you’re really looking for, rather than forcing you to enter multiple queries as you refine your search.”<br />
+<em>VentureBeat – July 30, 2009</em></p>
+
+<p><strong><a href="/rank-dynamics/all-corners-of-globe/">The Key to free apps</a></strong><br />
+“Surf Canyon works on Google, Yahoo and Bing, so no matter your personal taste in search engines, refined search results are but an extension install away.”<br />
+<em>The Globe and Mail – June 15, 2009</em></p>
+
+<p><strong><a href="/rank-dynamics/search-cloudlet-collaborates-with-surf-canyon-to-launch-new-search-site/">Surf Canyon And Search Cloudlet Combine to Form New Search Engine</a></strong><br />
+<em>CenterNetworks – June 10, 2009</em></p>
+
+<p><strong><a href="/rank-dynamics/search-cloudlet-collaborates-with-surf-canyon-to-launch-new-search-site/">Search Cloudlet and Surf Canyon combine forces</a></strong><br />
+<em>CNET Webware – June 9, 2009</em></p>
+
+<p><strong><a href="/rank-dynamics/featured-firefox-extension-for-search/">Surf Canyon: Featured FireFox Extension for Search</a></strong><br />
+<em>Search Engine Journal – June 4, 2009</em></p>
+
+<p><strong><a href="/rank-dynamics/top-3-firefox-extensions-for-bloggers/">15 useful Firefox extensions for bloggers</a></strong><br />
+“When you research a post on Google, Yahoo, or Live Search, chances are that you might be missing some relevant links on pages that are lower in the search results… Almost every time, Surf Canyon returned outstanding results.”<br />
+<em>CNET Webware – May 12, 2009</em></p>
+
+<p><strong><a href="/rank-dynamics/v204-further-refinements/">Surf Canyon: Targeted Search Extension for Firefox Gets an Update</a></strong><br />
+“… some browser extensions can really help streamline online searching. One of the best extensions for this is Surf Canyon”<br />
+<em>Web Worker Daily, a GigaOM Network Site – May 8, 2009</em></p>
+
+<p><strong><a href="/rank-dynamics/v204-further-refinements/">Surf Canyon: Using search engines just got easier</a></strong><br />
+<em>dotTech – May 2, 2009</em></p>
+
+<p><strong><a href="/rank-dynamics/the-barnacle-approach/">Google Watch: In an online ecosystem, the barnacles offer the benefit</a></strong><br />
+<em>Network World – April 3, 2009</em></p>
+
+<p><strong><a href="/rank-dynamics/one-of-20-recommended-add-ons-for-firefox/">Find the right Firefox add-ons</a></strong><br />
+<em>CNET Webware – March 28, 2009</em></p>
+
+<p><strong><a href="/rank-dynamics/all-corners-of-globe/">Surf Canyon - Scavare in profondità con le ricerche sul web</a></strong><br />
+<em>100Web2.0 – March 27, 2009</em></p>
+
+<p><strong><a href="/rank-dynamics/all-corners-of-globe/">The best Mac add-ons for Safari and Firefox</a></strong><br />
+“If search results from Google, Yahoo, MSN and Craigslist don’t give you the detail you want, Surf Canyon may be the add-on you’ve been looking for.”<br />
+<em>Macworld – March 3, 2009</em></p>
+
+<p><strong><a href="/rank-dynamics/all-corners-of-globe/">Personalized web searches become fast and free</a></strong><br />
+<em>ITExaminer – February 9, 2009</em></p>
+
+<p><strong><a href="/rank-dynamics/on-top-in-the-low-countries/">Five essential plugins to get more out of Firefox</a></strong><br />
+<em>T-mobile Netherlands – January 9, 2009</em></p>
+
+<p><strong><a href="https://web.archive.org/web/20170929195341/http://www.foliomag.com/startup-wants-publishers-let-subscribers-boost-google-ranking-them/" title="Archived copy: original no longer available">Startup Wants Publishers to Let Subscribers Boost Google Ranking for Them, Surf Canyon’s plug-in allows for customizable search results</a></strong><br />
+<em>FOLIO: Magazine – December 17, 2008</em></p>
+
+<p><strong><a href="/rank-dynamics/v200-welcome-to-mysurfcanyoncom/">Search startup Surf Canyon gets personal</a></strong><br />
+“Cramer describes the distinction as real-time explicit customization (SearchWiki) versus long-term explicit (My SurfCanyon), but you don’t have to follow his terminology to see that SurfCanyon sounds easier.”<br />
+<em>VentureBeat – December 9, 2008</em></p>
+
+<p><strong><a href="https://web.archive.org/web/20100703014202/http://www.mediapost.com/publications/?fa=Articles.showArticle&amp;art_aid=94766" title="Archived copy: original no longer available">Semantic Search Likely To Increase Paid Link Profits</a></strong><br />
+<em>Online Media Daily – November 14, 2008</em></p>
+
+<p><strong><a href="/rank-dynamics/intriguingly-focused/">New Google tools sift and sort search results</a></strong><br />
+<em>Betanews – October 30, 2008</em></p>
+
+<p><strong><a href="/rank-dynamics/media-coverage-from-asia/">Surf Canyon 智能化搜索[Firefox扩展]</a></strong><br />
+<em>Weborn.org – October 21, 2008</em></p>
+
+<p><strong><a href="/rank-dynamics/media-coverage-from-asia/">検索結果にセカンドオピニオンはいかがでしょうか？</a></strong><br />
+<em>Lifehacker Japan – October 18, 2008</em></p>
+
+<p><strong><a href="/rank-dynamics/kudos-from-network-world/">A better way to search?</a></strong><br />
+<em>Network World Podcast – October 13, 2008</em></p>
+
+<p><strong><a href="/rank-dynamics/kudos-from-network-world/">Surf Canyon improves search…really</a></strong><br />
+<em>Network World – October 8, 2008</em></p>
+
+<p><strong><a href="https://web.archive.org/web/20081126121018/http://www.bulletins-electroniques.com/ti/147_02.htm" title="Archived copy: original no longer available">ChunkIt et SurfCanyon : deux outils pour améliorer les résultats des grands moteurs de recherche</a></strong><br />
+Translation: “In practice, Surf Canyon quickly proved to be indispensable… even if users do not understand how Surf Canyon treats the pages (trade secrets oblige), they get results more relevant than before.”<br />
+<em>Technologies Internationales – October 1, 2008</em></p>
+
+<p><strong><a href="/rank-dynamics/i-miss-you-when-youre-gone/">Surf Canyon Digs Deep for Relevant Results</a></strong><br />
+“I guess the way I know that Surf Canyon is useful to me is that… I find I miss the functionality it brings when it isn’t available.”<br />
+<em>Web Worker Daily, a GigaOM Network Site – September 23, 2008</em></p>
+
+<p><strong><a href="/rank-dynamics/interesting-and-innovative-from-centernetworks/">Conversation With Search Application Surf Canyon CEO Mark Cramer</a></strong><br />
+<em>CenterNetworks – September 20, 2008</em></p>
+
+<p><strong><a href="/rank-dynamics/making-the-grade-in-school-20/">School 2.0 sites to bookmark now</a></strong><br />
+<em>Computerworld – August 14, 2008</em></p>
+
+<p><strong><a href="/rank-dynamics/surf-canyon-offers-insight-to-investors-business-daily/">Many Would-Be Google Killers Boast Big Weapon – VC Bucks</a></strong><br />
+<em>Investor’s Business Daily – August 7, 2008 (print edition)</em></p>
+
+<p><strong><a href="/rank-dynamics/givin-em-what-they-want/">Speculating In (Online) Real Estate</a></strong><br />
+“I love this idea [Surf Canyon] for a few reasons. It fits neatly into what the user is already doing at the time: no upskilling or behavioral change necessary. It integrates beautifully with the existing real estate. It offers something of genuine value to the consumer.”<br />
+<em>MediaPost: Search Insider – July 1, 2008</em></p>
+
+<p><strong><a href="/rank-dynamics/vatortv-interview/">Surf Canyon CEO Cramer on improving search results</a></strong><br />
+<em>Vator.TV – June 12, 2008</em></p>
+
+<p><strong><a href="/rank-dynamics/featured-download/">Featured Download: Surf Canyon Browser Extension Deepens Search Results</a></strong><br />
+<em>LifeHacker – May 12, 2008</em></p>
+
+<p><strong><a href="/rank-dynamics/seed-funding-secured/">Surf Canyon raises seed round to refine your search results</a></strong><br />
+<em>VentureBeat – May 9, 2008</em></p>
+
+<p><strong><a href="/rank-dynamics/featured-download/">Firefox plug-in personalizes search results</a></strong><br />
+<em>Pandia Search Engine News – May 8, 2008</em></p>
+
+<p><strong><a href="/rank-dynamics/popgadget-weighs-in/">Mark Cramer, CEO of SurfCanyon on Search &amp; Importance of User Feedback</a></strong><br />
+<em>Search Engine Journal – April 15, 2008</em></p>
+
+<p><strong><a href="/rank-dynamics/popgadget-weighs-in/">Surf Canyon pulls up relevant results deep in your search</a></strong><br />
+<em>Popgadget Personal Technology for Women – April 14, 2008</em></p>
+
+<p><strong><a href="/rank-dynamics/v101-released/">Surf Canyon Search Recommendations Adds User Options, Language Support</a></strong><br />
+<em>Mashable – April 2, 2008</em></p>
+
+<p><strong><a href="/rank-dynamics/the-geeks-have-spoken/">Feature: Search your search results with Surf Canyon</a></strong><br />
+“This is a must-have plug-in… I tend to use Google for the majority of my searching, and this tool breathed new life into the experience.”<br />
+<em>Geek.com – March 18, 2008</em></p>
+
+<p><strong><a href="/rank-dynamics/a-publisher-friendly-search-reformulation-alternative/">Way We Work: Improve Google Search with Surf Canyon</a></strong><br />
+<em>CivicActions Empowered – March 27, 2008</em></p>
+
+<p><strong><a href="/rank-dynamics/ceo-spotlight/">CEO Spotlight on Surf Canyon’s Mark Cramer</a></strong><br />
+<em>AltSearchEngines – March 21, 2008</em></p>
+
+<p><strong><a href="/rank-dynamics/the-geeks-have-spoken/">France loves search personalization service Surf Canyon</a></strong><br />
+<em>The Next Web – March 17, 2008</em></p>
+
+<p><strong><a href="/rank-dynamics/the-reviews-are-rave/">Bienvenue dans le troisième âge de la recherche en ligne</a></strong><br />
+<em>Rue89 – February 21, 2008</em></p>
+
+<p><strong><a href="/rank-dynamics/the-reviews-are-rave/">Surf Canyon: It’s a Feature, But One Google Should Buy</a></strong><br />
+<em>Profy – February 20, 2008</em></p>
+
+<p><strong><a href="/rank-dynamics/the-reviews-are-rave/">Surf Canyon targets relevant results via browser extension</a></strong><br />
+<em>CNET – February 19, 2008</em></p>
+
+<p><strong><a href="/rank-dynamics/the-reviews-are-rave/">Surf Canyon: Sophisticated Simplicity</a></strong><br />
+“I’ve been using the plug-in for several weeks now and have quickly grown to love it. It’s one of my favorite types of technology. I downloaded it and forgot about it until it made my life easier.”<br />
+<em>The Guidewire Group – February 19, 2008</em></p>
+
+<p><strong><a href="/rank-dynamics/the-reviews-are-rave/">Surf Canyon launches browser add-on to refine your search results</a></strong><br />
+<em>VentureBeat – February 19, 2008</em></p>
+
+<p><strong><a href="/rank-dynamics/the-reviews-are-rave/">Personalizing Search Results, Surf Canyon Risks Google’s Ire</a></strong><br />
+<em>InformationWeek – February 19, 2008</em></p>
+
+<p><strong><a href="/rank-dynamics/the-reviews-are-rave/">Lancement officiel de Surfcanyon!!</a></strong><br />
+Translation: “What is certain is that I’ve been using [Surf Canyon] for two months and it has become totally indispensable.”<br />
+<em>Outils Froid – February 19, 2008</em></p>
+
+<p><strong><a href="/rank-dynamics/the-reviews-are-rave/">Surf Canyon Refines Searches for You</a></strong><br />
+<em>Web Worker Daily, a GigaOM Network Site – February 19, 2008</em></p>
+
+<p><strong><a href="/rank-dynamics/the-reviews-are-rave/">Surf Canyon Launches Today!</a></strong><br />
+<em>AltSearchEngines – February 19, 2008</em></p>
+
+<p><strong><a href="/rank-dynamics/democom-innovator-to-watch/">Surf Canyon - Innovator to Watch</a></strong><br />
+<em>DEMO – January 6, 2008</em></p>
+
+<p><strong><a href="/rank-dynamics/the-covers-come-off/">Surf Canyon предлага технология за търсене, която се учи</a></strong><br />
+<em>Kaldata Software Reviews – September 29, 2007</em></p>
+
+<p><strong><a href="/rank-dynamics/the-covers-come-off/">Surf Canyon offers search technology that learns</a></strong><br />
+<em>CNET – September 28, 2007</em></p>
+
+<p><strong><a href="/rank-dynamics/the-covers-come-off/">Surf Canyon’s Mind Mapping Search Tool</a></strong><br />
+<em>Mashable – September 28, 2007</em></p>
+
+<p><strong><a href="/rank-dynamics/the-covers-come-off/">Surf Canyon lets you refine results within Google</a></strong><br />
+<em>VentureBeat – September 28, 2007</em></p>
+
+<h2 id="press-releases">Press Releases</h2>
+
+<p><strong>March 9, 2010: <a href="/rank-dynamics/selected-best-search-engine/">Surf Canyon Selected “Best Search Engine” in About.com Reader’s Choice Awards</a></strong><br />
+<em>Real-time Search Personalization Tops Google, Yahoo! and Bing</em><br />
+“The real-time and implicit user actions that Surf Canyon uses to improve the searching and finding experience are cutting edge,” states Jim Jansen, Associate Professor at Penn State University. “It is great for finding those ‘deep’ but relevant results when conducting difficult or ambiguous queries.”</p>
+
+<p><strong>November 10, 2009: <a href="/rank-dynamics/surf-canyon-surpasses-one-million-queries-a-day/">Surf Canyon Surpasses One Million Queries A Day</a></strong><br />
+<em>Real-time Personalization Application for Google, Yahoo! and Bing Experiences User Growth Along With Industry Recognition for SIGIR</em><br />
+“Crossing the million queries a day threshold is an impressive accomplishment,” said Mike Cassidy, CEO of travel guide and tour review site Ruba and co-founder of Direct Hit, a search engine that pioneered using user activity to affect relevancy. “Surf Canyon’s real-time search personalization is an exciting innovation and their growth clearly indicates that users are appreciating the value.”<br />
+“Surf Canyon’s evaluation is done on an operational system with real users, and it gives a lot of insight into the benefits of real-time personalization,” said Thorsten Joachims, Associate Professor of Computer Science at Cornell University. “This is a great paper and one of the most interesting, original and relevant IR papers I have read in a while!”</p>
+
+<p><strong>May 18, 2009: <a href="/rank-dynamics/brand-thunder-and-surf-canyon-partner-to-bring-personalized-search-to-custom-browsers/">Brand Thunder and Surf Canyon Partner to Bring Personalized Search to Custom Browsers</a></strong></p>
+
+<p><strong>December 9, 2008: <a href="/rank-dynamics/v200-press-release/">Personalized Internet Search Gets Smarter</a></strong><br />
+<em>Surf Canyon Version 2.0 Released</em></p>
+
+<p><strong>October 21, 2008: <a href="/rank-dynamics/significant-milestones-reached/">400,000 People Find Just What They Are Looking For With Surf Canyon</a></strong><br />
+<em>Smart Real-time Personalization Technology Accelerates Web Search “I’ve been using Surf Canyon for the past four months and have become so addicted to the re-ranking functionality that it bothers me whenever I’m on a machine that doesn’t have it installed,” said Michael Flower, Professor of Interdisciplinary Science Studies at Portland State University. “The value of this application for web-assisted research is so important that I’ve begun recommending it to all of my students.”</em></p>
+
+<p><strong>May 28, 2008: <a href="/rank-dynamics/seed-funding-secured/">Surf Canyon Receives Seed Funding for Search Application</a></strong><br />
+<em>Surf Canyon’s innovative technology accelerates the search process, enables searchers to find relevant information buried among results</em><br />
+According to Gene Munster, a Managing Director and Senior Research Analyst at Piper Jaffray who specializes in Internet and Digital Media, “After having spent time analyzing Surf Canyon’s product, we believe that, because of its ability to quickly and easily enable users to locate relevant information that might otherwise have been impossible to find, real-time personalization represents a significant next step in the evolution of search.”</p>
+
+<p><strong>February 19, 2008: <a href="/rank-dynamics/surf-canyon-launches-discovery-engine-for-search/">Surf Canyon Launches Discovery Engine for Search</a></strong><br />
+<em>Surf Canyon’s browser extension significantly accelerates the search process, enables searchers to find relevant information buried among results</em><br />
+“Surf Canyon significantly improves my search experience and the deeper results it delivers are spot on virtually every time,” said Carla Thompson, senior analyst with The Guidewire Group. “I also really like that it functions within my existing search; once installed, I’m able to enjoy the advantages without having to adjust my habits.”</p>]]></content><author><name>Mark Cramer</name></author><summary type="html"><![CDATA[A backup of /press.jsp.]]></summary></entry><entry><title type="html">The Onion Throws Wrench into Real-Time Contextualization</title><link href="https://mdcramer.github.io/rank-dynamics/onion-throws-wrench-real-time-contextualization/" rel="alternate" type="text/html" title="The Onion Throws Wrench into Real-Time Contextualization" /><published>2015-02-13T00:00:00-08:00</published><updated>2015-02-13T00:00:00-08:00</updated><id>https://mdcramer.github.io/rank-dynamics/onion-throws-wrench-real-time-contextualization</id><content type="html" xml:base="https://mdcramer.github.io/rank-dynamics/onion-throws-wrench-real-time-contextualization/"><![CDATA[<p>From the very beginning, Surf Canyon has been <a href="/rank-dynamics/discovering-discovery" title="Discovery Discovery">using the query “dolphins”</a> as an illustration of how real-time contextualization can <a href="/rank-dynamics/evaluating-surf-canyons-technology-part-2" title="Evaluating Surf Canyon's Technology">significantly enhance the user’s search experience</a>. In the field of information retrieval this query is a classic example of ambiguity: is the user looking for the football team or the animal? Other queries like “bears” (again, football team or animal), “SVM” (support vector machine or Silvercorp Metals) and “java” (programming language, coffee or island) are a few other classic examples.</p>
+
+<p>What’s nice about these classic examples, and why they are often used, is that it is easy to categorize results into one intent or another. While Surf Canyon’s real-time contextualization generally delivers the most user value with relatively homogeneous result sets, during demonstrations it is helpful to be able to easily “see” the effects, or lack thereof, of a particular ranking function on disambiguation.</p>
+
+<p>Now, however, thanks to <a href="http://www.theonion.com" title="the Onion - America's Finest News Source">the Onion</a>, we have a result for the query “dolphins” that could potentially span the two otherwise distinct and separate possible user intents: <a href="http://www.theonion.com/articles/florida-resort-allows-guests-to-swim-with-miami-do,37996/" title="Florida Resort Allows Guests To Swim With Miami Dolphins">Florida Resort Allows Guests to Swim with the Miami Dolphins</a>. Are users who select this result interested in the football team or the animal? Hard to say, although they are most certainly looking for a laugh.</p>
+
+<p><a href="http://www.theonion.com/articles/florida-resort-allows-guests-to-swim-with-miami-do,37996/"><img src="/assets/images/rank-dynamics/Swimming-with-Dolphins.jpg" alt="Picture from the Onion: Florida Resort Allows Guests To Swim With Miami Dolphins" /></a></p>
+
+<p>Picture from the Onion: Florida Resort Allows Guests To Swim With Miami Dolphins</p>]]></content><author><name>Mark Cramer</name></author><category term="commentary" /><category term="fun" /><summary type="html"><![CDATA[From the very beginning, Surf Canyon has been using the query “dolphins” as an illustration of how real-time contextualization can significantly enhance the user’s search experience. In the field of information retrieval this query is a classic example of ambiguity: is the user looking for the football team or the animal? Other queries like “bears” (again, football team or animal), “SVM” (support vector machine or Silvercorp Metals) and “java” (programming language, coffee or island) are a few other classic examples.]]></summary></entry></feed>
