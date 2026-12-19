@@ -47,6 +47,7 @@ author_profile: true
         <span class="tag-page__filter">on {{ blogs_with_tag[0].title }}</span>
       {% endif %}
     </h1>
+    <p class="tag-page__count"><span id="tag-post-count">{{ tagged.size }}</span> <span id="tag-post-noun">{% if tagged.size == 1 %}post{% else %}posts{% endif %}</span></p>
 
     {% for post in tagged %}
       <div class="tag-page__item" data-blog="{{ post.collection }}">
@@ -61,9 +62,13 @@ author_profile: true
   (function () {
     var select = document.getElementById('tag-blog-filter');
     function apply(value) {
+      var shown = 0;
       document.querySelectorAll('.tag-page__item').forEach(function (item) {
         item.hidden = value !== 'all' && item.getAttribute('data-blog') !== value;
+        if (!item.hidden) { shown++; }
       });
+      document.getElementById('tag-post-count').textContent = shown;
+      document.getElementById('tag-post-noun').textContent = shown === 1 ? 'post' : 'posts';
     }
     var initial = new URLSearchParams(location.search).get('blog');
     if (initial && select.querySelector('option[value="' + initial + '"]')) {

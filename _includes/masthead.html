@@ -50,7 +50,11 @@
         {%- endunless -%}
 
         <!-- DEBUG: url={{ page.url }} signature={{ signature }} collection={{ page.collection }} site_title={{ site_title }} site_url={{ site_url }} -->
+		{%- if page.url contains '/tags/' -%}
+		<a class="site-title" href="{{ '/' | relative_url }}" onclick="if (document.referrer.indexOf(location.origin) === 0 &amp;&amp; history.length &gt; 1) { history.back(); return false; }">&larr; Back</a>
+		{%- else -%}
 		<a class="site-title" href="{{ site_url }}">{{ site_title | replace: '-', ' ' }}</a>
+		{%- endif -%}
         <ul class="visible-links">
           {% for link in site.data.navigation.main %}
             <li class="masthead__menu-item"><a href="{{ link.url }}">{{ link.title }}</a></li>

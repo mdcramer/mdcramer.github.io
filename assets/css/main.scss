@@ -151,7 +151,7 @@
   display: block;
 }
 
-/* Tag pages: blog name under each post title, and the blog filter dropdown */
+/* Tag pages: blog name under each post title, post count, and the blog filter dropdown */
 .archive__item-blog {
   margin: 0 0 0.1em;
   font-size: $type-size-6;
@@ -166,4 +166,9 @@
   font: inherit;
   padding: 0.1em 0.3em;
   margin-left: 0.2em;
+}
+.tag-page__count {
+  margin: -0.5em 0 1em;
+  font-size: $type-size-6;
+  color: $muted-text-color;
 }
