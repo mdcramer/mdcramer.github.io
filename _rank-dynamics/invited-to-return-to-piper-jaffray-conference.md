@@ -1,9 +1,7 @@
 ---
 title: "Invited to Return to Piper Jaffray Conference"
 date: "2009-11-04"
-tags: 
-  - "announcements"
-  - "media"
+tags: [announcement, press]
 ---
 
 ![Piper Jaffray](/assets/images/rank-dynamics/piper-jaffray.jpg "Piper Jaffray")We're honored to announce that [Surf Canyon](/rank-dynamics/welcome/) has been invited to participate in the Web Discovery & Search Panel at Piper Jaffray's [Fifth Annual Global Internet Summit](http://www.piperjaffray.com/gis2009) to be held at the Rosewood Sand Hill in Menlo Park on November 10th and 11th.

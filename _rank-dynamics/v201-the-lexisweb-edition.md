@@ -1,9 +1,7 @@
 ---
 title: "v2.0.1 - The Lexis Web Edition"
 date: "2009-02-19"
-tags: 
-  - "announcements"
-  - "collaboration"
+tags: [release]
 ---
 
 It's been over ten weeks since our last release of [Surf Canyon](/rank-dynamics/welcome/), but the latest version ([v2.0.1](/rank-dynamics/product/#v201)) was pushed out today. The most notable enhancement is support for [Lexis Web](http://www.lexisweb.com), a new freely-available legal search engine where you can search legal-oriented web sites that are determined by [LexisNexis](http://www.lexis.com/) to be trustworthy and authoritative.

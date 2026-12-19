@@ -1,8 +1,7 @@
 ---
 title: "Search as a Conversation - Second Part of Search Engine Land Interview with Gordon Hotchkiss"
 date: "2010-10-01"
-tags: 
-  - "media"
+tags: [press]
 ---
 
 ![](/assets/images/rank-dynamics/Search-Engine-Land-Logo.jpg "Search Engine Land Logo")

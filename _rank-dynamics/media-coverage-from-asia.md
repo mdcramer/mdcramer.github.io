@@ -1,9 +1,7 @@
 ---
 title: "Media Coverage from Asia"
 date: "2008-10-23"
-tags: 
-  - "media"
-  - "testimonials"
+tags: [press, reviews]
 ---
 
 [Lifehacker Japan](http://www.lifehacker.jp/2008/10/post_294.html) recently wrote about Surf Canyon. While the technology wasn't explicitly developed for Japanese, it does work in many different languages, so it's great to see that it's delivering value. Here are some translated bits:

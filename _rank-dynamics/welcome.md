@@ -3,7 +3,7 @@ title: "Rank Dynamics (fka Surf Canyon): The Archive"
 excerpt: "An archive of Rank Dynamics (fka Surf Canyon), the company I founded. Its browser extension re-ranked search results in real time."
 date: 2021-12-23
 last_modified_at: 2026-12-15
-tags: [top-posts, announcements, blog, web-pages, patent, research]
+tags: [announcement, research, machine-learning]
 ---
 This is an archive of the <span class="dead-link" title="Website no longer available" tabindex="0">Rank Dynamics</span> (fka Surf Canyon) blog and primary website pages. I founded the company in 2006. The company and its browser extensions are no longer active.
 
@@ -41,15 +41,11 @@ See [The Mossberg Column](/rank-dynamics/googles-searchwiki-surf-canyon-share-th
  - [The Mossberg Column](/rank-dynamics/googles-searchwiki-surf-canyon-share-the-mossberg-solutions-column): Web Searches That Really Bear Fruit
  - [The Four Quadrants of Personalization](/rank-dynamics/the-four-quadrants-of-personalization/): implicit and explicit personalization, in real time and over the long term
  - [Where is Search Going?](/rank-dynamics/where-is-search-going-search-engine-land-interview-with-gordon-hotchkiss/): an interview with Gordon Hotchkiss
- - [Best Search Engine](/rank-dynamics/best-search-engine-winner/): Abo<span>ut.co</span>m Reader's Choice Award
+ - [Best Search Engine](/rank-dynamics/best-search-engine-winner/): About.com Reader's Choice Award
  - [Selected for Oral Presentation at SIGIR '09](/rank-dynamics/selected-for-oral-presentation-at-sigir-09/)
  - [Joint paper with Bing and Microsoft Research Accepted for Publication by CIKM 2013](/rank-dynamics/joint-paper-with-bing-and-microsoft-research-accepted-for-publication-by-cikm-2013/)
  - [Evaluating Dynamic Ranking Technology](/rank-dynamics/evaluating-surf-canyons-technology-part-2/): up to 40% Improvement in Relevance
  - [USPTO Awards Third Patent](/rank-dynamics/uspto-awards-third-patent-to-surf-canyon/)
-
-[comment]: <> (https://stackoverflow.com/a/20885980/852795 for adding comments to markdown)
-[comment]: <> (https://github.com/TryGhost/Ghost/issues/9566#issuecomment-723738249 for discussion on auto-hyperlinking URLs)
-[comment]: <> (https://stackoverflow.com/a/25707855/852795 for solution to auto-hyperlinking URLs)
 
 # Patents
 Surf Canyon was awarded six U.S. patents in three families. Citation counts are approximate, taken from Google Patents in December 2026, and count every patent family that cites any member of the patent's family, continuations included. Families 1 and 3 both grow out of the same 2006 provisional application, so many of their citations overlap.

@@ -2,7 +2,7 @@
 title: "Google’s SearchWiki & Surf Canyon Share The Mossberg Solution Column"
 date: "2009-01-14"
 last_modified_at: 2026-12-12
-tags: [top-posts, discovery, media, personalization, testimonials]
+tags: [press, reviews, personalization]
 ---
 
 Katherine Boehret at the Wall Street Journal wrote this week's [The Mossberg Solution](http://online.wsj.com/article/SB123189045689079109.html){:target="_blank"} column, which will appear in tomorrow's print edition, entitled "[Web Searches That Really Bear Fruit](http://allthingsd.com/20090113/web-searches-that-really-bear-fruit/){:target="_blank"}." The subject, two "new free tools \[that\] aim to make online results more relevant by tracking your reactions," is Google's [SearchWiki](http://googleblog.blogspot.com/2008/11/searchwiki-make-search-your-own.html){:target="_blank"} and Surf Canyon.

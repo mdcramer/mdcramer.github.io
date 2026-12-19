@@ -1,9 +1,7 @@
 ---
 title: "Panel Participatation at Add-on-Con"
 date: "2008-12-07"
-tags: 
-  - "announcements"
-  - "presentations"
+tags: [events]
 ---
 
 On December 11th, [Mike Wertheim](/rank-dynamics/team/), our Chief Architect, will be participating on the "[Lessons learned developing add-ons for multiple platforms](http://www.add-on-con.com/technical.html)" panel at [Add-on-Con](http://www.add-on-con.com/), the first ever conference dedicated to the building and Marketing of Add-ons.

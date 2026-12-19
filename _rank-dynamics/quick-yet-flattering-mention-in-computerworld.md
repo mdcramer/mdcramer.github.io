@@ -1,6 +1,7 @@
 ---
 title: "Quick, yet Flattering, Mention in Computerworld"
 date: "2012-03-03"
+tags: [press]
 ---
 
 [Stefan Hammon](http://www.linkedin.com/pub/stefan-hammond/b/489/903), writing an article for [Computerworld](http://news.idg.no/cw/art.cfm?id=51E659AD-DD59-A751-D66280576591D787) about Google's new privacy policy, had this to say:

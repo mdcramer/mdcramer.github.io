@@ -1,10 +1,7 @@
 ---
 title: "Scobleized!"
 date: "2014-06-24"
-tags: 
-  - "demonstration"
-  - "media"
-  - "presentations"
+tags: [press, events]
 ---
 
 [Surf Canyon](/rank-dynamics/welcome/ "Surf Canyon") CEO Mark Cramer was honored to be interviewed by [Robert Scoble](https://www.facebook.com/RobertScoble "Robert Scoble on Facebook") on May 27th. While we always enjoy talking about how our technology dramatically improves the search experience, it is especially exciting to do so with such a renowned blogger and evangelist, who has a studio with three cameras. Here is a table of contents:

@@ -1,9 +1,7 @@
 ---
 title: "\"Sizzling\" says the ABA Journal"
 date: "2009-11-04"
-tags: 
-  - "media"
-  - "testimonials"
+tags: [press, reviews]
 ---
 
 ![iPhone on Fire](/assets/images/rank-dynamics/iphone-on-fire.jpg "iPhone on Fire")In the October edition of the [American Bar Association (ABA) Journal](http://www.abajournal.com/magazine/70_sizzling_apps), Surf Canyon was included in the list of "sizzling" lawyer-friendly apps designed to "pump up your PC, PDA and smartphone." Under the "Research & Reference" section:

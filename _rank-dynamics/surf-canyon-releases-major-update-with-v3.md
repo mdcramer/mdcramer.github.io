@@ -1,9 +1,7 @@
 ---
 title: "Surf Canyon Releases Major Update with v3"
 date: "2009-08-05"
-tags: 
-  - "announcements"
-  - "press-releases"
+tags: [release, press-release]
 ---
 
 _Destination Search Engine, SearchBar Enhancements, Updated Algorithm and New Website all Lead to Improved User Experience_

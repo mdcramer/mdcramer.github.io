@@ -3,7 +3,7 @@ title: "Mistral, mon nouvel amour"
 excerpt: "Adding Mistral as another option on the backend for both chats and embeddings."
 date: 2026-11-10
 last_modified_at:
-tags: [mistral, api, codex]
+tags: [infrastructure]
 ---
 
 Anyone who knows me mildly well is aware that I'm a Francophile. I lived in France for almost four years, learned to speak the language fluently, read the unabridged version of _Les Miserables_ in _version originale_, still have many friends there and try to visit as often as I can. Since living in Paris in the '90s, I've dreamed of one day living there again. That's still a plan.

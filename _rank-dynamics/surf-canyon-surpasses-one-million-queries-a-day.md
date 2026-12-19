@@ -1,11 +1,7 @@
 ---
 title: "Surf Canyon Surpasses One Million Queries A Day"
 date: "2009-11-11"
-tags: 
-  - "top-posts"
-  - "announcements"
-  - "press-releases"
-  - "testimonials"
+tags: [press-release, reviews]
 ---
 
 _Real-time Personalization Application for Google, Yahoo! and Bing Experiences User Growth Along With Industry Recognition for SIGIR_

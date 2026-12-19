@@ -1,8 +1,7 @@
 ---
 title: "Vator.tv Interview"
 date: "2008-06-15"
-tags: 
-  - "media"
+tags: [press]
 ---
 
 John Shinal at [Vator.tv](http://www.vator.tv/news/show/surf-canyon-interview-08-10) sat down with Mark Cramer to discuss Surf Canyon. Charles Knight, at [Alt Search Engines](http://altsearchengines.com/2008/06/14/surf-canyon-ceo-cramer-improving-search-results/), who never misses anything, also posted the interview.

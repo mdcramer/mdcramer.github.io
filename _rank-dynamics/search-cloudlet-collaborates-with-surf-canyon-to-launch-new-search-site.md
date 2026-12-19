@@ -1,12 +1,7 @@
 ---
 title: "Search Cloudlet Collaborates with Surf Canyon to Launch New Search Site"
 date: "2009-06-10"
-tags: 
-  - "announcements"
-  - "collaboration"
-  - "media"
-  - "press-releases"
-  - "testimonials"
+tags: [release, press-release, press, reviews, partnership]
 ---
 
 ![Search Cloudlet Logo](/assets/images/rank-dynamics/search-cloudlet-logo.jpg "Search Cloudlet Logo")This morning at the [Launch: Silicon Valley 2009](/rank-dynamics/launch-silicon-valley-2009-selection), Surf Canyon announced the launch of a collaborative effort with [Search Cloudlet](http://www.getcloudlet.com/) to produce a search site, available at <span class="dead-link" title="Website no longer available" tabindex="0">Cloudlet.SurfCanyon.com</span>, combining the two company's complimentary technologies. In addition to having the opportunity to demonstrate the new product at LSV 2009, Josh Lowensohn, associate editor for CNET's [Webware.com](http://news.cnet.com/8301-17939_109-10260509-2.html), covered the launch and had this to say:

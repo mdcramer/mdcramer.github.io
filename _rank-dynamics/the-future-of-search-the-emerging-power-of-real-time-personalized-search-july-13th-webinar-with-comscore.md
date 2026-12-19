@@ -1,10 +1,7 @@
 ---
 title: "The Future of Search: The Emerging Power of Real-time Personalized Search - July 13th Webinar with comScore"
 date: "2010-06-30"
-tags: 
-  - "announcements"
-  - "personalization"
-  - "presentations"
+tags: [events, partnership, personalization]
 ---
 
 On July 13th, Mark Cramer, CEO of Surf Canyon, will join [Eli Goodman](http://searchenginewatch.com/3639831), [comScore](http://www.comscore.com/) Search Evangelist, for a webinar discussion on the future of search and real-time personalization. To get an idea of the format, comScore offers a [library](http://www.comscore.com/Press_Events/Presentations_Whitepapers) of previous webinars. Here is a copy of the webinar invitation that comScore sent out this morning. We hope that you can attend.

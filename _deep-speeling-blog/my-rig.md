@@ -1,7 +1,7 @@
 ---
 title: "My rig"
 excerpt: "Having a powerful local machine with a GPU doesn't hurt."
-tags: [GPU, local machine, computer, aws]
+tags: [infrastructure]
 date: 2017-09-15
 last_modified_at: 2017-10-04
 ---

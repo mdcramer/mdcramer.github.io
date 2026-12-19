@@ -3,7 +3,7 @@ title: "Check out the guts"
 excerpt: "What the MyMemoChat memory sidebar reveals about how the prototype personalizes a conversation."
 date: 2026-11-11
 last_modified_at:
-tags: [patent, sidebar]
+tags: [memories, personalization, machine-learning]
 ---
 
 I did something with the MyMemoChat prototype that some folks might find curious. I put a memory sidebar on the left so you can see what the prototype remembers, how it groups related memories and how much weight each memory carries.

@@ -1,9 +1,7 @@
 ---
 title: "\"Indispensable\", \"remarkable\" says Network World"
 date: "2009-03-03"
-tags: 
-  - "media"
-  - "testimonials"
+tags: [press, reviews]
 ---
 
 Mark Gibbs at [Network World](http://www.networkworld.com/columnists/2009/030309-gearhead.html) just wrote up Surf Canyon for the second time (here was the [first](/rank-dynamics/kudos-from-network-world)) and we are flattered!

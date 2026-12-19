@@ -1,11 +1,7 @@
 ---
 title: "Panel Participation at Add-on-Con"
 date: "2010-01-25"
-tags: 
-  - "code"
-  - "media"
-  - "presentations"
-  - "tutorials"
+tags: [events]
 ---
 
 Once again, [Mike Wertheim](/rank-dynamics/team/), our Chief Architect, participated in a panel discussion at the 2009 [Add-on-Con](http://addoncon.com) on December 11th at the Computer History Museum in Mountain View. Like [last year's topic](/rank-dynamics/panel-participatation-at-add-on-con), this one was related to cross-browser development. For everyone who missed it, you can watch the video either below or on the Add-on-Con [blog](http://addoncon.com/blog/?p=116).

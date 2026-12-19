@@ -1,9 +1,7 @@
 ---
 title: "v2.0.5 - Badda Bing!"
 date: "2009-06-04"
-tags: 
-  - "announcements"
-  - "personalization"
+tags: [release, personalization]
 ---
 
 The big news with [v2.0.5](/rank-dynamics/product/#v205), released this morning, is integration with Microsoft's shiny new search engine, [Bing](http://www.bing.com)! Only launched on Monday of this week, Bing is very impressive and has been receiving [wonderful reviews](http://www.techcrunch.com/2009/06/01/apparently-bing-is-something-of-a-hit/). Now, only a few days later, thanks to the latest version of Surf Canyon's [glowingly-reviewed](/rank-dynamics/googles-searchwiki-surf-canyon-share-the-mossberg-solutions-column), [award-winning](/rank-dynamics/top-10-ases-for-2008) [application](/rank-dynamics/welcome/), it's even better:

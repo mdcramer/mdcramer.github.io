@@ -1,10 +1,7 @@
 ---
 title: "More Pudding"
 date: "2015-10-30"
-tags: 
-  - "top-posts"
-  - "demonstration"
-  - "research"
+tags: [research, partnership, machine-learning]
 ---
 
 You may be forgiven for thinking that this post is the same as the [previous](/rank-dynamics/the-proof-is-in-the-pudding/), but as scientists are wont to do, we are conducting a 2nd experiment with eBay's API in an attempt to replicate and confirm the impressive results from the 1st experiment.

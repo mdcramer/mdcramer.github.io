@@ -1,9 +1,7 @@
 ---
 title: "Taking to the Radio Waves"
 date: "2008-09-27"
-tags: 
-  - "media"
-  - "presentations"
+tags: [press, events]
 ---
 
 Over the past month, Mark Cramer has been interviewed on the subject of Surf Canyon by a number of radio stations around the country. You may listen here:

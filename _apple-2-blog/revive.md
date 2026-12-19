@@ -1,10 +1,7 @@
 ---
 title: "Bringing the clunker back to life"
 excerpt: "The old Apple ][+ had not been turned on in decades. It needed a lot of help to work again."
-tags:
-  - restoration
-  - RAM
-  - memory
+tags: [restoration, hardware, memory]
 date: 2022-06-06
 last_modified_at: 2022-07-03
 ---

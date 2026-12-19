@@ -1,10 +1,7 @@
 ---
 title: "Refactoring"
 excerpt: "Changing the BASIC code... after only one week."
-tags:
-  - machine learning
-  - synthesizing data
-  - refactoring
+tags: [programming, machine-learning]
 date: 2025-07-13
 last_modified_at: 2026-06-20
 ---

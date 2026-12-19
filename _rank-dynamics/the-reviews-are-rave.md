@@ -1,10 +1,7 @@
 ---
 title: "The Reviews Are Rave"
 date: "2008-02-19"
-tags: 
-  - "top-posts"
-  - "media"
-  - "testimonials"
+tags: [press, reviews]
 ---
 
 This morning, Carla Thompson, senior analyst at [The Guidewire Group](http://guidewiregroup.wordpress.com/2008/02/19/surf-canyon-sophisticated-simplicity/), had some glowing things to say about her experiences with Surf Canyon:

@@ -1,9 +1,7 @@
 ---
 title: "Where Is Search Going? - Search Engine Land Interview with Gordon Hotchkiss"
 date: "2010-08-06"
-tags: 
-  - "media"
-  - "testimonials"
+tags: [press, reviews]
 ---
 
 [![](/assets/images/rank-dynamics/Search-Engine-Land-Logo.jpg "Search Engine Land Logo")](http://searchengineland.com/where-is-search-going-surf-canyons-mark-cramer-48224)

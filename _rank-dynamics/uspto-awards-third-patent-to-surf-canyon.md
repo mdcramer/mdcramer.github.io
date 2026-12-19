@@ -1,10 +1,7 @@
 ---
 title: "USPTO Awards Third Patent to Surf Canyon"
 date: "2013-04-30"
-tags: 
-  - "top-posts"
-  - "announcements"
-  - "research"
+tags: [announcement, research, partnership, machine-learning]
 ---
 
 ![USPTO Logo](/assets/images/rank-dynamics/USPTO-Logo.jpg)

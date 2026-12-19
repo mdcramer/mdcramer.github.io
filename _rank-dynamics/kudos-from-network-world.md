@@ -1,9 +1,7 @@
 ---
 title: "Kudos from Network World"
 date: "2008-10-08"
-tags: 
-  - "media"
-  - "testimonials"
+tags: [press, reviews]
 ---
 
 Mark Gibbs at [Network World](http://www.networkworld.com/newsletters/web/2008/100608web2.html) recently evaluated our application and had this to say in his article entitled "Surf Canyon improves search...really":

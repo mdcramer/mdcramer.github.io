@@ -1,10 +1,7 @@
 ---
 title: "“Fully Dynamic” Search on TechCrunch"
 date: "2010-10-12"
-tags: 
-  - "top-posts"
-  - "announcements"
-  - "media"
+tags: [release, press]
 ---
 
 ![](/assets/images/rank-dynamics/TechCrunch-Logo.jpg "TechCrunch Logo")Alexia Tsotsis at [TechCrunch](http://techcrunch.com/2010/10/11/surf-canyon-adds-fully-dynamic-instant-search/) has posted an article about the new "Fully Dynamic" search being offered by Surf Canyon. As users know, Surf Canyon has been making search dynamic for some time. Recently, however, with the launch of [Instant](http://www.google.com/instant/), Google has also started to make search dynamic. As explained by Mark Cramer, CEO of Surf Canyon, the two are not only compatible, but complimentary:

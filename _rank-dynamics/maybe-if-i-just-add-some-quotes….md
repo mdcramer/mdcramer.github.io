@@ -1,10 +1,7 @@
 ---
 title: "Maybe if I Just Add Some Quotes…"
 date: "2008-01-16"
-tags: 
-  - "personalization"
-  - "reformulation"
-  - "research"
+tags: [commentary, machine-learning, personalization]
 ---
 
 Perhaps lost in all the coverage surrounding the extraordinary financial successes of search-related companies is the story regarding growing dissatisfaction with internet search. These stats from an InformationWeek article entitled “[The Ultimate Search Engine](http://www.informationweek.com/internet/showArticle.jhtml?articleID=201202986)” are nonetheless becoming more familiar:

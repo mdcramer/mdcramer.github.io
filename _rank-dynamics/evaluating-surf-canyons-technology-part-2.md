@@ -1,12 +1,7 @@
 ---
 title: "Evaluating Dynamic Ranking Technology (Part 2)"
 date: "2008-12-01"
-tags: 
-  - "top-posts"
-  - "discovery"
-  - "personalization"
-  - "research"
-  - "tutorials"
+tags: [research, machine-learning, personalization]
 ---
 
 In a [Part I](/rank-dynamics/evaluating-surf-canyons-technology-part-1/), we began discussing some quantitative evaluations of the technology reported in our **[research paper](/assets/papers/SurfCanyonDemonstrationResearchPaper.pdf)**. The goal in these studies is to see if search engine users get any value out of real-time implicit personalization and, if so, to find metrics that we can use to quantify this value.

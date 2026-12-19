@@ -1,9 +1,7 @@
 ---
 title: "Don't ask... just do it!"
 date: "2008-02-06"
-tags: 
-  - "discovery"
-  - "personalization"
+tags: [commentary, machine-learning, personalization]
 ---
 
 “Personalization,” which is the tailoring of a product to the specific interests and needs of an individual, has been widely heralded as an important web innovation as search engines, and websites in general, work to deliver greater value to users. There are, in general, two types of personalization, explicit and implicit, which must _both_ be employed to achieve the greatest benefit for the user. Through the examination of some of the limitations of the former, however, we can gain a greater appreciation for the importance of the latter.

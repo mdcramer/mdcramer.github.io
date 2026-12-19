@@ -1,10 +1,7 @@
 ---
 title: "Citation in Cornell University Ph.D. Dissertation"
 date: "2010-10-30"
-tags: 
-  - "top-posts"
-  - "research"
-  - "testimonials"
+tags: [research, partnership, machine-learning]
 ---
 
 [![](/assets/images/rank-dynamics/Cornell-University-Logo.jpg "Cornell University")](http://www.cs.cornell.edu/)"**[New Learning Frameworks for Information Retrieval](http://www.yisongyue.com/yue_thesis.pdf)**" is the title of [Yisong Yue's](http://www.yisongyue.com/) January 2011 Ph.D. dissertation at [Cornell University](http://www.cornell.edu/). (Professor [Thorsten Joachims](http://www.cs.cornell.edu/People/tj/), his Ph.D. adviser, [flatteringly reviewed](/rank-dynamics/surf-canyon-surpasses-one-million-queries-a-day) Surf Canyon in the past.) While the thesis generally "proposes principled approaches to formalize the learning problems for information retrieval, with an eye towards developing a united learning framework," it specifically discusses dynamic search interfaces and the value of disambiguating intent and implicitly re-ranking results in real time.

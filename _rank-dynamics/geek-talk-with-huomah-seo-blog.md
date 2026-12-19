@@ -1,10 +1,7 @@
 ---
 title: "Geek Talk with HuoMah SEO Blog"
 date: "2010-02-22"
-tags: 
-  - "media"
-  - "personalization"
-  - "testimonials"
+tags: [press, reviews, personalization]
 ---
 
 ![HuoMah SEO Blog Logo](/assets/images/rank-dynamics/huomah-seo-blog-logo.jpg "HuoMah SEO Blog Logo")Mark Cramer, CEO of [Surf Canyon](/rank-dynamics/welcome/), recently had the pleasure of a technical discussion regarding real-time search personalization with David Harry, an SEO Expert and author of the very popular [HuoMah SEO Blog](http://www.huomah.com/Search-Engines/Algorithm-Matters/Talking-real-time-personalized-search.html). David has this to say about Surf Canyon:

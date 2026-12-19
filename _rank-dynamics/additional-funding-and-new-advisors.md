@@ -1,10 +1,7 @@
 ---
 title: "Additional Funding and New Advisors"
 date: "2009-10-08"
-tags: 
-  - "top-posts"
-  - "announcements"
-  - "media"
+tags: [announcement, press]
 ---
 
 ![VentureBeat Logo](/assets/images/rank-dynamics/venturebeat-logo.jpg "VentureBeat Logo")As Anthony Ha at [Venture Beat](http://venturebeat.com/2009/10/08/surf-canyon-gets-another-250k-for-its-improved-search-results/) just reported, we have successfully closed an additional $250,000 in funding. We're naturally excited by the vote of confidence from both our existing as well as new investors and would like to thank them for their support.

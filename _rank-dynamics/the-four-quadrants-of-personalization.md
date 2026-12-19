@@ -1,10 +1,7 @@
 ---
 title: "The Four Quadrants of Personalization"
 date: "2009-01-14"
-tags: 
-  - "discovery"
-  - "personalization"
-  - "research"
+tags: [commentary, machine-learning, personalization]
 ---
 
 Yesterday, [The Mossberg Solution Column](http://online.wsj.com/article/SB123189045689079109.html) of the Wall Street Journal ran an article about Google's [SearchWiki](http://googleblog.blogspot.com/2008/11/searchwiki-make-search-your-own.html) and Surf Canyon. While we've released an update of our software to make sure that these two technologies are [compatible](/rank-dynamics/v116-searchwiki-compatibility) and have discussed how they [compliment each other](/rank-dynamics/googles-searchwiki-surf-canyon-share-the-mossberg-solutions-column), it's perhaps worth positioning these technologies in a larger framework of search personalization.

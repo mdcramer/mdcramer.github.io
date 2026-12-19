@@ -1,8 +1,7 @@
 ---
 title: "Some Java to Search Etsy for Matching Products"
 date: "2014-01-16"
-tags: 
-  - "code"
+tags: [tutorial]
 ---
 
 To put together a <span class="dead-link" title="Website no longer available" tabindex="0">demonstration of Surf Canyon's search technology with Etsy's products</span>, we needed some Java code that would search Etsy and return a list of matching products.  We assumed that this could probably be done in about 100 lines of Java code.

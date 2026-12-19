@@ -1,9 +1,7 @@
 ---
 title: "Firefox Add-on of the Week"
 date: "2009-09-22"
-tags: 
-  - "media"
-  - "testimonials"
+tags: [press, reviews]
 ---
 
 ![Maximum PC](/assets/images/rank-dynamics/maximumpc.jpg "Maximum PC")Florence Ion at [Maximum PC](http://www.maximumpc.com/) has selected Surf Canyon as the [Firefox Add-on of the Week](http://www.maximumpc.com/article/web_exclusive/firefox_addon_week_surf_canyon):

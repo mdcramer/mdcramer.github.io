@@ -1,9 +1,7 @@
 ---
 title: "All Corners of the Globe"
 date: "2009-07-08"
-tags: 
-  - "media"
-  - "testimonials"
+tags: [press, reviews]
 ---
 
 ![Globe](/assets/images/rank-dynamics/globe.jpg "Globe")Over the past few months there has been considerable discussion regarding Surf Canyon everywhere from Bengaluru to Sarawa, which we'd like to recap.

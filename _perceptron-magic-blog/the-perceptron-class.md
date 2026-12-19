@@ -2,7 +2,7 @@
 title: The Perceptron Class
 excerpt: Provide description of a Perceptron and build the initial, basic Perceptron
   class.
-tags: [Perceptron]
+tags: [machine-learning, tutorial]
 date: 2019-01-05
 last_modified_at: 2021-12-24
 ---

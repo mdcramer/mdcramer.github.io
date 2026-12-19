@@ -1,10 +1,7 @@
 ---
 title: "Significant Milestones Reached"
 date: "2008-10-21"
-tags: 
-  - "announcements"
-  - "press-releases"
-  - "testimonials"
+tags: [press-release, reviews]
 ---
 
 Surf Canyon recently reached some significant milestones which we shared in this [press release](http://www.marketwatch.com/news/story/400000-people-find-just-they/story.aspx?guid={B89CDB8F-6AF4-4092-92CB-8CEDA944B6A9}):

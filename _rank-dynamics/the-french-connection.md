@@ -1,9 +1,7 @@
 ---
 title: "The French Connection"
 date: "2007-11-21"
-tags: 
-  - "media"
-  - "testimonials"
+tags: [press, reviews]
 ---
 
 Surf Canyon recently received some positive coverage in the Hexagon, with nice reviews at [Outils Froids](http://www.outilsfroids.net/news/surf-canyon-un-service-qui-affine-vos-recherches-en-temps-reel) and [Journalistiques](http://www.journalistiques.fr/post/2007/11/21/Surf-Canyon-aiguise-la-curiosite-et-approfondit-la-recherche). While both are in French, we have taken the liberty of translating a sentence from the conclusion of M. Deschamps' article:

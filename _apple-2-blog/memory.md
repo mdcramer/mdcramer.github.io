@@ -1,10 +1,7 @@
 ---
 title: "Remembering memory"
 excerpt: "Squeezing everything in 64Kb is not easy."
-tags:
-  - memory map
-  - RAM
-  - garbage collection
+tags: [memory, programming]
 date: 2026-06-15
 last_modified_at: 2026-06-20
 ---

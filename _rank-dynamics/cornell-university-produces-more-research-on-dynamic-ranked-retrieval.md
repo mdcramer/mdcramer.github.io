@@ -1,10 +1,7 @@
 ---
 title: "Cornell University Produces More Research on Dynamic Ranked Retrieval"
 date: "2012-01-18"
-tags: 
-  - "top-posts"
-  - "research"
-  - "testimonials"
+tags: [research, partnership, machine-learning]
 ---
 
 ![](/assets/images/rank-dynamics/Cornell-University-Logo.jpg "Cornell University")The research team at [Cornell University](http://www.cs.cornell.edu/), headed by Professor [Thorsten Joachims](http://www.cs.cornell.edu/People/tj/), has produced another paper relating to [Surf Canyon](/rank-dynamics/welcome/) entitled "**[Structured Learning of Two-Level Dynamic Rankings](http://www.cs.cornell.edu/People/tj/publications/raman_etal_11a.pdf "Structured Learning of Two-Level Dynamic Rankings").**" It was presented on October 26, 2011 at [CIKM](http://www.cikm2011.org/schedule_wednesday) in Glasgow. This paper further explores the concept of "**[Dynamic Ranked Retrieval](http://www.cs.cornell.edu/people/tj/publications/brandt_etal_11a.pdf "Dynamic Ranked Retrieval")**" by proposing a two-level dynamic ranking model:

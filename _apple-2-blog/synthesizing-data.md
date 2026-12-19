@@ -1,9 +1,7 @@
 ---
 title: "In the beginning, there was data"
 excerpt: "Turning to machine learning, I begin by synthesizing some data."
-tags:
-  - machine learning
-  - synthesizing data
+tags: [machine-learning, programming]
 date: 2025-07-06
 ---
 

@@ -1,9 +1,7 @@
 ---
 title: "If Google was a Guy"
 date: "2014-01-17"
-tags: 
-  - "fun"
-  - "reformulation"
+tags: [commentary, fun]
 ---
 
 The College Humor video below is NSFW, contains some profanity and mild sexual situations, but we're posting it here because not only is it amusing, but it is an interesting insight into the relationship between users and search engines.

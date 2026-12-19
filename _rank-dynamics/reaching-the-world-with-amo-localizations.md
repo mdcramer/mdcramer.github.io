@@ -1,9 +1,7 @@
 ---
 title: "Reaching the World with AMO Localizations"
 date: "2010-07-30"
-tags: 
-  - "collaboration"
-  - "tutorials"
+tags: [announcement]
 ---
 
 ![](/assets/images/rank-dynamics/Modules-pour-Firefox.jpg "Modules pour Firefox")

@@ -1,8 +1,7 @@
 ---
 title: "v3.0.1 - Little Maintenance Update"
 date: "2009-08-28"
-tags: 
-  - "announcements"
+tags: [release]
 ---
 
 While there are no fancy new features or enhancement to announce this time, this [latest version](/rank-dynamics/product/) was released to handle compatibility with some changes on Google's search page. If you're using [Bing](http://www.Bing.com) or [Yahoo!](http://search.yahoo.com/) then you don't need this one, but we'd recommend that you grab it anyway.

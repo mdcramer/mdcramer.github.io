@@ -1,9 +1,7 @@
 ---
 title: "Motivation"
 excerpt: "Why build neural networks using a Perceptron class?"
-tags:
-  - Perceptron
-  - motivation
+tags: [motivation, machine-learning]
 date: 2018-12-26
 last_modified_at: 2019-01-06T04:50:00.000+00:00
 ---

@@ -1,11 +1,7 @@
 ---
 title: "The Problem: Too Many Results"
 date: "2008-07-30"
-tags: 
-  - "discovery"
-  - "personalization"
-  - "reformulation"
-  - "research"
+tags: [commentary, machine-learning, personalization]
 ---
 
 [Cuil](http://www.cuil.com) just launched their search engine which boasts the [largest index](http://searchengineland.com/080728-000100.php) on the internet with 120 billion pages. (121,617,892,992 to be precise, as posted on their home page.) While the exact numbers are not always made available, Google, Yahoo! and Microsoft also all have 10s of billions of pages in their indexes. Having as comprehensive an index as possible is a fabulous thing, and a very important prerequisite for search since you can't find anything if it's not in there, but it does not solve the problem of putting 10 relevant results on page one.

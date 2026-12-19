@@ -1,10 +1,7 @@
 ---
 title: "Search Visionary Joins Board of Advisors"
 date: "2012-01-24"
-tags: 
-  - "top-posts"
-  - "announcements"
-  - "research"
+tags: [announcement, partnership]
 ---
 
 ![](/assets/images/rank-dynamics/ChengXiang.jpg "ChengXiang Zhai")Having conducted early [research](/tags/research/) into the strategies and benefits of [Implicit User Modeling for Personalized Search](http://sifaka.cs.uiuc.edu/czhai/pub/cikm05-ucair.pdf), we are pleased to announce that [ChengXiang Zhai](http://www.cs.uiuc.edu/homes/czhai/ "ChengXiang Zhai"), Associate Professor of Computer Science at the [University of Illinois at Urbana-Champaign](http://cs.illinois.edu/), has joined Surf Canyon's [Board of Advisers](/rank-dynamics/team/).

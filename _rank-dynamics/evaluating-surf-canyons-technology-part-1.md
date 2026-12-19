@@ -1,11 +1,7 @@
 ---
 title: "Evaluating Dynamic Ranking Technology (Part 1)"
 date: "2008-10-14"
-tags: 
-  - "discovery"
-  - "personalization"
-  - "research"
-  - "tutorials"
+tags: [research, machine-learning, personalization]
 ---
 
 For the past 2½ years, we have been working to improve the web search experience. In particular, we feel that search results individualized to each user and their current context will prove superior to search results that are not personalized to real-time intent. Our hypothesis is that real-time personalization works and the  challenge for us is to thus prove this statement, quantify the improvements and use the data that we gather to improve our application even further.

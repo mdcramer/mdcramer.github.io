@@ -1,8 +1,7 @@
 ---
 title: "CEO Interview by Technorati"
 date: "2010-03-09"
-tags: 
-  - "media"
+tags: [press]
 ---
 
 ![Technorati Logo](/assets/images/rank-dynamics/technorati-logo.jpg "Technorati Logo")Mark Cramer, CEO of [Surf Canyon](/rank-dynamics/welcome/), conducted an interview with Eric Matas at [Technorati](http://technorati.com/technology/article/ceo-interview-surf-canyons-mark-cramer/). Following up on being selected as "[Best Search Engine](/rank-dynamics/best-search-engine-winner)" by the About Web Search Reader's Choice Awards, Eric had this to say:

@@ -1,9 +1,7 @@
 ---
 title: "\"Interesting and Innovative\" from CenterNetworks"
 date: "2008-09-21"
-tags: 
-  - "media"
-  - "testimonials"
+tags: [press, reviews]
 ---
 
 Following a phone call during his trip out West, Allen Stern at [CenterNetworks](http://www.centernetworks.com/surf-canyon-search-application-mark-cramer) had this to say about Surf Canyon:

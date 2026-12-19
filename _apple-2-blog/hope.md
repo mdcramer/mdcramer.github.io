@@ -1,10 +1,7 @@
 ---
 title: "Hope springs eternal"
 excerpt: "One more attempt, this time with Greaseweazle, to find the game."
-tags:
-  - restoration
-  - Greaseweazle
-  - FluxEngine
+tags: [restoration, tools]
 date: 2025-07-03
 ---
 

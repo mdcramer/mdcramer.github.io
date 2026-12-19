@@ -1,10 +1,7 @@
 ---
 title: "Surf Canyon Selected “Best Search Engine” in About.com Reader’s Choice Awards"
 date: "2010-03-09"
-tags: 
-  - "announcements"
-  - "press-releases"
-  - "testimonials"
+tags: [press-release, reviews]
 ---
 
 _Real-time Search Personalization Tops Google, Yahoo! and Bing_

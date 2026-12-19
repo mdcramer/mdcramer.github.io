@@ -1,11 +1,7 @@
 ---
 title: "Columbus Dispatch Browser Theme Goes Live"
 date: "2009-08-19"
-tags: 
-  - "announcements"
-  - "collaboration"
-  - "media"
-  - "press-releases"
+tags: [release, press-release, press, partnership]
 ---
 
 Vanessa Voltolina at [FOLIO: Magazine](http://www.foliomag.com/2009/booms-offer-serp-and-browser-customization) posted an article this morning announcing the release of [Brand Thunder](http://www.BrandThunder.com) and Surf Canyon's latest joint project: [The Columbus Dispatch's Browser Theme](http://www.dispatch.com/live/content/multimedia/brandthunder/index.html).

@@ -1,8 +1,7 @@
 ---
 title: "Recommendations are not \"Similar Pages\""
 date: "2007-09-29"
-tags: 
-  - "recommendations"
+tags: [commentary, machine-learning]
 ---
 
 For people familiar with Google's "similar pages" links, it is important to note that they are not at all related to Surf Canyon's Recommendations.

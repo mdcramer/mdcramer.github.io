@@ -1,10 +1,7 @@
 ---
 title: "v3.0.0 - Not only the Journey, but the Destination"
 date: "2009-07-30"
-tags: 
-  - "announcements"
-  - "media"
-  - "testimonials"
+tags: [release, press, reviews, partnership]
 ---
 
 ![v3 Icon](/assets/images/rank-dynamics/v3-yellow-medium.jpg "v3 Icon")We're thrilled to announce the release of [v3.0.0](/rank-dynamics/product/#v300)! Just shy of two months since our [last release](/rank-dynamics/v205-badda-bing), this new version offers some considerable enhancement and major new functionality:

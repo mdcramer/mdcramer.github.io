@@ -1,11 +1,7 @@
 ---
 title: "Splitsville"
 excerpt: "Making the most out of 6Kb of RAM by splitting BASIC programs and chaining them together."
-tags:
-  - memory
-  - RAM
-  - chaining
-  - bugs
+tags: [memory, programming]
 date: 2026-06-21
 last_modified_at: 2026-07-10
 ---

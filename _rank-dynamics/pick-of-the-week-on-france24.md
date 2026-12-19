@@ -1,9 +1,7 @@
 ---
 title: "Pick of the Week on France24"
 date: "2010-10-07"
-tags: 
-  - "media"
-  - "testimonials"
+tags: [press, reviews]
 ---
 
 [![](/assets/images/rank-dynamics/France24-Technophile-Video1.jpg "France24 Technophile Video")](http://www.france24.com/en/20101006-technophile-slum-kibera-nairobi-kenya-map-google-street-view-instant-spying-on-employees-france-surfcanyon-searches)[Francis Pisani](http://www.france24.com/en/category/tags-auteurs/francis-pisani), the highly-esteemed independent journalist who authors a technology blog for [_Le Monde_](http://pisani.blog.lemonde.fr/) and who also recently reviewed Surf Canyon for [_El Universo_](/rank-dynamics/improving-your-search-according-to-the-universe), chose to select Surf Canyon as the "Pick of the Week" for the France24 program **[Technophile](http://www.france24.com/en/20101006-technophile-slum-kibera-nairobi-kenya-map-google-street-view-instant-spying-on-employees-france-surfcanyon-searches)**, which was recorded in both English and French.

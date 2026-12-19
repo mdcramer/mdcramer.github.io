@@ -1,9 +1,7 @@
 ---
 title: "Top 3 Firefox Extensions for Bloggers"
 date: "2009-05-13"
-tags: 
-  - "media"
-  - "testimonials"
+tags: [press, reviews]
 ---
 
 Don Reisinger, CNET Blog Network author, [returns](/rank-dynamics/one-of-20-recommended-add-ons-for-firefox) with another list of [useful Firefox extensions](http://news.cnet.com/8301-17939_109-10238591-2.html?tag=mncol). This time he lists the top 15 add-ons for bloggers, and we're honored to be in the top 3:

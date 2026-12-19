@@ -1,11 +1,7 @@
 ---
 title: "Presenting at Search Insider Summit"
 date: "2011-04-18"
-tags: 
-  - "announcements"
-  - "media"
-  - "presentations"
-  - "testimonials"
+tags: [events, press]
 ---
 
 ![](/assets/images/rank-dynamics/Search-Insider-Summit.jpg "Search Insider Summit")[Mark Cramer](/rank-dynamics/team/), CEO of [Surf Canyon](/rank-dynamics/welcome/), has been selected to present at the exclusive [Search Insider Summit](http://www.mediapost.com/events/?/showID/SearchInsiderSummit.11.FL) to be held at the South Sea Island Resort on Captiva Island, Florida from May 4 to 7. The semiannual event is chaired by [Gord Hotchkiss](http://searchengineland.com/author/gord-hotchkiss), CEO of [Enquiro](http://www.enquiro.com/), and "brings the best minds in the search industry together to share cutting edge information and experience."

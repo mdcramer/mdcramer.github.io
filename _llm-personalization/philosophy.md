@@ -3,7 +3,7 @@ title: "Personalization philosophical first principles"
 excerpt: "How I think about personalization in general and personalizing LLMs in particular."
 date: 2026-05-06 14:00:00
 last_modified_at: 2026-05-06
-tags: [personalization, philosophy, implicit, explicit, decay]
+tags: [philosophy, personalization, machine-learning]
 ---
 
 When building [mymemochat.com](http://mymemochat.com/){:target="_blank"}, I started from philosophical first principles of personalization. I discussed some briefly under [Motivation](/llm-personalization/motivation/) but I'll make them explicit here.

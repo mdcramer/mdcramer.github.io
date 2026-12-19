@@ -1,9 +1,7 @@
 ---
 title: "The Geeks Have Spoken"
 date: "2008-03-18"
-tags: 
-  - "media"
-  - "testimonials"
+tags: [press, reviews]
 ---
 
 Joel Evans, Chief Geek of [Geek.com](http://www.geek.com/feature-search-your-search-results-with-surf-canyon/), today made Surf Canyon a "Geek Pick" and had this to say:

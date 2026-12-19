@@ -1,9 +1,7 @@
 ---
 title: "Popgadget and Search Engine Journal Weigh In"
 date: "2008-04-14"
-tags: 
-  - "media"
-  - "testimonials"
+tags: [press, reviews]
 ---
 
 Hoyun Kim at [Popgadget](http://www.popgadget.net/2008/04/surf_canyon_pul.php) touches a current frustration with search:

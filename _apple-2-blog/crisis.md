@@ -1,10 +1,7 @@
 ---
 title: "Crisis averted... I think..."
 excerpt: "I started getting intermittent crashes to the system monitor which looked like a hardware problem."
-tags:
-  - crash
-  - hardware
-  - 80-column card
+tags: [hardware]
 date: 2026-07-29
 last_modified_at: 2026-08-01
 ---

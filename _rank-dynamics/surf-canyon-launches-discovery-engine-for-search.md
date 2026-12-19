@@ -1,12 +1,7 @@
 ---
 title: "Surf Canyon Launches Discovery Engine for Search"
 date: "2008-02-19"
-tags: 
-  - "announcements"
-  - "discovery"
-  - "media"
-  - "press-releases"
-  - "testimonials"
+tags: [release, press-release, press, reviews]
 ---
 
 _Surf Canyon’s browser extension significantly accelerates the search process, enables searchers to find relevant information buried among results_

@@ -1,9 +1,7 @@
 ---
 title: "The Proof is in the Pudding"
 date: "2015-10-27"
-tags: 
-  - "demonstration"
-  - "research"
+tags: [research, partnership, machine-learning]
 ---
 
 Over the years at [Rank Dynamics](/rank-dynamics/welcome/) we have made considerable effort to "road test" our technology with real users whenever possible. The first opportunity came in 2008 when we studied how users with our browser extension selected results on Google. By using a result interleaving technique designed by Professor Thorsten Joachims to determine user preference between two competing ranking functions (i.e. our dynamically ranked results and Google's native static results), we were able to demonstrate [improvements in relevance of 30-40%](/rank-dynamics/evaluating-surf-canyons-technology-part-2/). We packaged these results in a [research paper](/assets/papers/SurfCanyonDemonstrationResearchPaper.pdf) which was eventually published by SIGIR.

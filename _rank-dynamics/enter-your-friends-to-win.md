@@ -1,8 +1,7 @@
 ---
 title: "Enter Your Friends to Win!"
 date: "2008-07-16"
-tags: 
-  - "announcements"
+tags: [announcement]
 ---
 
 **Weekly Prize - $25 Gift Certificate from Amazon.com**

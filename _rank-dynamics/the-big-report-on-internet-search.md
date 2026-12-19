@@ -1,9 +1,7 @@
 ---
 title: "The Big Report on Internet Search"
 date: "2008-09-30"
-tags: 
-  - "media"
-  - "testimonials"
+tags: [press, reviews]
 ---
 
 ![InformationWeek - The Right Search Tool](/assets/images/rank-dynamics/informationweek-the-right-search-tool.jpg)

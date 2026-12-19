@@ -1,8 +1,7 @@
 ---
 title: "v1.1.3 Released"
 date: "2008-08-22"
-tags: 
-  - "announcements"
+tags: [release]
 ---
 
 Late last night we released the [latest version](/rank-dynamics/product/) of our [application](/rank-dynamics/welcome/).

@@ -1,11 +1,7 @@
 ---
 title: "Presentation at Bay Area Search Meetup"
 date: "2013-01-21"
-tags: 
-  - "announcements"
-  - "demonstration"
-  - "personalization"
-  - "presentations"
+tags: [events, personalization]
 ---
 
 ![Bay Area Search](/assets/images/rank-dynamics/Bay-Area-Search.png)Mark Cramer, CEO of [Surf Canyon](/rank-dynamics/welcome/ "Surf Canyon"), has been honored with an invitation to present Dynamic Ranked Retrieval at the next [Bay Area Search Meetup](http://www.meetup.com/Bay-Area-Search/events/58443222/ "Bay Area Search"). Anyone near the offices of eBay in San Jose on Wednesday, January 23rd, at 6:30pm, and who would like to attend, should click over to the Meetup website. Here is an Abstract of the talk:

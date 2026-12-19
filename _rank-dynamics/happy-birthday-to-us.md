@@ -1,14 +1,7 @@
 ---
 title: "Happy Birthday to Us!"
 date: "2009-02-19"
-tags: 
-  - "top-posts"
-  - "announcements"
-  - "collaboration"
-  - "discovery"
-  - "media"
-  - "personalization"
-  - "testimonials"
+tags: [announcement]
 ---
 
 ![Birthday Cake](/assets/images/rank-dynamics/birthday-cake-2.gif "Birthday Cake")[Surf Canyon](/rank-dynamics/welcome/) has been around since April of 2006, however, it was [one year ago today](/rank-dynamics/surf-canyon-launches-discovery-engine-for-search) that we launched our application to some [very flattering reviews](/rank-dynamics/the-reviews-are-rave). Since then, there have been a number of exciting achievements during our first year:

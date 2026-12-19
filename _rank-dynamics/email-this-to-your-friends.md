@@ -1,9 +1,7 @@
 ---
 title: "\"Email This\" to Your Friends"
 date: "2008-06-20"
-tags: 
-  - "announcements"
-  - "tutorials"
+tags: [release]
 ---
 
 This handy feature has been around for a few weeks, but it's worth pointing out now. Ever wish there was an easy way to email results you find directly off search results page? Wish no more!

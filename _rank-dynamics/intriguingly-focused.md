@@ -1,9 +1,7 @@
 ---
 title: "\"Intriguingly Focused\""
 date: "2008-10-30"
-tags: 
-  - "media"
-  - "testimonials"
+tags: [press, reviews]
 ---
 
 Angela Gunn at [BetaNews](http://www.betanews.com/article/New_Google_tools_sift_and_sort_search_results/1225353991) gives an explanation and review of Surf Canyon:

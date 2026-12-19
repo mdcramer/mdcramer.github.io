@@ -1,12 +1,7 @@
 ---
 title: "v2.0.4 - Further Refinements"
 date: "2009-04-30"
-tags: 
-  - "announcements"
-  - "media"
-  - "personalization"
-  - "reformulation"
-  - "testimonials"
+tags: [release, press, reviews, personalization]
 ---
 
 [v2.0.4](/rank-dynamics/product/#v204) introduces top of page Refinements. Additionally, the [Categories](/rank-dynamics/v114-categorically-speaking) introduced with v1.1.4 have also been relabeled Refinements.

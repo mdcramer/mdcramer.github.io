@@ -1,11 +1,7 @@
 ---
 title: "v2.0.0 - Welcome to my.SurfCanyon.com"
 date: "2008-12-09"
-tags: 
-  - "announcements"
-  - "media"
-  - "personalization"
-  - "testimonials"
+tags: [release, press, reviews, personalization]
 ---
 
 Today [Surf Canyon](/rank-dynamics/welcome/) released it's most important update since originally launching in February - version 2.0.0.

@@ -1,10 +1,7 @@
 ---
 title: "UCD Paper on Recommender System Approach to Enhance Web Search"
 date: "2010-10-18"
-tags: 
-  - "recommendations"
-  - "research"
-  - "testimonials"
+tags: [research, machine-learning]
 ---
 
 ![](/assets/images/rank-dynamics/UCD-Logo.jpg "UCD Logo")At the 19th Irish Conference on Artificial Intelligence and Cognitive Science ([AICS 2008](http://www.cs.ucc.ie/aics08)), researchers from the School of Computer Science and Informatics at the University College Dublin, Ireland, published a fascinating **[research paper](http://irserver.ucd.ie/dspace/handle/10197/1205)** entitled "A recommender system approach to enhance web search and query formulation."

@@ -1,9 +1,7 @@
 ---
 title: "DEMO.com - Innovator to Watch"
 date: "2008-01-29"
-tags: 
-  - "media"
-  - "testimonials"
+tags: [press, reviews]
 ---
 
 According to [DEMO.com](http://www.demo.com/community/?q=node/12088):

@@ -1,9 +1,7 @@
 ---
 title: "My lower intestine is full of Spam, Egg, Spam, Bacon, Spam, Tomatoes, Spam"
 date: "2011-02-07"
-tags: 
-  - "announcements"
-  - "testimonials"
+tags: [release, reviews]
 ---
 
 ![](/assets/images/rank-dynamics/Spam1.png "Spam")There has been [a bit of discussion](http://techcrunch.com/2011/01/01/why-we-desperately-need-a-new-and-better-google-2/) recently about how content farms (websites that use low-cost labor to churn out pages of little or mediocre quality) are polluting the results on the major search engines. [Blekko](http://www.blekko.com), a new search engine that enables users to [slash the web](http://blekko.com/ws/+/about), has been among those leading the charge by [pledging to remove](http://techcrunch.com/2011/01/31/blekko-bans-content-farms/) content farm sites from its results. Blekko [reports](http://www.spamclock.com/) that 1 million new spam pages, which may harm users, steal publisher traffic and defraud advertisers, are created every hour.

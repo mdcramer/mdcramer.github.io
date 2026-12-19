@@ -1,10 +1,7 @@
 ---
 title: "Improving Search for Etsy"
 date: "2014-02-14"
-tags: 
-  - "demonstration"
-  - "personalization"
-  - "recommendations"
+tags: [release, machine-learning, personalization]
 ---
 
 Anyone familiar with [Etsy](http://www.etsy.com "Etsy") knows that it is a fantastic website for finding handmade and vintage items, and a wonderful resource for gift-giving. Now, thanks to their search API and Rank Dynamics's dynamic ranking technology, there is an improved, [more conversational](/rank-dynamics/search-as-a-conversation-second-part-of-search-engine-land-interview-with-gordon-hotchkiss/), way to search through the millions of items for sale on Etsy. Click over to the **<span class="dead-link" title="Website no longer available" tabindex="0">Rank Dynamics - Etsy Demo</span>** to try for yourself.

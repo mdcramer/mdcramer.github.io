@@ -1,11 +1,7 @@
 ---
 title: "\"Search User Interfaces\" Mention"
 date: "2009-07-13"
-tags: 
-  - "announcements"
-  - "media"
-  - "personalization"
-  - "testimonials"
+tags: [press, reviews, research, machine-learning, personalization]
 ---
 
 [![Search User Interfaces](/assets/images/rank-dynamics/search-user-interfaces.jpg "Search User Interfaces")](http://searchuserinterfaces.com/)[Marti Hearst](http://people.ischool.berkeley.edu/~hearst/), Professor in the School of Information at the University of California, Berkeley, who previously appraised Surf Canyon in a [Technology Review](/rank-dynamics/mits-technology-review-weighs-in) article, recently released her new book, [Search User Interfaces](http://searchuserinterfaces.com/). In her sweeping review of the state of the art of search interface design, based on both academic research and deployment in commercial systems, Surf Canyon is honored to be mentioned in chapter 9.2.1, "[Personalization in Search](http://searchuserinterfaces.com/book/sui_ch9_personalization.html):"

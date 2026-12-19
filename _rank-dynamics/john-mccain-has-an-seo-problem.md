@@ -1,8 +1,7 @@
 ---
 title: "John McCain has an SEO Problem"
 date: "2008-06-27"
-tags: 
-  - "tutorials"
+tags: [commentary, fun]
 ---
 
 In our continuing entirely unscientific look at the search result pages for the presidential candidates, we now turn our attention to the presumptive nominee for the Republican party. John McCain has [joked](http://news.yahoo.com/s/nm/20080609/wr_nm/usa_politics_mccain_google_dc) that he uses Google during his search for a running mate, so let's take a look at what we find when we search for him.

@@ -1,8 +1,7 @@
 ---
 title: "Mention in Paper from Endicott College and University of Massachusetts, Amherst"
 date: "2013-09-03"
-tags: 
-  - "research"
+tags: [research, machine-learning]
 ---
 
 Henry Feild in the Computer Science Department at Endicott College and James Allan in the Center for Intelligent Information Retrieval at the University of Massachusetts, Amherst, gave a quick mention to Surf Canyon in their paper entitled "[Using CrowdLogger for In Situ Information Retrieval System Evaluation](http://ciir.cs.umass.edu/~hfeild/publications/LL3de-feild.pdf)”:

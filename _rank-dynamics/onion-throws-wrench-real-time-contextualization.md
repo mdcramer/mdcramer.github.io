@@ -1,10 +1,7 @@
 ---
 title: "The Onion Throws Wrench into Real-Time Contextualization"
 date: "2015-02-13"
-tags: 
-  - "contextualization"
-  - "discovery"
-  - "fun"
+tags: [commentary, fun]
 ---
 
 From the very beginning, Surf Canyon has been [using the query "dolphins"](/rank-dynamics/discovering-discovery "Discovery Discovery") as an illustration of how real-time contextualization can [significantly enhance the user's search experience](/rank-dynamics/evaluating-surf-canyons-technology-part-2 "Evaluating Surf Canyon's Technology"). In the field of information retrieval this query is a classic example of ambiguity: is the user looking for the football team or the animal? Other queries like "bears" (again, football team or animal), "SVM" (support vector machine or Silvercorp Metals) and "java" (programming language, coffee or island) are a few other classic examples.

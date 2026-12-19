@@ -1,9 +1,7 @@
 ---
 title: "IE8 Add-on Gets Microsoft Tweet"
 date: "2009-09-24"
-tags: 
-  - "announcements"
-  - "testimonials"
+tags: [release, reviews, partnership]
 ---
 
 We made our application [compatible with IE8](/rank-dynamics/v203-just-wot-you-need) back in March with the v2.0.3 release, and then [enhanced the IE8](/rank-dynamics/v300-not-only-the-journey-but-the-destination) functionality in July with the v3.0.0 release by taking advantage of some specific IE8 features. In particular, we included image previews, along with the top 3 search results, directly in the SearchBar drop-down.

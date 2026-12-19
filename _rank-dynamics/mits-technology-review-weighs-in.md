@@ -1,10 +1,7 @@
 ---
 title: "MIT's Technology Review Offers Insights"
 date: "2009-01-29"
-tags: 
-  - "media"
-  - "personalization"
-  - "testimonials"
+tags: [press, reviews, personalization]
 ---
 
 ![Tech Review Image with Border](/assets/images/rank-dynamics/tech-review-image-with-border.jpg "Tech Review Image with Border")Kate Greene, Information Technology Editor at [Technology Review](http://www.technologyreview.com/web/22032/), established in 1899 at the Massachusetts Institute of Technology and the oldest technology magazine in the world, wrote an article entitled "Digging Deeper in Web Search - A personalization search tool reveals links buried deep within page results" featuring Surf Canyon.

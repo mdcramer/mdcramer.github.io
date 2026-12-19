@@ -1,10 +1,7 @@
 ---
 title: "ADTPro to the rescue"
 excerpt: "Using a modern laptop to develop Applesoft BASIC"
-tags:
-  - ADTPro
-  - coding
-  - file transfer
+tags: [tools, programming]
 date: 2026-06-10
 last_modified_at: 2026-06-10
 ---

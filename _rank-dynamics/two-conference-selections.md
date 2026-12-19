@@ -1,10 +1,7 @@
 ---
 title: "Two Conference Selections"
 date: "2008-10-06"
-tags: 
-  - "announcements"
-  - "media"
-  - "testimonials"
+tags: [announcement, press, reviews]
 ---
 
 Surf Canyon was recently selected to present at two prestigious conferences.

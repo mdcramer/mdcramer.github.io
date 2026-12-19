@@ -1,10 +1,7 @@
 ---
 title: "Top 10 Alternative Search Engines for 2008!"
 date: "2008-12-19"
-tags: 
-  - "announcements"
-  - "media"
-  - "testimonials"
+tags: [announcement, press, reviews]
 ---
 
 ![ReadWriteWeb Best Products 2008](/assets/images/rank-dynamics/rww-best-products-2008.jpg "ReadWriteWeb Best Products 2008")We are honored to announce that [ReadWriteWeb](http://www.readwriteweb.com/archives/top_10_alternative_search_engi.php) has selected Surf Canyon as one of the Top Ten Alternative Search Engines for 2008! According to Charles Knight, Editor of [AltSearchEngines](http://www.altsearchengines.com):

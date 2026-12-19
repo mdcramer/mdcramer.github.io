@@ -1,9 +1,7 @@
 ---
 title: "v1.1.6 - SearchWiki Compatibility"
 date: "2008-11-22"
-tags: 
-  - "announcements"
-  - "testimonials"
+tags: [release, reviews]
 ---
 
 Yesterday Google began its roll-out of [SearchWiki](http://googleblog.blogspot.com/2008/11/searchwiki-make-search-your-own.html) and Surf Canyon's [v1.1.6](/rank-dynamics/product/#v116) was only a few hours behind.

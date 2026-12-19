@@ -1,9 +1,7 @@
 ---
 title: "Mention in University of Cambridge / Microsoft Paper on Personalization"
 date: "2013-02-02"
-tags: 
-  - "personalization"
-  - "research"
+tags: [research, machine-learning, personalization]
 ---
 
 This paper, entitled "[Personalizing Web Search using Long Term Browsing History](http://www.academia.edu/735799/Personalizing_Web_Search_using_Long_Term_Browsing_History "Personalizing Web Search using Long Term Browsing History")," was submitted to WSDM in 2011, but only recently came to our attention. The authors, Nicolaas Matthijs from the University of Cambridge and Filip Radlinski from Microsoft, write about "a user interest profile using users’ complete browsing behavior," but we thank them for taking a moment to recognize Surf Canyon's contribution to the field:

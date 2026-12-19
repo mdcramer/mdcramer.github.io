@@ -1,10 +1,7 @@
 ---
 title: "Search Reformulation Alternative"
 date: "2008-03-25"
-tags: 
-  - "media"
-  - "reformulation"
-  - "testimonials"
+tags: [press, reviews]
 ---
 
 Cesar Brea posts some insightful comments on his blog, [Octavianworld](http://www.octavianworld.org/octavianworld/2008/03/surfcanyon.html):

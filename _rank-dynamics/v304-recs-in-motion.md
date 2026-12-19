@@ -1,8 +1,7 @@
 ---
 title: "v3.0.4 - Recs in Motion"
 date: "2010-02-16"
-tags: 
-  - "announcements"
+tags: [release]
 ---
 
 Yesterday we released the [latest version](/rank-dynamics/product/) of Surf Canyon's client application. One of the most important enhancements you won't even be able to "see," but we've adjusted some of our processes to enhance the speed with which the application operates. Your Recommendations should now come faster than ever.

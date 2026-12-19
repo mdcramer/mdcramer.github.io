@@ -1,8 +1,7 @@
 ---
 title: "More Mozilla Testimonials"
 date: "2009-06-11"
-tags: 
-  - "testimonials"
+tags: [reviews]
 ---
 
 Back in November we updated you on [some of the feedback](/rank-dynamics/mozilla-testimonials) we've been receiving on [AMO (addons.mozilla.org)](https://addons.mozilla.org/en-US/firefox/addon/6549). Since then there's been a lot of [more positive stuff](https://addons.mozilla.org/en-US/firefox/reviews/display/6549?show=100). Here are some of the highlights:

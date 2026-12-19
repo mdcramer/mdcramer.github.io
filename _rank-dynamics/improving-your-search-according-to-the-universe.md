@@ -1,9 +1,7 @@
 ---
 title: "Improving Your Search According to the Universe"
 date: "2010-08-24"
-tags: 
-  - "media"
-  - "testimonials"
+tags: [press, reviews]
 ---
 
 [![](/assets/images/rank-dynamics/El-Universo-Logo1.jpg)](http://www.eluniverso.com/2010/08/15/1/1431/mejorar-sus-busquedas.html)Writing for [_El Universo_](http://www.eluniverso.com), one of the largest daily newspapers in Ecuador, Francis Pisani, the highly-respected independent journalist who authors a technology blog for [_Le Monde_](http://pisani.blog.lemonde.fr/), reviewed a number of search technologies in a column entitled "[Improving Your Search](http://www.eluniverso.com/2010/08/15/1/1431/mejorar-sus-busquedas.html)" and had this to say (translated from Spanish):

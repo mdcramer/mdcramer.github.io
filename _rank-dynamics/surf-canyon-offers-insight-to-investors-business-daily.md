@@ -1,8 +1,7 @@
 ---
 title: "Offering Insight to Investor's Business Daily"
 date: "2008-08-06"
-tags: 
-  - "media"
+tags: [press]
 ---
 
 ![comScore Market Share](/assets/images/rank-dynamics/comscore-market-share.gif "comScore Market Share")

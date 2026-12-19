@@ -1,8 +1,7 @@
 ---
 title: "Fast & Easy Wordnet Java"
 date: "2008-07-21"
-tags: 
-  - "code"
+tags: [tutorial, machine-learning]
 ---
 
 One of the techniques that Surf Canyon uses to determine if a search result is relevant to your query is to examine synonyms. Princeton University provides Wordnet, a structured lexicon that acts as a dictionary and thesaurus. There are a few open source Java libraries that provide a Java API to Wordnet. We tried using both JAWS and JWNL, but neither of them provided the response time that the Surf Canyon algorithm requires. JWNL supposedly provides an in-memory map version of the lexicon, but it seems that no one, including us, has been able to get it to work.

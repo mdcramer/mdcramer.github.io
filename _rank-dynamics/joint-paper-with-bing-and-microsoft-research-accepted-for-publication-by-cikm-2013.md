@@ -1,11 +1,7 @@
 ---
 title: "Joint paper with Bing and Microsoft Research Accepted for Publication by CIKM 2013"
 date: "2013-08-12"
-tags: 
-  - "top-posts"
-  - "announcements"
-  - "collaboration"
-  - "research"
+tags: [announcement, research, partnership, machine-learning]
 ---
 
 ![CIKM 2013](/assets/images/rank-dynamics/cikm-2013-logo.jpg)

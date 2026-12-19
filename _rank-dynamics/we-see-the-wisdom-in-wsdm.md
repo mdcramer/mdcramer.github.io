@@ -1,8 +1,7 @@
 ---
 title: "We See the Wisdom in WSDM"
 date: "2011-08-10"
-tags: 
-  - "announcements"
+tags: [research, events, partnership, machine-learning]
 ---
 
 ![](/assets/images/rank-dynamics/WSDM2012.jpg "WSDM2012")

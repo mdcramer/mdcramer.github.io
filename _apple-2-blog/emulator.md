@@ -1,9 +1,7 @@
 ---
 title: "No Cursor, no emulator"
 excerpt: "While the modern tools are at my disposal, I am, for the most part, not using them."
-tags:
-  - Cursor
-  - emulator
+tags: [tools, programming]
 date: 2025-08-16
 last_modified_at: 2025-08-23
 ---

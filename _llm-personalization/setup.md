@@ -3,7 +3,7 @@ title: "Setup"
 excerpt: "Some background into how I got the prototype off the ground."
 date: 2026-04-26 13:00:00
 last_modified_at: 2026-04-26
-tags: [setup, streaming, API, DNS]
+tags: [infrastructure]
 ---
 
 After laying out the [motivation](/llm-personalization/motivation/), the next question was how to build something simple enough to experiment with but real enough to share.

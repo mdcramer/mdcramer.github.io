@@ -1,8 +1,7 @@
 ---
 title: "Extension Approved by Mozilla!"
 date: "2008-05-04"
-tags: 
-  - "announcements"
+tags: [announcement]
 ---
 
 We're pleased to announce that today Mozilla approved our Firefox extension, which is now available to the general public on [addons.Mozilla.org](https://addons.mozilla.org/en-US/firefox/addon/6549).

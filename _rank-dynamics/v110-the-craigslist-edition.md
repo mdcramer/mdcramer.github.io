@@ -1,10 +1,7 @@
 ---
 title: "v1.1.0 - The Craigslist Edition"
 date: "2008-06-12"
-tags: 
-  - "announcements"
-  - "media"
-  - "testimonials"
+tags: [release, press, reviews]
 ---
 
 Anthony Ha at [VentureBeat](http://venturebeat.com/2008/06/12/surf-canyon-adds-craigslist-support-to-help-you-find-your-next-apartment/) helped us announce the latest version, and first major upgrade, of [Surf Canyon](/rank-dynamics/welcome/).

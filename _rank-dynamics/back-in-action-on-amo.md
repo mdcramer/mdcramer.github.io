@@ -1,9 +1,7 @@
 ---
 title: "Back in Action on AMO!"
 date: "2015-02-20"
-tags: 
-  - "announcements"
-  - "code"
+tags: [release]
 ---
 
 July 17th, 2012 was the last time we were able to successfully update [our browser extension on AMO](https://addons.mozilla.org/en-US/firefox/addon/google-assistant-by-surf-canyo/ "Fast Search by Surf Canyon on AMO"), Mozilla's extension directory. That was version 3.4.3. Many things have obviously happened since then, including new features, bug fixes and optimizations. We're therefore now happy to announce that Surf Canyon version 5.4.0, fully compatible with Firefox 35.0 and capable of being installed without having to restart the browser, was approved on January 14th.

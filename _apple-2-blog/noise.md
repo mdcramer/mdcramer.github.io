@@ -1,10 +1,7 @@
 ---
 title: "You need to calm down, you're being too loud"
 excerpt: "Adding a volume control knob."
-tags:
-  - speaker
-  - volume
-  - noise
+tags: [hardware, fun]
 date: 2026-07-03
 last_modified_at: 2026-07-03
 ---

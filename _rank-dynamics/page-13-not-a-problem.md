@@ -1,9 +1,7 @@
 ---
 title: "Page 13? Not a problem."
 date: "2008-05-08"
-tags: 
-  - "media"
-  - "testimonials"
+tags: [press, reviews]
 ---
 
 Joel Evans at Geek.com provides an excellent example of how Surf Canyon enables users to find relevant, and often essential, information that the otherwise might have missed. In the middle of his post regarding getting [Entourage to work with the iPhone](http://www.geek.com/getting-ical-entourage-exchange-and-itunes-to-play-together-nicely/), he explains:

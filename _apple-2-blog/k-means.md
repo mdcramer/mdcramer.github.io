@@ -4,9 +4,7 @@ excerpt: "Success! There is machine learning happening on my Apple ][+."
 header:
   teaser: /assets/images/apple2/k-means-convergence.jpg
   og_image: /assets/images/apple2/k-means-convergence.jpg
-tags:
-  - K-means
-  - machine learning
+tags: [machine-learning, programming]
 date: 2025-09-20
 last_modified_at: 2025-10-06
 ---

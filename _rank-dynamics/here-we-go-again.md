@@ -1,10 +1,7 @@
 ---
 title: "Here we go again!"
 date: "2011-02-11"
-tags: 
-  - "announcements"
-  - "media"
-  - "testimonials"
+tags: [announcement, press, reviews]
 ---
 
 ![](/assets/images/rank-dynamics/About-Readers-Choice-Finalist-4x4.jpg "About.com Readers Choice Finalist")As the fans of Surf Canyon are already aware, last year we beat out Google, Yahoo! and Bing to win the 2010 About.com Reader's Choice Award for "[Best Search Engine](/rank-dynamics/best-search-engine-winner)." For 2011 we are proud to announce that we have been nominated in the category "**[Best Overall Add-on (Non-security)](http://browsers.about.com/od/allaboutwebbrowsers/ss/2011-readers-choice-awards-web-browsers-voting_5.htm)**."

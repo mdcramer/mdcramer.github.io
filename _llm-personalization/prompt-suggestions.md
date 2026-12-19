@@ -3,7 +3,7 @@ title: "Prompt Suggestions"
 excerpt: "Some helpful ideas for testing the prototype without having to burn mental energy."
 date: 2026-05-07
 last_modified_at: 2026-05-07
-tags: [prompts, suggestions]
+tags: [evaluation]
 ---
 
 These prompts are adapted from [PrefEval](https://prefeval.github.io/){:target="_blank" rel="noopener"}, a public LLM preference-following benchmark. In particular, they draw from the [PrefEval implicit-choice dataset](https://huggingface.co/datasets/siyanzhao/prefeval_implicit_choice){:target="_blank" rel="noopener"}, which contains preference/query pairs designed to test whether a model can notice a user's preference and apply it later. The original benchmark is usually scored as a multiple-choice task. For this prototype, the examples below have been rewritten as copy/paste chat prompts.

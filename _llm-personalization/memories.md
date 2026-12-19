@@ -3,7 +3,7 @@ title: "Making memories"
 excerpt: "Extracting user preferences from the prompts and then intelligently decaying them."
 date: 2026-04-26 15:45:00
 last_modified_at: 2026-04-26
-tags: [memory, memories, decay]
+tags: [memories, personalization, machine-learning]
 ---
 
 After getting the [setup](/llm-personalization/setup/), the next set was representing what it learns about the user. For now, I have focused on a very specific kind of memory: **preferences**. The system is not yet trying to build a complete user model with biographical facts or long-lived profile information (more below). Instead, it is looking for preference signals in the user’s prompts and using those signals as the first layer of personalization.

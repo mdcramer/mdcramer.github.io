@@ -1,12 +1,7 @@
 ---
 title: "Real-time Contextualized Search - It is What We Do"
 date: "2014-03-07"
-tags: 
-  - "top-posts"
-  - "contextualization"
-  - "discovery"
-  - "personalization"
-  - "recommendations"
+tags: [commentary, machine-learning, personalization]
 ---
 
 When doing something that has never been done before (as we do), it can be challenging to describe it using familiar terminology in a way that doesn't create confusion while still conveying the newness of the idea. Large companies are sometimes capable of creating new terminology that is then adopted by others, but this can be particularly difficult for small entities. As such, for the sake of clarity, we describe how we have referred to our technology over the years and how we have now settled on "real-time contextualized search."

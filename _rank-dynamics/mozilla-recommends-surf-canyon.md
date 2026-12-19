@@ -1,9 +1,7 @@
 ---
 title: "Mozilla \"Recommends\" Surf Canyon"
 date: "2008-06-04"
-tags: 
-  - "announcements"
-  - "testimonials"
+tags: [announcement, reviews, partnership]
 ---
 
 Less than one month after being "approved" by Mozilla, we're thrilled to announce that our extension has been added to their list of "[recommended add-ons](https://addons.mozilla.org/en-US/firefox/search?q=surf+canyon&cat=all)," an honor bestowed to a mere 3% of those available. Drew Olanoff at [Download Squad](http://www.downloadsquad.com/2008/06/04/dont-let-search-results-fall-off-of-the-cliff-climb-the-surf) picked up the news with the following:

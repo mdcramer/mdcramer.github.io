@@ -1,9 +1,7 @@
 ---
 title: "Featured Firefox Extension for Search"
 date: "2009-06-24"
-tags: 
-  - "media"
-  - "testimonials"
+tags: [press, reviews]
 ---
 
 ![Search Engine Journal Logo](/assets/images/rank-dynamics/search-engine-journal-logo.jpg)

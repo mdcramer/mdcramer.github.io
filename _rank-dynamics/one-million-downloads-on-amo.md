@@ -1,10 +1,7 @@
 ---
 title: "One Million Downloads on AMO"
 date: "2009-08-25"
-tags: 
-  - "top-posts"
-  - "announcements"
-  - "testimonials"
+tags: [announcement, reviews]
 ---
 
 We're thrilled to announce that Surf Canyon has surpassed 1 million downloads on [Mozilla's AMO (addons.mozilla.org) website](https://addons.mozilla.org/en-US/firefox/addon/6549)!

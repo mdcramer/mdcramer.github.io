@@ -1,9 +1,7 @@
 ---
 title: "v2.0.0 Press Release"
 date: "2008-12-09"
-tags: 
-  - "announcements"
-  - "press-releases"
+tags: [release, press-release]
 ---
 
 **Personalized Internet Search Gets Smarter**

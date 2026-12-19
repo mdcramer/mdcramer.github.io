@@ -1,8 +1,7 @@
 ---
 title: "What is Hillary Clinton Hiding?"
 date: "2008-05-29"
-tags: 
-  - "tutorials"
+tags: [commentary, fun]
 ---
 
 Or, more precisely, what's hiding in the search results for "Hillary Clinton"?

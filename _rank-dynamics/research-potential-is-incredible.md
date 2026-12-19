@@ -1,9 +1,7 @@
 ---
 title: "\"Research Potential is Incredible\""
 date: "2008-08-21"
-tags: 
-  - "media"
-  - "testimonials"
+tags: [press, reviews]
 ---
 
 Ed Rasimus, who spent 23 years flying fast jets for the USAF, 10 years doing computer software reviews for ZDNet and who wrote two books on his combat experiences, had this to say today on [his blog](http://thundertales.blogspot.com/2008/08/converted.html):

@@ -1,9 +1,7 @@
 ---
 title: "5 Stars from CNET Editors"
 date: "2009-03-16"
-tags:
-  - "media"
-  - "testimonials"
+tags: [press, reviews]
 ---
 
 ![CNET Review](/assets/images/rank-dynamics/cnet-review-with-shadow.jpg)

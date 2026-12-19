@@ -1,8 +1,7 @@
 ---
 title: "Co-sponsoring TechCrunch50 Cocktail Reception with Microsoft Bing"
 date: "2009-09-14"
-tags: 
-  - "announcements"
+tags: [announcement, partnership]
 ---
 
 ![TechCrunch50](/assets/images/rank-dynamics/techcrunch50.jpg "TechCrunch50")[Microsoft Bing](http://www.bing.com) has invited [Surf Canyon](/rank-dynamics/welcome/) to co-sponsor, along with [Aardvark](http://www.vark.com) and [Worio](http://www.worio.com), the Celebratory Closing Cocktail Reception at [TechCrunch50](http://www.techcrunch50.com/). From 5:45-7:45pm on Tuesday the 15th, we'll be hosting one of the bars in the main hall at the [San Francisco Design Center Concourse](http://www.sfvenues.com/concourse/directions.html). Our application will be on demonstration and there will be a surf board raffle, so stop by if you're going to be at the event. Look for our banner!

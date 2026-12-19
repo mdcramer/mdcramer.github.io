@@ -1,9 +1,7 @@
 ---
 title: "Citation Número Um"
 date: "2010-06-18"
-tags: 
-  - "research"
-  - "testimonials"
+tags: [research, machine-learning]
 ---
 
 ![UEM Logo](/assets/images/rank-dynamics/uem-logo.jpg "UEM Logo")Our [research](/assets/papers/SurfCanyonDemonstrationResearchPaper.pdf), [published](/rank-dynamics/selected-for-oral-presentation-at-sigir-09) by SIGIR in December '09, has now been [cited](http://scholar.google.com/scholar?hl=en&q=) in an academic work for the first time. In a paper entitled "[An Approach to the Customization of Web Search Results](http://www.din.uem.br/pos-graduacao/mestrado-em-ciencia-da-computacao/arquivos/dissertacoes-1/Kessia%20Rita%20da%20Costa%20Marchi.pdf)," Professors Dr. Sérgio Roberto Pereira da Silva and Dra. Valéria Delisandra Freltrim from the Universidade Estadual de Maringá make several references to Surf Canyon. (Translations from Portuguese with the assistance of Google.)

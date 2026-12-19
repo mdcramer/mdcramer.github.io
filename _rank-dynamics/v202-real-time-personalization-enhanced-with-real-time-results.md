@@ -1,9 +1,7 @@
 ---
 title: "v2.0.2 - Real-time Personalization Enhanced With Real-Time Results"
 date: "2009-03-10"
-tags: 
-  - "announcements"
-  - "collaboration"
+tags: [release, partnership, personalization]
 ---
 
 It wasn't too long ago that we pushed out [v2.0.1](/rank-dynamics/v201-the-lexisweb-edition), but [v2.0.2](/rank-dynamics/product/#v202) could not wait. Perhaps that's because it has to do with real-time information for your searches on the major search engines.

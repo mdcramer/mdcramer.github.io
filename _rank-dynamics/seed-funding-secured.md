@@ -1,11 +1,7 @@
 ---
 title: "Seed Funding Secured"
 date: "2008-05-28"
-tags: 
-  - "announcements"
-  - "media"
-  - "press-releases"
-  - "testimonials"
+tags: [press-release, press, reviews]
 ---
 
 [TechCrunch](http://www.techcrunch.com/2008/05/09/search-startup-surf-canyon-raises-a-seed-round/) and [VentureBeat](http://venturebeat.com/2008/05/09/surf-canyon-raises-seed-round-to-refine-your-search-results/) both broke the news a couple of weeks ago, but today the official press release went out over the wire:

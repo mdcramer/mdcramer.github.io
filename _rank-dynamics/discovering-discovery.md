@@ -1,10 +1,7 @@
 ---
 title: "Discovering Discovery"
 date: "2007-10-11"
-tags: 
-  - "discovery"
-  - "recommendations"
-  - "tutorials"
+tags: [tutorial, machine-learning]
 ---
 
 Here's a quick 1, 2, 3 to help you get the most out of our Discovery Engine for Search™.

@@ -76,6 +76,7 @@ exclude:
   - AGENTS.md
   - _rank-dynamics/CLAUDE.md
   - _rank-dynamics/link-cleanup-notes.txt
+  - tag-proposals.csv
   # Theme build script (used by npm run add-banner), not a site file
   - banner.js
   - vendor

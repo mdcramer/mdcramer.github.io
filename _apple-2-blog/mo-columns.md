@@ -1,9 +1,7 @@
 ---
 title: "Mo columns is mo better"
 excerpt: "Getting and plugging in a Viewmaster 80-column card"
-tags:
-  - display
-  - columns
+tags: [hardware]
 date: 2026-06-01
 last_modified_at: 2026-06-01
 ---

@@ -1,8 +1,7 @@
 ---
 title: "Seeing the Future"
 date: "2011-03-25"
-tags: 
-  - "media"
+tags: [press]
 ---
 
 ![](/assets/images/rank-dynamics/Crystal-Ball.png "Crystal Ball")In August of last year, [Gordon Hotchkiss](http://searchengineland.com/author/gord-hotchkiss), CEO of [Enquiro](http://www.enquiro.com/) and one of the most respected voices in search, interviewed Mark Cramer, CEO of [Surf Canyon](/rank-dynamics/welcome/) about "[Search as a Conversation](/rank-dynamics/where-is-search-going-search-engine-land-interview-with-gordon-hotchkiss)." Today [Search Engine Land](http://www.searchengineland.com) published "**[Five Visionaries Sum Up the Future of Search](http://searchengineland.com/five-visionaries-sum-up-the-future-of-search-69877)**" where Gordon highlights some insights from conversations he has had with industry leaders, including:

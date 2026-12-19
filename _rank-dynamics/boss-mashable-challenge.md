@@ -1,8 +1,7 @@
 ---
 title: "BOSS Mashable Challenge"
 date: "2008-10-03"
-tags: 
-  - "announcements"
+tags: [announcement]
 ---
 
 ![BOSS Mashable Challenge](/assets/images/rank-dynamics/boss-mashable-challenge.jpg)

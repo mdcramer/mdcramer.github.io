@@ -1,9 +1,7 @@
 ---
 title: "Alternative Search Engines Day"
 date: "2008-04-24"
-tags: 
-  - "media"
-  - "presentations"
+tags: [press, events]
 ---
 
 Surf Canyon's Chief Scientist, [David Hardtke, Ph.D.](/rank-dynamics/team/), participated in a panel discussion at [Alternative Search Engines Day](http://www.uptake.com/blog/travel_industry/alt-search-engine-day-on-april-21-2008_263.html). The topic of the panel was "Users First: Give them WHAT they want, the WAY they want (and need)." Also on the panel were Jaideep Singh of [Spock](http://www.Spock.com), Siva Kumar or [TheFind](http://www.TheFind.com), and Rob Rustad of [Collarity](http://www.Collarity.com). The panel was moderated by Gerd Zobel of [Healthpricer](http://www.Healthpricer.com) and focused on creating a better search experience for the user.

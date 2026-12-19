@@ -1,9 +1,7 @@
 ---
 title: "Launch: Silicon Valley 2009 Selection"
 date: "2009-05-26"
-tags: 
-  - "announcements"
-  - "press-releases"
+tags: [press-release, partnership]
 ---
 ```css
   <!-- /\* Font Definitions \*/ @font-face {font-family:"Cambria Math"; panose-1:2 4 5 3 5 4 6 3 2 4; mso-font-charset:0; mso-generic-font-family:roman; mso-font-pitch:variable; mso-font-signature:-1610611985 1107304683 0 0 159 0;} @font-face {font-family:Calibri; panose-1:2 15 5 2 2 2 4 3 2 4; mso-font-charset:0; mso-generic-font-family:swiss; mso-font-pitch:variable; mso-font-signature:-1610611985 1073750139 0 0 159 0;} @font-face {font-family:"Trebuchet MS"; panose-1:2 11 6 3 2 2 2 2 2 4; mso-font-charset:0; mso-generic-font-family:swiss; mso-font-pitch:variable; mso-font-signature:647 0 0 0 159 0;} /\* Style Definitions \*/ p.MsoNormal, li.MsoNormal, div.MsoNormal {mso-style-unhide:no; mso-style-qformat:yes; mso-style-parent:""; margin:0in; margin-bottom:.0001pt; mso-pagination:widow-orphan; font-size:10.0pt; font-family:"Trebuchet MS","sans-serif"; mso-fareast-font-family:Calibri; mso-bidi-font-family:"Times New Roman";} .MsoChpDefault {mso-style-type:export-only; mso-default-props:yes; font-size:10.0pt; mso-ansi-font-size:10.0pt; mso-bidi-font-size:10.0pt; mso-ascii-font-family:"Trebuchet MS"; mso-fareast-font-family:Calibri; mso-hansi-font-family:"Trebuchet MS";} @page Section1 {size:8.5in 11.0in; margin:1.0in 1.0in 1.0in 1.0in; mso-header-margin:.5in; mso-footer-margin:.5in; mso-paper-source:0;} div.Section1 {page:Section1;} --> ![Launch: Silicon Valley 2009](/assets/images/rank-dynamics/lsv-logo.jpg "Launch: Silicon Valley 2009")We're thrilled to announce that we've been selected to present at SVASE Launch: Silicon Valley 2009. Together with [Search Cloudlet](http://www.getcloudlet.com), we'll be introducing an exciting new joint product. Here is the SVASE Launch: Silicon Valley [press release](http://finance.yahoo.com/news/Countdown-to-Launch-Silicon-bw-15346051.html):

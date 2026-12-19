@@ -1,6 +1,7 @@
 ---
 title: "Expanding the Team"
 date: "2011-11-16"
+tags: [announcement]
 ---
 
 ![](/assets/images/rank-dynamics/Brandon.png "Brandon")This week [Brandon McMullin](http://www.linkedin.com/pub/brandon-mcmullin/3/1b0/9b6) started work at Surf Canyon as a Software Engineer. He will focus primarily on the development of our new social search application, [Chummo](http://www.chummo.com).

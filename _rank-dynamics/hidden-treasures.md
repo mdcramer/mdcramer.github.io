@@ -1,10 +1,7 @@
 ---
 title: "Hidden Treasures"
 date: "2008-02-18"
-tags: 
-  - "discovery"
-  - "personalization"
-  - "research"
+tags: [commentary, machine-learning, personalization]
 ---
 
 It has been observed for some time that search engine users rarely venture past the first page of results. Various studies have shown that only 10% of the time does a user click on a result with a rank greater than 10. A typical user would thus rather reformulate the query or abandon the search when they can't find what they need on page one.

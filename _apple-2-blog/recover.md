@@ -1,9 +1,7 @@
 ---
 title: "Recovering the old game"
 excerpt: "The quest to recover my game from high school ended in vain, but the process was delightful."
-tags:
-  - restoration
-  - Applesauce
+tags: [restoration, tools]
 date: 2023-06-11
 ---
 

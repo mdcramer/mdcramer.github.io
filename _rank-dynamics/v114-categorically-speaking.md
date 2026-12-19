@@ -1,9 +1,7 @@
 ---
 title: "v1.1.4 - Categorically Speaking"
 date: "2008-10-16"
-tags: 
-  - "announcements"
-  - "testimonials"
+tags: [release, reviews]
 ---
 
 Today we released the [latest version](/rank-dynamics/product/) of our [application](/rank-dynamics/welcome/).

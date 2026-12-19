@@ -2,7 +2,7 @@
 title: "Welcome to Rank Dynamics"
 date: 2015-07-02
 last_modified_at: 2026-12-14
-tags: [top-posts, announcements]
+tags: [announcement]
 ---
 
 ![Rank Dynamics icon](/assets/images/rank-dynamics/orange-grey-icon.jpg){: .align-left width="135"}

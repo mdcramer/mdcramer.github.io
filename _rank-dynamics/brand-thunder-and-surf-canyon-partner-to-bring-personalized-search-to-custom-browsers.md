@@ -1,10 +1,7 @@
 ---
 title: "Brand Thunder and Surf Canyon Partner to Bring Personalized Search to Custom Browsers"
 date: "2009-05-19"
-tags: 
-  - "announcements"
-  - "collaboration"
-  - "press-releases"
+tags: [press-release, partnership]
 ---
 
 ![Brand Thunder Logo](/assets/images/rank-dynamics//bt-logo-33px.JPG)

@@ -1,9 +1,7 @@
 ---
 title: "I Miss You When You're Gone"
 date: "2008-09-23"
-tags: 
-  - "media"
-  - "testimonials"
+tags: [press, reviews]
 ---
 
 Scott Blitstein at [Web Worker Daily](http://webworkerdaily.com/2008/09/23/surf-canyon-digs-deep-for-relevant-results/) gives a very nice review of Surf Canyon. In particular, he had this to say:

@@ -1,9 +1,7 @@
 ---
 title: "Givin' 'em What They Want"
 date: "2008-07-01"
-tags: 
-  - "media"
-  - "testimonials"
+tags: [press, reviews]
 ---
 
 Kaila Colbin, who blogs for [VortexDNA](http://blog.vortexdna.com), had some very flattering comments in a MediaPost [Search Insider](http://blogs.mediapost.com/search_insider/?p=820) article entitled "Speculating in (Online) Real Estate":

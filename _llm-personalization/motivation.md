@@ -3,7 +3,7 @@ title: "Motivation"
 excerpt: "Motivation for building a prototype for chatbot personalization."
 date: 2026-04-19
 last_modified_at: 2026-04-22
-tags: [motivation]
+tags: [motivation, personalization, machine-learning]
 ---
 
 At [Rank Dynamics](/rank-dynamics){:target="_blank"}, our team worked on the problem of real-time personalization in search. The idea was simple: a short query rarely captures a person’s true intent and static ranking does a poor job of adapting as that intent becomes clearer. We believed relevance should not be frozen at the moment the query is issued but rather improved as the system learns, implicitly, from the user's actions.

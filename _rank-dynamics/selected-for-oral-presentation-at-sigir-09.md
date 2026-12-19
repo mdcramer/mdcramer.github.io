@@ -1,12 +1,7 @@
 ---
 title: "Selected for Oral Presentation at SIGIR ’09"
 date: "2009-07-15"
-tags: 
-  - "top-posts"
-  - "announcements"
-  - "presentations"
-  - "research"
-  - "testimonials"
+tags: [announcement, research, events, machine-learning]
 ---
 
 ![SIGIR ‘09](/assets/images/rank-dynamics/sigir09.jpg "SIGIR ‘09")

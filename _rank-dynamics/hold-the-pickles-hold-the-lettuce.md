@@ -1,10 +1,7 @@
 ---
 title: "Hold the Pickles, Hold the Lettuce"
 date: "2007-09-19"
-tags: 
-  - "discovery"
-  - "personalization"
-  - "research"
+tags: [commentary, machine-learning, personalization]
 ---
 
 Personalization has been around as long as, well, people. Each of us is different, so it’s no surprise that people and businesses strive to customize their messages and products to cater to individual preferences. Occasionally this process can take a while (Henry Ford wrote in his autobiography, “Any customer can have a car painted any colour that he wants so long as it is black”), but eventually everyone gets there. It is practically an economic imperative. The internet is, of course, no different. Despite current limitations with personalization, the march towards greater degrees of personalization is inevitable, and welcome.

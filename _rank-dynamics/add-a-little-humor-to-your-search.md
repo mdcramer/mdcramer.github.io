@@ -1,8 +1,7 @@
 ---
 title: "Add a Little Humor to Your Search"
 date: "2009-04-13"
-tags: 
-  - "announcements"
+tags: [release, fun]
 ---
 
 [![The Onion Icon](/assets/images/rank-dynamics/theonion-icon.jpg "The Onion Icon")](http://www.TheOnion.com)Not that search is boring (we think it's incredibly exciting, although we're willing to recognize that perhaps not everyone shares our level of enthusiasm), but why not spice it up with a laugh from time to time?

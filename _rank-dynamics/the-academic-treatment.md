@@ -1,8 +1,7 @@
 ---
 title: "The Academic Treatment"
 date: "2008-11-03"
-tags: 
-  - "testimonials"
+tags: [reviews]
 ---
 
 In our [last press release](/rank-dynamics/significant-milestones-reached) we revealed that Professor Michael Flower of Interdisciplinary Science Studies at Portland State University has become addicted to Surf Canyon and, as such, has begun recommending the application to his students.

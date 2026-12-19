@@ -1,9 +1,7 @@
 ---
 title: "The Barnacle Approach"
 date: "2009-04-03"
-tags: 
-  - "media"
-  - "testimonials"
+tags: [press, reviews]
 ---
 
 Kaila Colbin, ambassador for the [Web Genome Project](http://webgenomeproject.org/), writing "Google Watch" for [Network World](http://www.networkworld.com/community/node/40563), talks about the virtues of building businesses upon businesses:

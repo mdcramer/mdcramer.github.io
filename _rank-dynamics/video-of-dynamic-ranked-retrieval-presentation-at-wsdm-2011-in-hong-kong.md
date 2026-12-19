@@ -1,10 +1,7 @@
 ---
 title: "Video of Dynamic Ranked Retrieval Presentation at WSDM 2011 in Hong Kong"
 date: "2013-08-29"
-tags: 
-  - "top-posts"
-  - "presentations"
-  - "research"
+tags: [research, events, partnership, machine-learning]
 ---
 
 [![WSDM2011](/assets/images/rank-dynamics/WSDM2011.png)](/assets/images/rank-dynamics/WSDM2011.png)

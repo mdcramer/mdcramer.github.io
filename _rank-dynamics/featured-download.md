@@ -1,9 +1,7 @@
 ---
 title: "Featured Download"
 date: "2008-05-12"
-tags: 
-  - "media"
-  - "testimonials"
+tags: [press, reviews]
 ---
 
 Gina Trapani at Lifehacker has made Surf Canyon one of its [Featured Downloads](http://lifehacker.com/389390/surf-canyon-browser-extension-deepens-search-results).
