@@ -30,6 +30,7 @@
         <a href="{{ post.url }}" rel="permalink">{{ title }}</a>
       {% endif %}
     </h2>
+    {% if include.show_blog %}{% assign post_blog = site.data.blogs.internal_blogs | where: "path", post.collection | first %}{% if post_blog %}<p class="archive__item-blog"><a href="{{ '/' | append: post_blog.path | append: '/' | relative_url }}">{{ post_blog.title }}</a></p>{% endif %}{% endif %}
 	{% if post.date %}<span>{{ post.date | date_to_string }}</span>{% endif %}
     {% if post.read_time %}
       <p class="page__meta"><i class="fa fa-clock-o" aria-hidden="true"></i> {% include read-time.html %}</p>

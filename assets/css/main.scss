@@ -150,3 +150,20 @@
   height: auto;
   display: block;
 }
+
+/* Tag pages: blog name under each post title, and the blog filter dropdown */
+.archive__item-blog {
+  margin: 0 0 0.1em;
+  font-size: $type-size-6;
+  font-weight: normal;
+}
+.tag-page__filter {
+  font-weight: normal;
+  font-size: 0.6em;
+  white-space: nowrap;
+}
+.tag-page__filter select {
+  font: inherit;
+  padding: 0.1em 0.3em;
+  margin-left: 0.2em;
+}
