@@ -283,5 +283,5 @@ defaults:
       layout: single
       permalink: /musings/:title/
       comments: false
-      og_image: /assets/images/musings/musingsheader.jpg
+      og_image: /assets/images/musings/musings-social.jpg
 
