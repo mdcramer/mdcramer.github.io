@@ -35,6 +35,8 @@
     {% if post.read_time %}
       <p class="page__meta"><i class="fa fa-clock-o" aria-hidden="true"></i> {% include read-time.html %}</p>
     {% endif %}
-    {% if post.excerpt %}<p class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify | strip_html | truncate: 200 }}</p>{% endif %}
+    {% comment %} Musings titles link straight to LinkedIn, so show a longer excerpt {% endcomment %}
+    {% assign excerpt_length = 200 %}{% if post.collection == "musings" %}{% assign excerpt_length = 400 %}{% endif %}
+    {% if post.excerpt %}<p class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify | strip_html | truncate: excerpt_length }}</p>{% endif %}
   </article>
 </div>

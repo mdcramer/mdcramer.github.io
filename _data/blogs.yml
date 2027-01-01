@@ -6,9 +6,9 @@ external_blogs:
     url: https://www.mortalwayfare.com/
     
 internal_blogs:
-  - name: product management and other musings
+  - name: musings about product and other things
     path: musings
-    title: "Product Management and Other Musings"
+    title: "Musings about Product and Other Things"
     description: Summaries of articles I've written on LinkedIn about product management, AI and whatever else is on my mind.
     background: musingsheader # custom image header
     og_image: /assets/images/musings/musingsheader.jpg

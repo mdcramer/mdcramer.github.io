@@ -82,6 +82,28 @@
   color: #fff !important;
   text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.8) !important;
 }
+/* Wide screens: keep the text in the left half, clear of the speaker */
+@media (min-width: 768px) {
+  .page__hero--overlay[style*="musingsheader"] .page__title,
+  .page__hero--overlay[style*="musingsheader"] .page__lead {
+    max-width: 50%;
+    text-wrap: balance;
+  }
+}
+/* Narrow screens: move the text to the bottom, below the speaker's face */
+@media (max-width: 767px) {
+  .page__hero--overlay[style*="musingsheader"] {
+    display: flex;
+    align-items: flex-end;
+    padding-bottom: 1em;
+  }
+  .page__hero--overlay[style*="musingsheader"] .wrapper {
+    width: 100%;
+  }
+  .page__hero--overlay[style*="musingsheader"] .page__lead {
+    margin-bottom: 0;
+  }
+}
 
 /* Custom color for Reddit share button */
 .btn--reddit {

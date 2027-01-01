@@ -1,6 +1,6 @@
 ---
 title: "Learnin' Good All This AI Stuff for Product Management"
-excerpt: "How product managers can learn what they need to know about AI."
+excerpt: "What does a product manager need to know about AI, and what's the best way to learn it? I argue that you need to understand how the technology works, not just read about what it's going to disrupt. That starts with learning a little Python. From there, I go through the online courses I've taken, a few others that came well recommended, and why I went on to Stanford's graduate certificate in AI."
 date: 2019-06-19
 last_modified_at:
 link: https://www.linkedin.com/pulse/learin-good-all-ai-stuff-product-management-mark-cramer/
