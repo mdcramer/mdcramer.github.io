@@ -14,5 +14,3 @@ I'd always helped people, but I'd never done anything like this and wanted to se
 Mentoring is about giving, but sometimes you get something back. In 2026, two people I'd worked with told me they'd landed new jobs, and [I wrote about how good that felt](https://www.linkedin.com/posts/mcramer_mentoring-isabout-giving-last-week-however-activity-7447263177421070338-b3iL){:target="_blank"}. If you're on the fence about becoming a mentor, this might be your sign.
 
 My own offer is still open, and the original post explains how to sign up.
-
-[Read the full post on LinkedIn.](https://www.linkedin.com/posts/mcramer_offeringhelp-productmanagment-artificialintelligence-share-6853358476354215936-7azT/){:target="_blank"}

@@ -12,5 +12,3 @@ The question I got most often from colleagues was what a product manager needs t
 I argue that product managers working in AI need to understand how the technology works, not just read about what it's going to disrupt. You don't have to invent the algorithms, but you do need to be comfortable enough with them to see what they make possible. That starts with learning a little Python, just enough to get through the classes.
 
 From there, the article goes through the online courses I had taken, along with a few that came well recommended, from Coursera, Udacity, fast.ai and edX. It also covers why I went further and started Stanford's Graduate Certificate in AI, which I [later finished](/musings/graduate-certificate-ai/). The article is from 2019, so some of the course details have likely changed. I followed it up in 2020 with newsletters, podcasts and non-technical courses in [AI PM WFH SIP TBR, IMHO; YOLO](/musings/ai-pm-wfh/).
-
-[Read the full article on LinkedIn.](https://www.linkedin.com/pulse/learin-good-all-ai-stuff-product-management-mark-cramer/){:target="_blank"}

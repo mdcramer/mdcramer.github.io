@@ -47,7 +47,7 @@ The `page__hero.html` include reads `site.data.blogs.internal_blogs` to look up 
 
 ### Musings Blog (LinkedIn Articles)
 
-Posts in `_musings/` are short summaries of LinkedIn articles. Each sets `link:` in its front matter, so titles on list pages go straight to LinkedIn, and ends with a "Read the full article on LinkedIn." link. Keep `excerpt` under 400 characters (the list-page limit for this blog, set in `_includes/archive-single.html`; other blogs use 200). Comments are off.
+Posts in `_musings/` are short summaries of LinkedIn articles. Each sets `link:` in its front matter, so titles on list pages go straight to LinkedIn and a "Read full article" button appears at the end of the summary (don't add a text link as well; the label is `ext_link_label` in `_data/ui-text.yml`). Keep `excerpt` under 400 characters (the list-page limit for this blog, set in `_includes/archive-single.html`; other blogs use 200). Comments are off.
 
 ### Images
 

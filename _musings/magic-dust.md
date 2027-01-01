@@ -17,5 +17,3 @@ My answer was that the job is the same, but it takes a little magic dust in four
 4. **Don't forget the non-AI stuff.** A self-driving vehicle still needs beverage holders.
 
 I planned to write an article about each of the four, but only got to the first two.
-
-[Read the full article on LinkedIn.](https://www.linkedin.com/pulse/magic-dust-artificial-intelligence-product-managers-mark-cramer/){:target="_blank"}

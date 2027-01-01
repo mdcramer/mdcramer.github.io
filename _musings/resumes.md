@@ -12,5 +12,3 @@ I've done a lot of [30-minute mentoring sessions](/musings/offering-help/) with 
 The main idea is that a resume is a narrative about how your work has prepared you for the next job, not an index of everything you've done. From there it gets practical: sweat the formatting and typos, start every bullet with a power verb in the past tense, put the most important thing first and show your results with numbers.
 
 The article also covers your LinkedIn profile, which may matter as much as the resume, and ends with a list of power verbs to get you started.
-
-[Read the full article on LinkedIn.](https://www.linkedin.com/pulse/resumes-write-them-right-mark-cramer/){:target="_blank"}

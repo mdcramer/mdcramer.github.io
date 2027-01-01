@@ -12,5 +12,3 @@ Andrew Ng has pointed out that as software gets cheaper to build, there's more d
 Companies have been building solutions and then searching for problems for as long as I've been working. It's easy to see why. Shipping feels good, while customer discovery is hard, sometimes painful and easy to avoid. At my own startup, users weren't impressed with our product. That hurt, but it forced us to rethink and pivot, and engagement followed.
 
 Knowing your users deeply is still the surest path to success, and it's more art than science. AI hasn't changed that. It's made it all the more critical. If you're new to this, [Breaking into Product Management](/musings/breaking-into-pm/) has some places to start.
-
-[Read the full post on LinkedIn.](https://www.linkedin.com/feed/update/urn:li:share:7390859619826372609/){:target="_blank"}

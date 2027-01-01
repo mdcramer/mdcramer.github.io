@@ -12,5 +12,3 @@ In 2018 I went to a conference for proposal managers to learn about the industry
 The audience was understandably worried about the math. I kept the equations to a minimum and relied on humor, dramatic hand gestures and slides with kittens and puppies. It was rated one of the top 10 sessions, and I was asked to repeat it as a webinar, which made me more nervous because you can't see the audience. My shtick didn't work as well over video, but it was still received relatively well.
 
 I still believe that everyone can learn the basics of how this stuff works. For more on talking about AI with people who aren't technical, see [Communicating a Red-Hot AI Value Proposition to Your Stakeholders](/musings/ai-value-proposition/).
-
-[Read the full article on LinkedIn.](https://www.linkedin.com/pulse/adventures-conference-presenting-mark-cramer/){:target="_blank"}

@@ -12,5 +12,3 @@ In March 2016, a small group of engineers, researchers and curious minds, led by
 Over 500 sessions and 500 papers later, it's had a front-row seat to a remarkable decade. The group was reading about diffusion models when they were a research curiosity, and about transformers before they were household names (well, tech households anyway). People read the paper ahead of time, work through the hard math together and ask *why* things work, not just *that* they do. Nothing is recorded, it's a safe space and the conversations are occasionally spicy.
 
 The group still meets on Zoom every Tuesday at 6:30pm Pacific, and anyone is welcome. The LinkedIn post has the links for joining and for the list of papers. If you'd like to build up the basics first, start with [Learnin' Good All This AI Stuff for Product Management](/musings/learnin-good-ai-pm/).
-
-[Read the full post on LinkedIn.](https://www.linkedin.com/posts/mcramer_deeplearning-machinelearning-ai-activity-7437329831651872768-Y6jb){:target="_blank"}

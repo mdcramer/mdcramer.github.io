@@ -14,5 +14,3 @@ When I took the course for my [Graduate Certificate in AI](/musings/graduate-cer
 That's not the end of the story. Stanford's marketing department saw the post and asked to use the video, but without Pac-Man's graphics, since those belong to someone else. So I rebuilt it with a paladin, an orc, a bat and a torch-lit dungeon from my own game, which you can see in [Mortal Wayfare meets Pac-Man](https://mortalwayfare.com/mortal-wayfare-meets-pac-man/){:target="_blank"}.
 
 {% include video id="faY79Nfz2Ug" provider="youtube" %}
-
-[Read the full post on LinkedIn.](https://www.linkedin.com/posts/mcramer_xcs221-pacman-i-am-once-again-activity-7360028458464264192-U_7Y){:target="_blank"}

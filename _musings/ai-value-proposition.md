@@ -12,5 +12,3 @@ This is the second, and last, of the four articles I planned in [Magic Dust for 
 The hard part is that you have to be optimistic and pragmatic at the same time. Some people expect the AI to be perfect on day one, while the engineers know it needs time and data. My advice is to give everyone the same facts through specific metrics, set expectations to match what the product can do, and promote the features that don't depend on AI. Then keep listening, because you won't get the message right the first time. Some of this comes from [explaining AI to a room full of proposal managers](/musings/conference-presenting/).
 
 Most of all, focus on the outcome. I'm as passionate about AI as anyone, and I've spent plenty of time [experimenting with dropout](/deep-speeling-blog/dropout-experiment-with-only-popular-words/), but customers only care whether you've solved their problem. AI is the hammer. Your product is the house.
-
-[Read the full article on LinkedIn.](https://www.linkedin.com/pulse/communicating-red-hot-ai-value-proposition-your-mark-cramer/){:target="_blank"}

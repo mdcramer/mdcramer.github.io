@@ -14,5 +14,3 @@ Teams tend to fall back on model metrics, such as accuracy, precision, recall an
 It's better to measure something that reflects what people experience, such as how long a task takes or how often they succeed. Then compare that with the alternative, whether it's another product or the way they work today. If it's better, ship it!
 
 This is also the closest I've come to writing about defining the MVP, which was the third of the four areas in [Magic Dust for Artificial Intelligence Product Managers](/musings/magic-dust/).
-
-[Read the full post on LinkedIn.](https://www.linkedin.com/feed/update/urn:li:share:7399867217263194112/){:target="_blank"}

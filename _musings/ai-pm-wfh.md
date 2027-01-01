@@ -12,5 +12,3 @@ I thought the title was witty at the time. For the record, it's about AI product
 It's a follow-on to [Learnin' Good All This AI Stuff for Product Management](/musings/learnin-good-ai-pm/), which covered the technical courses. This one is about keeping up after that, with business and technical newsletters, a couple of podcasts and some non-technical AI courses. It also encourages you to get up and present, which I'd written about in [Adventures in Conference Presenting](/musings/conference-presenting/). It's from April 2020, so treat it as a time capsule and check what's still around.
 
 It ends with my plans for the rest of the series I'd started in [Magic Dust for Artificial Intelligence Product Managers](/musings/magic-dust/), followed by "Hold me accountable!" Nobody did. I published the next one, [Communicating a Red-Hot AI Value Proposition to Your Stakeholders](/musings/ai-value-proposition/), but the last two never got written.
-
-[Read the full article on LinkedIn.](https://www.linkedin.com/pulse/ai-pm-wfh-tbr-imho-yolo-mark-cramer/){:target="_blank"}
