@@ -1,7 +1,7 @@
 ---
 title: "Motivation"
 excerpt: "Why develop machine learning on an Apple ][+?"
-tags: [motivation, machine-learning]
+tags: [motivation, machine-learning, fun]
 date: 2022-05-27
 last_modified_at: 2026-06-10
 ---

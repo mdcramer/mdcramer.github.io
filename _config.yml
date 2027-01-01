@@ -151,7 +151,7 @@ pagination:
   sort_reverse: true
   # Tag pages (autopages) use this list; collection index pages set their own collection.
   # ADD EVERY NEW BLOG COLLECTION HERE, or its posts will be missing from the /tags/ pages.
-  collection: "apple-2-blog, deep-speeling-blog, perceptron-magic-blog, rank-dynamics, llm-personalization"
+  collection: "apple-2-blog, deep-speeling-blog, perceptron-magic-blog, rank-dynamics, llm-personalization, musings"
 
 autopages:
   enabled: true
@@ -205,6 +205,9 @@ collections:
   llm-personalization:
     output: true
     # permalink: /llm-personalization/:path/
+  musings:
+    output: true
+    # permalink: /musings/:path/
 
 # For feed.xml
 feed:
@@ -214,6 +217,7 @@ feed:
     - perceptron-magic-blog
     - rank-dynamics
     - llm-personalization
+    - musings
 
 defaults:
   # All pages with layout of type [single]
@@ -270,4 +274,14 @@ defaults:
       layout: single
       permalink: /llm-personalization/:title/
       og_image: /assets/images/llm-personalization/llmpersonalizationheader.jpg
+
+  # _musings (summaries of LinkedIn articles; comments are off so discussion stays on LinkedIn)
+  - scope:
+      path: "_musings"
+      type: musings
+    values:
+      layout: single
+      permalink: /musings/:title/
+      comments: false
+      og_image: /assets/images/musings/musingsheader.jpg
 

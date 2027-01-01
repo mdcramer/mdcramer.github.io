@@ -70,6 +70,19 @@
   display: none !important;
 }
 
+/* Positioned right of center so the speaker stays in view on narrow screens */
+.page__hero--overlay[style*="musingsheader"] {
+  background: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+              url('/assets/images/musings/musingsheader.jpg') 80% center/cover no-repeat !important;
+  min-height: 400px;
+}
+/* White text, since the musings image is dark */
+.page__hero--overlay[style*="musingsheader"] .page__title,
+.page__hero--overlay[style*="musingsheader"] .page__lead {
+  color: #fff !important;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.8) !important;
+}
+
 /* Custom color for Reddit share button */
 .btn--reddit {
   background-color: #ff4500;
