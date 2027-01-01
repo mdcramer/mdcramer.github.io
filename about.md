@@ -8,7 +8,7 @@ permalink: /about/
 author_profile: true
 comments: true
 date: 2026-04-28
-last_modified_at: 2026-05-06
+last_modified_at: 2027-01-01
 tags: [about, bio, contact]
 ---
 
@@ -31,8 +31,8 @@ The rest of this blog documents the experiments, prototypes and rabbit holes tha
 You may book an appointment with me using [Calendly](https://calendly.com/markcramer/mentoring){:target="_blank"}. If we're not already connected, the best way to find me is probably on [LinkedIn](https://www.linkedin.com/in/mcramer/){:target="_blank"}. The "book an appointment" button will bring you back here.
 
 I offer [1-on-1 advice](https://www.linkedin.com/feed/update/urn:li:activity:6853358476920463360/){:target="_blank"} for folks interested in learning about Product Management. Here are two articles to check out before we chat:
-- [Resume writing](https://www.linkedin.com/pulse/resumes-write-them-right-mark-cramer/){:target="_blank"}
-- [Breaking into Product Management](https://www.linkedin.com/pulse/breaking-product-management-mark-cramer/){:target="_blank"}
+- [Resume writing](/musings/resumes/)
+- [Breaking into Product Management](/musings/breaking-into-pm/)
 
 I also do entrepreneurial advising and mentoring through the [MIT Alumni Advisors Hub](https://alumniadvisors.mit.edu/){:target="_blank"}.
 
@@ -40,4 +40,6 @@ Lastly, as Teaching Assistant for [xcs221 - AI Principles and Techniques](https:
 
 ## Fun stuff
 
-Here I'll put some random stuff about my personal life
+This is *exactly* how my career has gone. I made it with Nano Banana Pro, one small tweak at a time, and [wrote about it on LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7404396798242725888/){:target="_blank"}.
+
+[![Mark Cramer's Career Quest: a wizard on a fantasy path past MIT, HBS, HP, Rank Dynamics, Mortal Wayfare, PARC, Stanford and Meta](/assets/images/about/career-quest.jpg "Mark Cramer's Career Quest")](/assets/images/about/career-quest.jpg "Mark Cramer's Career Quest")
